@@ -1,7 +1,11 @@
 import LyricsDetailPage from '@/pages/LyricsDetailPage'
-import { createFileRoute } from '@tanstack/react-router'
+import { createFileRoute, redirect } from '@tanstack/react-router'
 
 export const Route = createFileRoute('/lyrics/$slug')({
+    // Per ora l'unica pagina è la landing di FAULKS: questa rotta rimanda lì.
+    beforeLoad: () => {
+        throw redirect({ to: '/' })
+    },
     component: RouteComponent,
 })
 
