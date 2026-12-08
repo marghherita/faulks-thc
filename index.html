@@ -759,5 +759,34 @@ html, body, #thc-intro, #thc-home, #faulks-site {
 }
 @keyframes thc-logo-fade { from { opacity: 0 } to { opacity: 1 } }
 </style>
+
+<style id="thc-fix-mobile-header">
+/* Correzione intestazione su telefoni (aggiunta in pubblicazione): monogramma, scritta, menu e EN/IT
+   stanno tutti in una riga senza uscire dallo schermo; iPhone non ingrandisce più i testi da solo. */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+@media (max-width: 600px) {
+  #thc-home .home-header, #faulks-site .home-header {
+    display: flex !important; flex-wrap: nowrap !important; justify-content: space-between !important; align-items: center !important;
+    gap: 2.2vw !important; padding: 0 3.5vw !important; height: 64px !important; max-width: 100% !important; overflow: hidden !important;
+  }
+  #thc-home .home-wordmark, #faulks-site .home-wordmark {
+    display: flex !important; align-items: center !important; gap: 2vw !important; margin: 0 !important;
+    width: auto !important; height: auto !important; flex: 0 1 auto !important; min-width: 0 !important;
+  }
+  #thc-home .home-wordmark img:first-child, #faulks-site .home-wordmark img:first-child {
+    width: 9vw !important; max-width: 40px !important; height: auto !important; flex: 0 0 auto !important;
+  }
+  #thc-home .home-wordmark img.brand-wordmark, #faulks-site .home-wordmark img.brand-wordmark {
+    width: 28vw !important; max-width: 140px !important; height: auto !important; flex: 0 1 auto !important; min-width: 0 !important;
+  }
+  #thc-home .home-nav-right, #faulks-site .home-nav-right {
+    display: flex !important; align-items: center !important; gap: 2.2vw !important; flex: 0 0 auto !important; margin-left: auto !important;
+  }
+  #thc-home .home-header nav, #faulks-site .home-header nav { display: flex !important; gap: 2.4vw !important; }
+  #thc-home .home-header nav a, #faulks-site .home-header nav a { font-size: 8px !important; letter-spacing: .06em !important; white-space: nowrap !important; }
+  #thc-home .home-header .language-switch, #faulks-site .home-header .language-switch { gap: 4px !important; padding: 4px 5px !important; }
+  #thc-home .home-header .language-switch button, #faulks-site .home-header .language-switch button { font-size: 8px !important; letter-spacing: .08em !important; padding: 2px 1px !important; }
+}
+</style>
 </body>
 </html>
