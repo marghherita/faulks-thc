@@ -746,10 +746,13 @@ html, body, #thc-intro, #thc-home, #faulks-site {
 
 
 <style id="thc-fix-ios-intro">
-/* Correzione iPhone (aggiunta in pubblicazione): su telefoni e touch il logo dell'intro
-   appare solo in dissolvenza, senza blur/drop-shadow animati che su WebKit lo dipingono come un rettangolo bianco. */
+/* Correzioni intro su telefoni (aggiunte in pubblicazione):
+   - il logo appare solo in dissolvenza, senza blur/drop-shadow animati che su WebKit lo dipingono come un rettangolo bianco;
+   - ENTER e crediti arrivano subito dopo il logo (~2 s) invece che dopo ~4,5 s. Su desktop resta tutto com'era. */
 @media (max-width: 900px) and (prefers-reduced-motion: no-preference), (hover: none) and (prefers-reduced-motion: no-preference) {
-  #thc-intro img { filter: none !important; animation: thc-logo-fade 1.6s ease-out .35s forwards !important; }
+  #thc-intro img { filter: none !important; animation: thc-logo-fade 1.2s ease-out .2s forwards !important; }
+  #thc-intro .enter-label { animation-duration: .7s !important; animation-delay: 1.3s !important; }
+  #thc-intro .intro-credit { animation-duration: .8s !important; animation-delay: 1.4s !important; }
 }
 @media (max-width: 900px), (hover: none) {
   #thc-intro img, #thc-intro a:hover img { filter: none !important; }
