@@ -178,7 +178,7 @@
 #thc-intro .enter-caption{display:block;margin-top:18px;text-align:center;color:#d9dce2;font-size:10px;letter-spacing:.42em;text-transform:uppercase}
 #faulks-site .fa-language{margin-left:4px}
 #faulks-site header nav{gap:20px}
-@media(max-width:760px){#faulks-site header nav{gap:10px;flex-wrap:wrap;justify-content:flex-end}.language-switch{gap:6px;padding:6px 8px}#thc-intro .intro-language{top:14px;right:14px}}
+@media(max-width:760px){#faulks-site header nav{gap:10px;flex-wrap:wrap;justify-content:flex-end}.language-switch{gap:6px;padding:6px 8px}#thc-intro .intro-language{margin-top:14px}}
 
 
     @media (max-width: 800px) {
@@ -340,6 +340,7 @@
 #thc-intro.dismissed{opacity:0;visibility:hidden;pointer-events:none}
 #faulks-site{display:none}#faulks-site.visible{display:block}
 
+#thc-intro .intro-language{position:relative;top:auto;right:auto;margin-top:18px;align-self:center;z-index:3;opacity:0;transform:translateY(12px);animation:enter-reveal 1.4s ease 3.8s forwards;transition:opacity .35s ease,transform .35s ease,border-color .35s ease,background .35s ease}
 #thc-intro .intro-credit{position:absolute;z-index:3;left:18px;right:18px;bottom:25px;text-align:center;color:rgba(205,213,226,.48);font-size:9px;font-weight:400;letter-spacing:.22em;line-height:1.7;text-transform:uppercase;opacity:0;animation:credit-reveal 1.5s ease 4s forwards;pointer-events:none}
 #thc-intro .intro-credit span{padding:0 7px;color:rgba(205,213,226,.28)}
 @keyframes credit-reveal{to{opacity:1}}
@@ -453,7 +454,7 @@
 </head>
 <body>
 <div id="page-transition" aria-hidden="true"></div>
-<div id="thc-intro"><div class="smoke" aria-hidden="true"></div><div class="language-switch intro-language" role="group" aria-label="Language"><button type="button" class="lang-choice" data-lang="en">EN</button><span></span><button type="button" class="lang-choice" data-lang="it">IT</button></div><a href="#faulks" id="enter-faulks" aria-label="Enter the FAULKS world"><img src="/images/thc-intro-logo.webp" alt="Time Haven Club"><span class="enter-label" id="intro-enter-label">ENTER</span><span class="official-site-label">OFFICIAL WEB SITE</span></a><div class="intro-credit">COPYRIGHT 2027 THC <span>·</span> WEBSITE DESIGN BY SALVO AND ENZO</div></div>
+<div id="thc-intro"><div class="smoke" aria-hidden="true"></div><a href="#faulks" id="enter-faulks" aria-label="Enter the FAULKS world"><img src="/images/thc-intro-logo.webp" alt="Time Haven Club"><span class="enter-label" id="intro-enter-label">ENTER</span><span class="official-site-label">OFFICIAL WEB SITE</span><div class="language-switch intro-language" role="group" aria-label="Language"><button type="button" class="lang-choice" data-lang="en">EN</button><span></span><button type="button" class="lang-choice" data-lang="it">IT</button></div></a><div class="intro-credit">COPYRIGHT 2027 THC <span>·</span> WEBSITE DESIGN BY SALVO AND ENZO</div></div>
 
 <div id="thc-home" aria-label="Time Haven Club home page">
   <div class="home-grain" aria-hidden="true"></div>
@@ -502,7 +503,7 @@
   <div class="grain"></div>
   <header class="home-header">
     <a class="home-wordmark" href="#home-top" aria-label="Time Haven Club home"><img src="/images/thc-monogram.webp" alt="THC monogram"><img class="brand-wordmark" src="/images/thc-wordmark-home.png" alt="TIME HAVEN CLUB"></a>
-    <div class="home-nav-right"><nav><a href="#home-manifesto" data-i18n="navBand">THE BAND</a><a href="#home-next" data-i18n="navNext">NEXT CHAPTER</a></nav><div class="language-switch" role="group" aria-label="Language"><button type="button" class="lang-choice active" data-lang="en" aria-pressed="true">EN</button><span></span><button type="button" class="lang-choice" data-lang="it" aria-pressed="false">IT</button></div></div>
+    <div class="home-nav-right"><nav><a id="back-to-home" href="#home-top" data-i18n="faNavHome">HOME</a><a href="#home-manifesto" data-i18n="navBand">THE BAND</a><a href="#home-next" data-i18n="navNext">NEXT CHAPTER</a></nav><div class="language-switch" role="group" aria-label="Language"><button type="button" class="lang-choice active" data-lang="en" aria-pressed="true">EN</button><span></span><button type="button" class="lang-choice" data-lang="it" aria-pressed="false">IT</button></div></div>
   </header>
 
   <main>
@@ -745,14 +746,63 @@ html, body, #thc-intro, #thc-home, #faulks-site {
 </style>
 
 
+<style id="header-menu-after-wordmark">
+/* Menu e selettore lingua subito dopo la scritta TIME HAVEN CLUB */
+#thc-home .home-header, #faulks-site .home-header {
+  justify-content:flex-start !important;
+}
+#thc-home .home-wordmark, #faulks-site .home-wordmark {
+  margin:0 !important;
+  flex:0 0 auto !important;
+}
+#thc-home .home-nav-right, #faulks-site .home-nav-right {
+  margin-left:clamp(22px,3vw,42px) !important;
+  margin-right:0 !important;
+  flex:0 0 auto !important;
+}
+@media(max-width:800px) {
+  #thc-home .home-header, #faulks-site .home-header {
+    justify-content:flex-start !important;
+  }
+  #thc-home .home-nav-right, #faulks-site .home-nav-right {
+    margin-left:14px !important;
+    gap:10px !important;
+  }
+}
+@media(max-width:480px) {
+  #thc-home .home-nav-right, #faulks-site .home-nav-right {
+    margin-left:9px !important;
+    gap:6px !important;
+  }
+}
+</style>
+
+
+<style id="faulks-header-aligns-hero-copy">
+/* Allinea il bordo sinistro del logo in testata con il testo della hero sottostante */
+#faulks-site .home-header {
+  padding-left: max(24px, calc((100vw - 1180px) / 2)) !important;
+  padding-right: max(24px, calc((100vw - 1180px) / 2)) !important;
+}
+@media (max-width: 800px) {
+  #faulks-site .home-header { padding-left: 18px !important; padding-right: 18px !important; }
+}
+@media (max-width: 480px) {
+  #faulks-site .home-header { padding-left: 15px !important; padding-right: 15px !important; }
+}
+</style>
+
+
 <style id="thc-fix-ios-intro">
 /* Correzioni intro su telefoni (aggiunte in pubblicazione):
    - il logo appare solo in dissolvenza, senza blur/drop-shadow animati che su WebKit lo dipingono come un rettangolo bianco;
-   - ENTER e crediti arrivano subito dopo il logo (~2 s) invece che dopo ~4,5 s. Su desktop resta tutto com'era. */
+   - ENTER, "Official web site", selettore lingua e crediti arrivano subito dopo il logo (~2 s) invece che dopo ~4,5 s. Su desktop resta tutto com'era. */
 @media (max-width: 900px) and (prefers-reduced-motion: no-preference), (hover: none) and (prefers-reduced-motion: no-preference) {
   #thc-intro img { filter: none !important; animation: thc-logo-fade 1.2s ease-out .2s forwards !important; }
   #thc-intro .enter-label { animation-duration: .7s !important; animation-delay: 1.3s !important; }
   #thc-intro .intro-credit { animation-duration: .8s !important; animation-delay: 1.4s !important; }
+  #thc-intro .intro-language { animation-duration: .8s !important; animation-delay: 1.4s !important; }
+  #thc-intro .official-site-label { animation-duration: .7s !important; animation-delay: 1.35s !important; }
 }
 @media (max-width: 900px), (hover: none) {
   #thc-intro img, #thc-intro a:hover img { filter: none !important; }
