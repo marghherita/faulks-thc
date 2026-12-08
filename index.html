@@ -744,5 +744,17 @@ html, body, #thc-intro, #thc-home, #faulks-site {
 @media(max-width:480px){#faulks-site .home-header{padding:0 12px!important}#faulks-site .home-wordmark{gap:9px!important}#faulks-site .home-wordmark img:first-child{width:42px!important;height:40px!important;flex-basis:42px!important}#faulks-site .home-wordmark img.brand-wordmark{width:min(34vw,165px)!important;flex-basis:min(34vw,165px)!important}#faulks-site .home-nav-right{gap:7px!important}#faulks-site .home-nav-right nav{gap:7px!important}}
 </style>
 
+
+<style id="thc-fix-ios-intro">
+/* Correzione iPhone (aggiunta in pubblicazione): su telefoni e touch il logo dell'intro
+   appare solo in dissolvenza, senza blur/drop-shadow animati che su WebKit lo dipingono come un rettangolo bianco. */
+@media (max-width: 900px) and (prefers-reduced-motion: no-preference), (hover: none) and (prefers-reduced-motion: no-preference) {
+  #thc-intro img { filter: none !important; animation: thc-logo-fade 1.6s ease-out .35s forwards !important; }
+}
+@media (max-width: 900px), (hover: none) {
+  #thc-intro img, #thc-intro a:hover img { filter: none !important; }
+}
+@keyframes thc-logo-fade { from { opacity: 0 } to { opacity: 1 } }
+</style>
 </body>
 </html>
