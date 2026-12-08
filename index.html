@@ -263,6 +263,65 @@
   .home-nav-right{gap:7px !important}
 }
 
+
+/* Manifesto section: balanced editorial layout */
+#thc-home .home-manifesto{
+  width:min(100%,1320px);max-width:1320px;margin:0 auto;
+  padding:clamp(72px,8vw,112px) clamp(28px,5.2vw,76px) clamp(82px,8vw,116px);
+}
+#thc-home .home-manifesto-grid{
+  display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  column-gap:clamp(42px,6.2vw,92px);row-gap:36px;align-items:center;margin-top:30px;
+}
+#thc-home .manifesto-visual{min-width:0}
+#thc-home .home-manifesto h2{
+  max-width:680px;font-size:clamp(48px,5.2vw,76px);line-height:1.02;
+  letter-spacing:-.052em;margin:0 0 clamp(30px,3.8vw,48px);
+  transform:none;text-wrap:balance;
+}
+#thc-home .home-manifesto h2 em{white-space:normal}
+#thc-home .manifesto-live-photo{
+  width:100%;max-width:680px;margin:0;overflow:hidden;
+  border:1px solid rgba(190,205,225,.2);
+  background:rgba(255,255,255,.025);
+  box-shadow:0 24px 65px rgba(0,0,0,.32);
+}
+#thc-home .manifesto-live-photo img{
+  display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;
+}
+#thc-home .manifesto-copy{
+  width:100%;max-width:570px;justify-self:end;
+  padding:clamp(8px,1.5vw,20px) 0;
+}
+#thc-home .manifesto-copy p{
+  max-width:none;font-size:clamp(14px,.98vw,16px);line-height:1.9;
+  letter-spacing:.005em;color:#b5bdc8;
+}
+#thc-home .manifesto-copy .manifesto-album-intro{
+  margin-top:24px;padding-top:22px;border-top:1px solid rgba(190,205,225,.13);
+  color:#9faab9;
+}
+#thc-home .gathered-discover{
+  margin-top:30px;min-height:54px;gap:22px;font-size:9px;
+}
+#thc-home .gathered-discover:hover{gap:30px}
+@media(max-width:900px){
+  #thc-home .home-manifesto{padding:76px 6vw 86px}
+  #thc-home .home-manifesto-grid{grid-template-columns:minmax(0,1fr) minmax(0,.9fr);column-gap:34px}
+  #thc-home .home-manifesto h2{font-size:clamp(43px,5.8vw,60px)}
+}
+@media(max-width:700px){
+  #thc-home .home-manifesto{padding:64px 24px 74px}
+  #thc-home .home-manifesto-grid{grid-template-columns:1fr;gap:30px;margin-top:22px}
+  #thc-home .home-manifesto h2{font-size:clamp(43px,11vw,62px);margin-bottom:26px;line-height:1.02}
+  #thc-home .manifesto-live-photo{max-width:none}
+  #thc-home .manifesto-live-photo img{aspect-ratio:3/2}
+  #thc-home .manifesto-copy{max-width:none;justify-self:stretch;padding:0}
+  #thc-home .manifesto-copy p{font-size:14px;line-height:1.85}
+  #thc-home .manifesto-copy .manifesto-album-intro{margin-top:20px;padding-top:18px}
+  #thc-home .gathered-discover{margin-top:24px;width:100%;justify-content:space-between}
+}
+
 </style>
 
 <style>
@@ -427,7 +486,7 @@
     </section>
     <section class="home-manifesto" id="home-manifesto">
       <div class="home-section-label" data-i18n="manifestoLabel">A SOUND. A VISION. A JOURNEY.</div>
-      <div class="home-manifesto-grid"><div class="manifesto-visual"><h2 data-i18n="manifestoTitle">We create<br>worlds <em>in sound.</em></h2><figure class="manifesto-live-photo"><img src="/images/band-live.webp" alt="Time Haven Club dal vivo al Cinema Plaza, 2021"></figure></div><div class="manifesto-copy"><p data-i18n="manifestoText">Time Haven Club is an independent musical project exploring atmospheres, stories and soundscapes. Progressive rock, experimentation and freedom: every composition is a journey, every album a universe to explore.</p><p class="manifesto-album-intro" data-i18n="manifestoAlbumText">Our first album, <em>Gathered at Dusk</em>, is the place where this vision takes shape: a collection of musical landscapes in which rock opens up to emotion, contrasts and discovery. An invitation to leave the familiar behind and follow the music, wherever it may lead.</p><a class="gathered-discover" href="#gathered-at-dusk"><span data-i18n="gatheredButton">DISCOVER THE WORLD OF GATHERED AT DUSK</span><b aria-hidden="true">↗</b></a></div></div>
+      <div class="home-manifesto-grid"><div class="manifesto-visual"><h2 data-i18n="manifestoTitle">We create worlds<br><em>in sound.</em></h2><figure class="manifesto-live-photo"><img src="/images/band-live.webp" alt="Time Haven Club dal vivo al Cinema Plaza, 2021"></figure></div><div class="manifesto-copy"><p data-i18n="manifestoText">Time Haven Club is an independent musical project exploring atmospheres, stories and soundscapes. Progressive rock, experimentation and freedom: every composition is a journey, every album a universe to explore.</p><p class="manifesto-album-intro" data-i18n="manifestoAlbumText">Our first album, <em>Gathered at Dusk</em>, is the place where this vision takes shape: a collection of musical landscapes in which rock opens up to emotion, contrasts and discovery. An invitation to leave the familiar behind and follow the music, wherever it may lead.</p><a class="gathered-discover" href="#gathered-at-dusk"><span data-i18n="gatheredButton">DISCOVER THE WORLD OF GATHERED AT DUSK</span><b aria-hidden="true">↗</b></a></div></div>
       <div class="home-rule"><span></span><span data-i18n="motto">EST. IN MUSIC · TIME HAS NO END</span><span></span></div>
       <div class="gathered-world" id="gathered-at-dusk"><div class="gathered-world-kicker" data-i18n="gatheredKicker">THE FIRST CHAPTER · GATHERED AT DUSK</div><h3>Gathered <em>at Dusk</em></h3><p data-i18n="gatheredWorldText">A title that evokes the threshold between light and shadow, between what is ending and what is yet to come. <em>Gathered at Dusk</em> represents the first chapter of the Time Haven Club journey: an album to approach without haste, letting its sounds and atmospheres reveal their own path. It is the beginning of a musical identity built on curiosity, expressive freedom and the desire to create worlds that each listener can make their own.</p><figure class="gathered-cover"><img src="/images/gathered-at-dusk-cover.jpg" alt="Copertina dell'album Gathered at Dusk dei Time Haven Club"><figcaption>TIME HAVEN CLUB · GATHERED AT DUSK</figcaption></figure></div>
     </section>
@@ -441,18 +500,9 @@
 
 <div id="faulks-site">
   <div class="grain"></div>
-  <header>
-    <div class="wrap nav">
-      <a class="brand" href="#home" aria-label="Time Haven Club, home"><img src="/images/thc-monogram.webp" alt="THC monogram">
-        <img class="brand-wordmark" src="/images/thc-wordmark-faulks.png" alt="TIME HAVEN CLUB"></a>
-      <nav aria-label="Navigazione principale">
-        <a href="#home" id="back-to-home" data-i18n="faNavHome">HOME</a>
-        <a href="#faulks" data-i18n="faNavFaulks">FAULKS</a>
-        <a href="#racconto" data-i18n="faNavStory">Il racconto</a>
-        <a href="#novita" data-i18n="faNavNews">Novità</a>
-        <div class="language-switch fa-language" role="group" aria-label="Language"><button type="button" class="lang-choice" data-lang="en">EN</button><span></span><button type="button" class="lang-choice" data-lang="it">IT</button></div>
-      </nav>
-    </div>
+  <header class="home-header">
+    <a class="home-wordmark" href="#home-top" aria-label="Time Haven Club home"><img src="/images/thc-monogram.webp" alt="THC monogram"><img class="brand-wordmark" src="/images/thc-wordmark-home.png" alt="TIME HAVEN CLUB"></a>
+    <div class="home-nav-right"><nav><a href="#home-manifesto" data-i18n="navBand">THE BAND</a><a href="#home-next" data-i18n="navNext">NEXT CHAPTER</a></nav><div class="language-switch" role="group" aria-label="Language"><button type="button" class="lang-choice active" data-lang="en" aria-pressed="true">EN</button><span></span><button type="button" class="lang-choice" data-lang="it" aria-pressed="false">IT</button></div></div>
   </header>
 
   <main>
@@ -572,7 +622,7 @@
   faNavHome:'HOME',faNavFaulks:'FAULKS',faNavStory:'THE STORY',faNavNews:'NEWS',faEyebrow:'Time Haven Club · New concept album',faSubtitle:'A new story',faHeroBold:'We are back. And we have a story to tell.',faHeroCopy:'After a long pause, Time Haven Club resume their journey with a new album: a voyage through time, memory, fears and the desire to find oneself again.',faDiscoverConcept:'DISCOVER THE CONCEPT',faStay:'STAY WITH US',faArtLabel:'FAULKS · Official album artwork',faScroll:'Scroll to enter the story',faWhere:'WHERE DID WE LEAVE OFF?',faTimeTitle:'Time took a different path.',faPastLead:'After <em>Gathered at Dusk</em>, the reviews, live activity and return to songwriting, our journey encountered an unexpected pause.',faPause:'In the meantime, we had written a new album and wanted to present it live before its release. But we had to stop. Not by choice, but because life asked us to.',faReturn:'It was a period of silence and waiting, but also of reflection. Today we are here to reclaim our time.',faConcept:'THE CONCEPT',faConceptTitle:'A life to revisit. A path to find oneself again.',faConceptBold:'FAULKS is our new concept album.',faConceptP1:'It tells the story of an ordinary man looking back on his life through fears, regrets and small joys, before withdrawing in search of a way to find himself again.',faConceptP2:'In a daily life shaped by racing against time, material rewards and distance from one’s true self, our protagonist searches for a way out. For him, isolation is the path to rediscovering a lost balance: a way to tune his being to a world he can no longer recognize.',faQuote:'“A man in the crowd, invisible and yet full of stories.”',faNewVoice:'A NEW VOICE',faItalianSongs:'For the first time, some songs will be sung in Italian.',faItalianText:'A choice that brings the story closer to those who listen, without giving up the project’s progressive and international identity.',faBigNote:'The same identity. A new way to tell it.',faJourney:'THE JOURNEY CONTINUES',faOnlyBeginning:'This is only the beginning.',faUpdatesText:'We will soon share the tracklist, the official artwork, listening previews and the release dates. Stay with us: the new chapter of Time Haven Club is on its way.',faTracklist:'Tracklist',faCover:'Artwork',faPreviews:'Listening previews',faReleaseDate:'Release date',faFooterAlbum:'FAULKS · New concept album',faBackTop:'Back to top ↑'
  },
  it:{
-  homeTitle:'Dove la musica<br><em>diventa emozione.</em>',lead:'Nati a Catania, i Time Haven Club attingono all’intero universo rock, muovendosi liberamente tra strutture progressive, energia hard rock, aperture melodiche e paesaggi sonori più atmosferici e sperimentali. La loro musica nasce dal desiderio di costruire luoghi in cui l’ascoltatore possa entrare: ogni composizione si sviluppa come un racconto, attraversando momenti di intensità, riflessione e svolte inattese. Temi capaci di lasciare il segno, arrangiamenti espressivi e atmosfere curate invitano ad ascoltare oltre la superficie. Ne prende forma un viaggio personale, destinato a restare nella mente anche quando la musica si ferma: non soltanto come una melodia, ma come una sensazione, un’immagine, un momento che continua a vivere dentro di noi.',navBand:'LA BAND',navNext:'IL PROSSIMO CAPITOLO',manifestoLabel:'UN SUONO. UNA VISIONE. UN VIAGGIO.',manifestoTitle:'Creiamo<br>mondi <em>attraverso il suono.</em>',manifestoText:'Time Haven Club è un progetto musicale indipendente che attraversa atmosfere, racconti e paesaggi sonori. Muovendosi nell’intero universo del rock, la band intreccia strutture progressive, passaggi energici, aperture melodiche e momenti più intimi e contemplativi. La musica diventa così un viaggio: uno spazio in cui i contrasti si incontrano, le emozioni prendono forma e ogni ascoltatore può scoprire un mondo da vivere in prima persona.',manifestoAlbumText:'Il nostro primo album, <em>Gathered at Dusk</em>, è il luogo in cui questa visione prende forma: un insieme di paesaggi musicali in cui il rock si apre alle emozioni, ai contrasti e alla scoperta. Un invito a lasciare per un momento ciò che è familiare e seguire la musica, ovunque essa voglia condurci.',gatheredButton:'SCOPRI IL MONDO DI GATHERED AT DUSK',gatheredKicker:'IL PRIMO CAPITOLO · GATHERED AT DUSK',gatheredWorldText:'Un titolo che richiama la soglia tra luce e ombra, tra ciò che sta finendo e ciò che deve ancora arrivare. <em>Gathered at Dusk</em> rappresenta il primo capitolo del viaggio dei Time Haven Club: un album da attraversare senza fretta, lasciando che siano i suoni e le atmosfere a svelare il proprio percorso. È l’inizio di un’identità musicale fondata sulla curiosità, sulla libertà espressiva e sul desiderio di creare mondi nei quali ogni ascoltatore possa riconoscersi e trovare qualcosa di personale.',motto:'NATI NELLA MUSICA · IL TEMPO NON HA FINE',nextLabel:'IL PROSSIMO CAPITOLO · IN USCITA NEL 2027',nextText:'<strong>IN USCITA NEL 2027</strong><br><br>Un concept album che attraversa le molteplici sfumature del rock, intrecciando sonorità, influenze e atmosfere differenti. Ogni composizione accompagna l’ascoltatore in un viaggio suggestivo, capace di catturare l’attenzione e suscitare emozioni sempre nuove. L’energia del progressive incontra profondità cinematografiche e sfumature teatrali, dando vita a un universo musicale tutto da scoprire.',coming:'IN ARRIVO',discover:'SCOPRI',footerLine:'MUSICA INDIPENDENTE · FATTA CON PASSIONE',
+  homeTitle:'Dove la musica<br><em>diventa emozione.</em>',lead:'Nati a Catania, i Time Haven Club attingono all’intero universo rock, muovendosi liberamente tra strutture progressive, energia hard rock, aperture melodiche e paesaggi sonori più atmosferici e sperimentali. La loro musica nasce dal desiderio di costruire luoghi in cui l’ascoltatore possa entrare: ogni composizione si sviluppa come un racconto, attraversando momenti di intensità, riflessione e svolte inattese. Temi capaci di lasciare il segno, arrangiamenti espressivi e atmosfere curate invitano ad ascoltare oltre la superficie. Ne prende forma un viaggio personale, destinato a restare nella mente anche quando la musica si ferma: non soltanto come una melodia, ma come una sensazione, un’immagine, un momento che continua a vivere dentro di noi.',navBand:'LA BAND',navNext:'IL PROSSIMO CAPITOLO',manifestoLabel:'UN SUONO. UNA VISIONE. UN VIAGGIO.',manifestoTitle:'Creiamo mondi<br><em>attraverso il suono.</em>',manifestoText:'Time Haven Club è un progetto musicale indipendente che attraversa atmosfere, racconti e paesaggi sonori. Muovendosi nell’intero universo del rock, la band intreccia strutture progressive, passaggi energici, aperture melodiche e momenti più intimi e contemplativi. La musica diventa così un viaggio: uno spazio in cui i contrasti si incontrano, le emozioni prendono forma e ogni ascoltatore può scoprire un mondo da vivere in prima persona.',manifestoAlbumText:'Il nostro primo album, <em>Gathered at Dusk</em>, è il luogo in cui questa visione prende forma: un insieme di paesaggi musicali in cui il rock si apre alle emozioni, ai contrasti e alla scoperta. Un invito a lasciare per un momento ciò che è familiare e seguire la musica, ovunque essa voglia condurci.',gatheredButton:'SCOPRI IL MONDO DI GATHERED AT DUSK',gatheredKicker:'IL PRIMO CAPITOLO · GATHERED AT DUSK',gatheredWorldText:'Un titolo che richiama la soglia tra luce e ombra, tra ciò che sta finendo e ciò che deve ancora arrivare. <em>Gathered at Dusk</em> rappresenta il primo capitolo del viaggio dei Time Haven Club: un album da attraversare senza fretta, lasciando che siano i suoni e le atmosfere a svelare il proprio percorso. È l’inizio di un’identità musicale fondata sulla curiosità, sulla libertà espressiva e sul desiderio di creare mondi nei quali ogni ascoltatore possa riconoscersi e trovare qualcosa di personale.',motto:'NATI NELLA MUSICA · IL TEMPO NON HA FINE',nextLabel:'IL PROSSIMO CAPITOLO · IN USCITA NEL 2027',nextText:'<strong>IN USCITA NEL 2027</strong><br><br>Un concept album che attraversa le molteplici sfumature del rock, intrecciando sonorità, influenze e atmosfere differenti. Ogni composizione accompagna l’ascoltatore in un viaggio suggestivo, capace di catturare l’attenzione e suscitare emozioni sempre nuove. L’energia del progressive incontra profondità cinematografiche e sfumature teatrali, dando vita a un universo musicale tutto da scoprire.',coming:'IN ARRIVO',discover:'SCOPRI',footerLine:'MUSICA INDIPENDENTE · FATTA CON PASSIONE',
   faNavHome:'HOME',faNavFaulks:'FAULKS',faNavStory:'IL RACCONTO',faNavNews:'NOVITÀ',faEyebrow:'Time Haven Club · Nuovo concept album',faSubtitle:'Un nuovo racconto',faHeroBold:'Siamo tornati. E abbiamo qualcosa da raccontarvi.',faHeroCopy:'Dopo una lunga pausa, i Time Haven Club riprendono il proprio percorso con un nuovo album: un viaggio tra tempo, memoria, paure e desiderio di ritrovare se stessi.',faDiscoverConcept:'SCOPRI IL CONCEPT',faStay:'RESTA CON NOI',faArtLabel:'FAULKS · Copertina ufficiale dell’album',faScroll:'Scorri per entrare nel racconto',faWhere:'DOVE ERAVAMO RIMASTI?',faTimeTitle:'Il tempo ha preso una strada diversa.',faPastLead:'Dopo <em>Gathered at Dusk</em>, le recensioni, l’attività live e il ritorno alla scrittura, la nostra strada ha incontrato una pausa inattesa.',faPause:'Nel frattempo avevamo scritto un nuovo album e desideravamo presentarlo dal vivo prima della pubblicazione. Ma ci siamo dovuti fermare. Non per scelta, ma perché la vita ci ha chiesto di farlo.',faReturn:'È stato un periodo di silenzio e attesa, ma anche di riflessione. Oggi siamo qui per riprenderci il tempo.',faConcept:'IL CONCEPT',faConceptTitle:'Una vita da rileggere. Una strada per ritrovarsi.',faConceptBold:'FAULKS è il nostro nuovo concept album.',faConceptP1:'È il racconto di un uomo qualunque che ripercorre la propria vita tra paure, rimpianti e piccole gioie, prima di isolarsi, cercando un modo per ritrovare se stesso.',faConceptP2:'In una quotidianità fatta di corse contro il tempo, gratificazioni materiali e distanza dalla propria essenza, il nostro uomo cerca una via d’uscita. Per lui, isolarsi è la strada per ritrovare quell’equilibrio perduto: lo strumento giusto per accordare il proprio essere a un mondo che non riesce più a riconoscere.',faQuote:'“Un uomo tra la folla, invisibile eppure pieno di storie.”',faNewVoice:'UNA NUOVA VOCE',faItalianSongs:'Per la prima volta, alcune canzoni saranno cantate in italiano.',faItalianText:'Una scelta che avvicina il racconto a chi lo ascolta, senza rinunciare all’identità progressive e internazionale del progetto.',faBigNote:'La stessa identità. Un nuovo modo di raccontarla.',faJourney:'IL VIAGGIO CONTINUA',faOnlyBeginning:'Questo è solo l’inizio.',faUpdatesText:'Condivideremo presto la tracklist, la copertina ufficiale, alcune anteprime di ascolto e le date di pubblicazione. Restate con noi: il nuovo capitolo dei Time Haven Club sta arrivando.',faTracklist:'Tracklist',faCover:'Copertina',faPreviews:'Anteprime di ascolto',faReleaseDate:'Data di pubblicazione',faFooterAlbum:'FAULKS · Nuovo concept album',faBackTop:'Torna all’inizio ↑'
  }
  };
@@ -610,5 +660,89 @@ html, body { min-height: 100%; background: var(--intro-page-bg) !important; back
 #thc-home .home-art-caption{width:min(100%,560px)}
 @media(max-width:760px){#thc-home .home-art-wrap{width:100%;padding:12px 8px 30px}#thc-home .home-art-frame{width:100%;max-width:560px;aspect-ratio:auto}#thc-home .home-art-frame img{width:100%;height:auto;object-fit:contain}}
 </style>
+
+<style id="smooth-glossy-uniform-background">
+/* Sfondo più uniforme e satinato: elimina grana, rumore e trame ripetute */
+:root {
+  --intro-page-bg: radial-gradient(ellipse at 50% 0%, rgba(80,94,119,.16) 0%, transparent 48%),
+                   linear-gradient(135deg, #080a0f 0%, #0b0e14 48%, #07090d 100%);
+}
+html, body, #thc-intro, #thc-home, #faulks-site {
+  background: var(--intro-page-bg) !important;
+  background-color: #090b10 !important;
+  background-attachment: fixed !important;
+}
+.grain, .home-grain { display: none !important; opacity: 0 !important; }
+#thc-home:before, #faulks-site:before, #thc-intro:before {
+  background: radial-gradient(ellipse at 50% 8%, rgba(125,143,171,.075), transparent 58%) !important;
+  opacity: .8 !important;
+  mask-image: none !important;
+}
+#thc-home:after, #faulks-site:after {
+  background: none !important; opacity: 0 !important;
+}
+</style>
+
+
+<style id="aligned-home-sections">
+/* Griglia comune: tutte le sezioni della homepage condividono la stessa guida sinistra/destra */
+#thc-home { --home-content-max: 1240px; --home-side-gutter: max(28px, calc((100vw - var(--home-content-max)) / 2)); }
+#thc-home .home-hero {
+  width:100% !important; max-width:none !important; margin:0 !important;
+  padding-left:var(--home-side-gutter) !important; padding-right:var(--home-side-gutter) !important;
+}
+#thc-home .home-manifesto {
+  width:100% !important; max-width:none !important; margin:0 !important;
+  padding-left:var(--home-side-gutter) !important; padding-right:var(--home-side-gutter) !important;
+}
+#thc-home .home-manifesto-grid { width:100%; max-width:var(--home-content-max); margin-left:auto; margin-right:auto; }
+#thc-home .home-next {
+  padding-left:var(--home-side-gutter) !important; padding-right:var(--home-side-gutter) !important;
+}
+#thc-home .home-next-text { width:100%; max-width:var(--home-content-max); }
+#thc-home .home-footer {
+  width:calc(100% - (2 * var(--home-side-gutter))) !important; max-width:var(--home-content-max) !important;
+  margin-left:auto !important; margin-right:auto !important; padding:28px 0 !important;
+}
+#thc-home .home-header {
+  width:100% !important; max-width:none !important; padding-left:var(--home-side-gutter) !important; padding-right:var(--home-side-gutter) !important;
+}
+@media (max-width:760px) {
+  #thc-home { --home-side-gutter:22px; }
+  #thc-home .home-hero, #thc-home .home-manifesto, #thc-home .home-next {
+    padding-left:var(--home-side-gutter) !important; padding-right:var(--home-side-gutter) !important;
+  }
+  #thc-home .home-footer { width:calc(100% - 44px) !important; padding:25px 0 !important; }
+}
+@media (max-width:390px) { #thc-home { --home-side-gutter:18px; } #thc-home .home-footer { width:calc(100% - 36px) !important; } }
+</style>
+
+<style id="gathered-section-alignment">
+/* Gathered at Dusk: allinea il blocco alla stessa guida sinistra delle altre sezioni */
+#thc-home .gathered-world {
+  width:100% !important;
+  max-width:850px !important;
+  margin:78px 0 0 !important;
+  padding:30px 0 0 !important;
+  border-left:0 !important;
+  justify-self:start !important;
+  box-sizing:border-box;
+}
+#thc-home .gathered-world > * { margin-left:0; }
+@media (max-width:760px) {
+  #thc-home .gathered-world { margin-top:55px !important; padding:24px 0 0 !important; }
+}
+
+/* Shared header system: FAULKS mirrors the THC homepage header */
+#faulks-site .home-header{height:88px!important;padding:0 6vw!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:28px!important;min-height:0!important}
+#faulks-site .home-wordmark{display:flex!important;flex-direction:row!important;align-items:center!important;justify-content:flex-start!important;width:auto!important;height:auto!important;flex:0 0 auto!important;gap:28px!important;margin:0!important}
+#faulks-site .home-wordmark img:first-child{display:block!important;width:76px!important;height:68px!important;flex:0 0 76px!important;object-fit:contain!important}
+#faulks-site .home-wordmark img.brand-wordmark{display:block!important;width:340px!important;height:auto!important;max-width:none!important;max-height:none!important;flex:0 0 340px!important;object-fit:contain!important}
+#faulks-site .home-nav-right{display:flex!important;align-items:center!important;gap:26px!important;margin-left:auto!important;flex:0 0 auto!important}
+#faulks-site .home-nav-right nav{display:flex!important;align-items:center!important;gap:26px!important}
+@media(max-width:800px){#faulks-site .home-header{height:76px!important;padding:0 20px!important;gap:14px!important}#faulks-site .home-wordmark{gap:14px!important}#faulks-site .home-wordmark img:first-child{width:56px!important;height:52px!important;flex-basis:56px!important}#faulks-site .home-wordmark img.brand-wordmark{width:min(36vw,250px)!important;flex-basis:min(36vw,250px)!important}#faulks-site .home-nav-right{gap:12px!important}#faulks-site .home-nav-right nav{gap:12px!important}}
+@media(max-width:480px){#faulks-site .home-header{padding:0 12px!important}#faulks-site .home-wordmark{gap:9px!important}#faulks-site .home-wordmark img:first-child{width:42px!important;height:40px!important;flex-basis:42px!important}#faulks-site .home-wordmark img.brand-wordmark{width:min(34vw,165px)!important;flex-basis:min(34vw,165px)!important}#faulks-site .home-nav-right{gap:7px!important}#faulks-site .home-nav-right nav{gap:7px!important}}
+</style>
+
 </body>
 </html>
