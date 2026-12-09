@@ -2730,10 +2730,31 @@ html, body, #thc-intro, #thc-home, #faulks-site {
 @keyframes thc-logo-fade { from { opacity: 0 } to { opacity: 1 } }
 </style>
 <style id="thc-fix-faulks-header">
-/* Correzione aggiunta in pubblicazione: sui telefoni la testata della pagina FAULKS va su due righe,
-   ma un'altezza fissa di 76px la tagliava e la sezione sotto copriva il menu (HOME non cliccabile). */
+/* Correzione aggiunta in pubblicazione: sotto i 650px la testata di home e pagina FAULKS sta su una sola riga
+   (monogramma, scritta, menu ed EN/IT rimpiccioliti in proporzione alla larghezza dello schermo). */
 @media (max-width: 650px) {
-  #faulks-site > header.home-header { height: auto !important; min-height: 76px !important; }
+  #thc-home .home-header, #faulks-site > header.home-header {
+    flex-wrap: nowrap !important; justify-content: space-between !important;
+    height: auto !important; min-height: 0 !important;
+    padding-top: 12px !important; padding-bottom: 12px !important;
+    column-gap: 2vw !important; row-gap: 0 !important;
+  }
+  #thc-home .home-wordmark, #faulks-site .home-wordmark { gap: 1.6vw !important; flex: 0 1 auto !important; min-width: 0 !important; }
+  #thc-home .home-wordmark img.brand-symbol, #faulks-site .home-wordmark img.brand-symbol { width: clamp(24px, 8vw, 44px) !important; height: auto !important; flex: 0 0 auto !important; }
+  #thc-home .home-wordmark img.brand-wordmark, #faulks-site .home-wordmark img.brand-wordmark { flex: 0 1 clamp(70px, 23vw, 150px) !important; width: auto !important; min-width: 0 !important; height: auto !important; object-fit: contain !important; }
+  #thc-home .home-nav-right, #faulks-site .home-nav-right {
+    width: auto !important; flex: 0 0 auto !important; margin: 0 0 0 auto !important;
+    gap: 1.8vw !important; justify-content: flex-end !important;
+  }
+  #thc-home .home-header nav, #faulks-site .home-header nav { gap: 1.8vw !important; }
+  #thc-home .home-header nav a, #faulks-site .home-header nav a { font-size: clamp(5px, 1.55vw, 8px) !important; letter-spacing: .06em !important; }
+  #thc-home .language-switch, #faulks-site .language-switch { min-height: 0 !important; }
+  #thc-home .language-switch button, #faulks-site .language-switch button {
+    min-width: 0 !important; height: clamp(18px, 5.6vw, 30px) !important;
+    padding: 0 clamp(4px, 1.3vw, 8px) !important;
+    font-size: clamp(5px, 1.55vw, 8px) !important; letter-spacing: .08em !important;
+  }
+  #thc-home .language-switch > span, #faulks-site .language-switch > span { height: clamp(8px, 2.6vw, 17px) !important; }
 }
 </style>
 </body>
