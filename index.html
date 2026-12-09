@@ -3,7 +3,6 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/jpg" href="/src/assets/images/favicon.jpg">
   <meta name="theme-color" content="#090a0b">
   <meta name="description" content="FAULKS, il nuovo concept album dei Time Haven Club. Siamo tornati. E abbiamo qualcosa da raccontarvi.">
   <title>FAULKS — Time Haven Club</title>
@@ -451,6 +450,1786 @@
 #thc-home .manifesto-live-photo img{display:block;width:100%;height:auto;object-fit:cover;filter:saturate(.88) contrast(1.04)}
 @media(max-width:760px){#thc-home .manifesto-live-photo{width:min(100%,520px);margin:26px auto 0}}
 </style>
+
+<style>
+/* Full Time Haven Club wordmark in homepage and FAULKS headers */
+.home-wordmark { width: clamp(190px, 23vw, 270px) !important; height: 94px !important; }
+.home-wordmark img.brand-full-logo {
+  display:block !important; width:100% !important; height:100% !important;
+  max-width:100% !important; max-height:100% !important; flex:0 1 auto !important;
+  object-fit:contain !important;
+}
+@media(max-width:800px) {
+  .home-wordmark { width:min(42vw, 210px) !important; height:76px !important; }
+}
+@media(max-width:480px) {
+  .home-wordmark { width:min(43vw, 165px) !important; height:62px !important; }
+}
+</style>
+
+
+<style>
+/* Layout armonizzato della sezione manifesto Time Haven Club */
+#thc-home .home-manifesto {
+  width: min(100%, 1540px) !important;
+  max-width: 1540px !important;
+  margin: 0 auto !important;
+  padding: clamp(76px, 7.5vw, 112px) clamp(28px, 6vw, 92px) clamp(84px, 8vw, 120px) !important;
+  border-top: 1px solid rgba(210,220,235,.12);
+}
+#thc-home .home-manifesto > .home-section-label {
+  display: block;
+  margin-bottom: clamp(28px, 3vw, 42px);
+  color: #9daaba;
+  font-size: 9px;
+  letter-spacing: .3em;
+}
+#thc-home .home-manifesto-grid {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.06fr) minmax(0, .94fr) !important;
+  column-gap: clamp(48px, 6.5vw, 108px) !important;
+  row-gap: 48px !important;
+  align-items: center !important;
+  margin-top: 0 !important;
+}
+#thc-home .home-manifesto h2 {
+  max-width: 760px;
+  margin: 0 0 clamp(30px, 3.2vw, 42px) !important;
+  font-size: clamp(46px, 5.1vw, 74px) !important;
+  line-height: 1.02 !important;
+  letter-spacing: -.055em !important;
+  font-weight: 300 !important;
+  transform: none !important;
+  text-wrap: balance;
+}
+#thc-home .home-manifesto h2 em {
+  display: inline-block;
+  color: #aab8ca !important;
+  font-weight: 400 !important;
+}
+#thc-home .manifesto-live-photo {
+  width: 100% !important;
+  max-width: 720px !important;
+  margin: 0 !important;
+  overflow: hidden;
+  border: 1px solid rgba(190,205,225,.2) !important;
+  background: #080b11;
+  box-shadow: 0 24px 70px rgba(0,0,0,.4) !important;
+}
+#thc-home .manifesto-live-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  height: auto;
+  object-fit: cover;
+  filter: saturate(.9) contrast(1.05);
+}
+#thc-home .manifesto-copy {
+  width: 100%;
+  max-width: 640px !important;
+  justify-self: stretch !important;
+  align-self: center;
+  padding: 4px 0 0 !important;
+}
+#thc-home .manifesto-copy p {
+  max-width: none !important;
+  margin: 0 0 22px !important;
+  color: #b7bfca !important;
+  font-size: clamp(14px, 1.02vw, 16px) !important;
+  line-height: 1.9 !important;
+  letter-spacing: .005em;
+}
+#thc-home .manifesto-copy .manifesto-album-intro {
+  margin-top: 28px !important;
+  padding-top: 26px;
+  border-top: 1px solid rgba(190,205,225,.14);
+  color: #9faab9 !important;
+}
+#thc-home .gathered-discover {
+  display: flex !important;
+  width: fit-content;
+  min-width: min(100%, 360px);
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  margin-top: 32px !important;
+  padding: 17px 0 !important;
+  border-top: 1px solid rgba(198,211,229,.32);
+  border-bottom: 1px solid rgba(198,211,229,.18);
+  font-size: 9px;
+  line-height: 1.5;
+}
+#thc-home .gathered-discover:hover { gap: 32px; }
+@media (max-width: 900px) {
+  #thc-home .home-manifesto {
+    padding: 78px 5vw 88px !important;
+  }
+  #thc-home .home-manifesto-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, .95fr) !important;
+    column-gap: 36px !important;
+  }
+  #thc-home .home-manifesto h2 {
+    font-size: clamp(42px, 5.4vw, 58px) !important;
+  }
+  #thc-home .manifesto-copy p {
+    font-size: 14px !important;
+    line-height: 1.82 !important;
+  }
+}
+@media (max-width: 700px) {
+  #thc-home .home-manifesto {
+    padding: 66px 24px 76px !important;
+  }
+  #thc-home .home-manifesto-grid {
+    grid-template-columns: 1fr !important;
+    gap: 34px !important;
+  }
+  #thc-home .home-manifesto h2 {
+    max-width: 600px;
+    margin-bottom: 26px !important;
+    font-size: clamp(42px, 10.5vw, 60px) !important;
+    line-height: 1.02 !important;
+  }
+  #thc-home .manifesto-live-photo {
+    width: 100% !important;
+    max-width: none !important;
+  }
+  #thc-home .manifesto-copy {
+    max-width: none !important;
+    padding-top: 0 !important;
+  }
+  #thc-home .manifesto-copy p {
+    font-size: 14px !important;
+    line-height: 1.85 !important;
+    margin-bottom: 18px !important;
+  }
+  #thc-home .manifesto-copy .manifesto-album-intro {
+    margin-top: 22px !important;
+    padding-top: 20px;
+  }
+  #thc-home .gathered-discover {
+    width: 100%;
+    min-width: 0;
+    margin-top: 24px !important;
+  }
+}
+</style>
+
+
+<style id="uniform-thc-header-lockup-and-navigation">
+/* Un'unica testata per homepage Time Haven Club e pagina FAULKS */
+#thc-home .home-header,
+#faulks-site .home-header {
+  min-height: 92px !important;
+  height: 92px !important;
+  width: 100% !important;
+  max-width: 1380px !important;
+  margin: 0 auto !important;
+  padding: 0 clamp(28px, 5vw, 72px) !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 0 !important;
+  border-bottom: 1px solid rgba(220,228,240,.12) !important;
+  box-sizing: border-box !important;
+}
+#thc-home .home-wordmark,
+#faulks-site .home-wordmark {
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: 15px !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  text-decoration: none !important;
+  line-height: 0 !important;
+}
+#thc-home .home-wordmark img.brand-symbol,
+#faulks-site .home-wordmark img.brand-symbol {
+  display: block !important;
+  width: 66px !important;
+  height: 62px !important;
+  max-width: none !important;
+  max-height: none !important;
+  flex: 0 0 66px !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 2px 9px rgba(0,0,0,.4)) !important;
+  opacity: .97 !important;
+}
+#thc-home .home-wordmark img.brand-wordmark,
+#faulks-site .home-wordmark img.brand-wordmark {
+  display: block !important;
+  width: clamp(150px, 15vw, 205px) !important;
+  height: auto !important;
+  max-width: none !important;
+  max-height: none !important;
+  flex: 0 0 auto !important;
+  object-fit: contain !important;
+  opacity: .97 !important;
+}
+#thc-home .home-nav-right,
+#faulks-site .home-nav-right {
+  display: flex !important;
+  flex: 0 0 auto !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: clamp(18px, 2.8vw, 40px) !important;
+  margin: 0 0 0 clamp(34px, 4vw, 58px) !important;
+  padding: 0 !important;
+}
+#thc-home .home-header nav,
+#faulks-site .home-header nav {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  gap: clamp(20px, 2.9vw, 42px) !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+#thc-home .home-header nav a,
+#faulks-site .home-header nav a {
+  display: inline-block !important;
+  color: #b7c0cc !important;
+  font-family: Inter, "Segoe UI", Arial, sans-serif !important;
+  font-size: 9px !important;
+  font-weight: 500 !important;
+  line-height: 1.2 !important;
+  letter-spacing: .24em !important;
+  text-transform: uppercase !important;
+  white-space: nowrap !important;
+  text-decoration: none !important;
+  transition: color .25s ease !important;
+}
+#thc-home .home-header nav a:hover,
+#faulks-site .home-header nav a:hover { color: #fff !important; }
+#thc-home .language-switch,
+#faulks-site .language-switch {
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 0 !important;
+  min-height: 42px !important;
+  border: 1px solid rgba(190,205,225,.2) !important;
+  background: rgba(255,255,255,.015) !important;
+}
+#thc-home .language-switch button,
+#faulks-site .language-switch button {
+  min-width: 42px !important;
+  height: 40px !important;
+  padding: 0 10px !important;
+  border: 0 !important;
+  background: transparent !important;
+  color: #929eae !important;
+  font-family: Inter, "Segoe UI", Arial, sans-serif !important;
+  font-size: 9px !important;
+  font-weight: 500 !important;
+  letter-spacing: .18em !important;
+  cursor: pointer !important;
+}
+#thc-home .language-switch button.active,
+#faulks-site .language-switch button.active { color: #f0f1f3 !important; }
+#thc-home .language-switch > span,
+#faulks-site .language-switch > span {
+  width: 1px !important;
+  height: 17px !important;
+  background: rgba(190,205,225,.2) !important;
+}
+@media (max-width: 900px) {
+  #thc-home .home-header, #faulks-site .home-header {
+    height: 82px !important; min-height: 82px !important;
+    padding: 0 22px !important;
+  }
+  #thc-home .home-wordmark, #faulks-site .home-wordmark { gap: 10px !important; }
+  #thc-home .home-wordmark img.brand-symbol,
+  #faulks-site .home-wordmark img.brand-symbol {
+    width: 54px !important; height: 52px !important; flex-basis: 54px !important;
+  }
+  #thc-home .home-wordmark img.brand-wordmark,
+  #faulks-site .home-wordmark img.brand-wordmark {
+    width: clamp(118px, 18vw, 160px) !important;
+  }
+  #thc-home .home-nav-right, #faulks-site .home-nav-right {
+    margin-left: 22px !important; gap: 14px !important;
+  }
+  #thc-home .home-header nav, #faulks-site .home-header nav { gap: 15px !important; }
+  #thc-home .home-header nav a, #faulks-site .home-header nav a {
+    font-size: 8px !important; letter-spacing: .16em !important;
+  }
+}
+@media (max-width: 650px) {
+  #thc-home .home-header, #faulks-site .home-header {
+    min-height: 76px !important; height: auto !important;
+    padding: 10px 16px !important; flex-wrap: wrap !important;
+    row-gap: 9px !important;
+  }
+  #thc-home .home-wordmark, #faulks-site .home-wordmark { gap: 8px !important; }
+  #thc-home .home-wordmark img.brand-symbol,
+  #faulks-site .home-wordmark img.brand-symbol {
+    width: 43px !important; height: 40px !important; flex-basis: 43px !important;
+  }
+  #thc-home .home-wordmark img.brand-wordmark,
+  #faulks-site .home-wordmark img.brand-wordmark { width: 122px !important; }
+  #thc-home .home-nav-right, #faulks-site .home-nav-right {
+    margin-left: auto !important; gap: 8px !important;
+  }
+  #thc-home .home-header nav, #faulks-site .home-header nav { gap: 9px !important; }
+  #thc-home .home-header nav a, #faulks-site .home-header nav a {
+    font-size: 7px !important; letter-spacing: .1em !important;
+  }
+  #thc-home .language-switch, #faulks-site .language-switch { min-height: 32px !important; }
+  #thc-home .language-switch button, #faulks-site .language-switch button {
+    min-width: 30px !important; height: 30px !important; padding: 0 6px !important;
+    font-size: 8px !important;
+  }
+}
+@media (max-width: 420px) {
+  #thc-home .home-header, #faulks-site .home-header {
+    justify-content: center !important;
+  }
+  #thc-home .home-nav-right, #faulks-site .home-nav-right {
+    width: 100% !important; justify-content: center !important; margin: 2px 0 0 !important;
+  }
+}
+</style>
+
+
+<style id="faulks-header-align-with-hero-title">
+/* Nella pagina FAULKS il bordo sinistro del logo coincide con quello del titolo FAULKS */
+#faulks-site > header.home-header {
+  width: min(var(--max, 1180px), calc(100% - 48px)) !important;
+  max-width: var(--max, 1180px) !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  padding-left: 0 !important;
+  padding-right: 0 !important;
+}
+@media (max-width: 650px) {
+  #faulks-site > header.home-header {
+    width: calc(100% - 32px) !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
+}
+</style>
+
+
+<style id="gathered-audio-player-style">
+#thc-home .gathered-listen{width:min(100%,650px);margin:38px auto 0 0;padding:24px 26px 18px;border:1px solid rgba(180,195,216,.18);background:linear-gradient(145deg,rgba(18,22,29,.82),rgba(7,9,13,.72));box-shadow:0 20px 55px rgba(0,0,0,.2)}
+#thc-home .gathered-listen-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:15px;padding-bottom:16px;border-bottom:1px solid rgba(180,195,216,.16)}
+#thc-home .gathered-listen-kicker{font-size:9px;letter-spacing:.25em;color:#d4c6a5}
+#thc-home .gathered-listen-heading p{margin:7px 0 0;color:#8994a4;font-size:11px;line-height:1.5}
+#thc-home .gathered-listen-mark{font-size:8px;letter-spacing:.2em;color:#758296;white-space:nowrap}
+#thc-home .gathered-track{display:flex;align-items:center;gap:15px;padding:12px 0;border-bottom:1px solid rgba(180,195,216,.10)}
+#thc-home .gathered-track:last-child{border-bottom:0}
+#thc-home .gathered-play{width:34px;height:34px;flex:0 0 34px;border:1px solid rgba(205,190,157,.52);border-radius:50%;background:transparent;color:#d8c9a8;display:grid;place-items:center;cursor:pointer;transition:background .22s ease,color .22s ease,border-color .22s ease,transform .22s ease}
+#thc-home .gathered-play:hover,#thc-home .gathered-track.is-playing .gathered-play{background:#c9b991;color:#101116;border-color:#c9b991;transform:scale(1.04)}
+#thc-home .gathered-play .play-symbol{font-size:11px;line-height:1;margin-left:2px}
+#thc-home .gathered-track.is-playing .play-symbol{margin-left:0}
+#thc-home .gathered-track-main{min-width:0;flex:1}
+#thc-home .gathered-track-title{color:#e4e6e9;font-size:13px;letter-spacing:.015em}
+#thc-home .gathered-track-meta{margin-top:4px;color:#7f8b9b;font-size:8px;letter-spacing:.16em}
+#thc-home .gathered-track-meta>span:first-child{padding:0 4px;color:#b8a987}
+#thc-home .gathered-track-progress{height:2px;margin-top:8px;background:rgba(180,195,216,.15);overflow:hidden}
+#thc-home .gathered-track-progress span{display:block;width:0;height:100%;background:linear-gradient(90deg,#9ba9bd,#d7c49b);transition:width .12s linear}
+#thc-home .gathered-track-time{color:#8994a4;font-size:10px;font-variant-numeric:tabular-nums;min-width:30px;text-align:right}
+@media(max-width:760px){#thc-home .gathered-listen{padding:19px 16px 13px;margin-top:28px}#thc-home .gathered-listen-heading{align-items:flex-start}#thc-home .gathered-listen-mark{font-size:7px}#thc-home .gathered-track{gap:11px;padding:11px 0}}
+</style>
+
+
+<style id="gathered-cover-player-two-column-layout">
+/* Sezione album: descrizione sopra, copertina e player affiancati */
+#thc-home .gathered-world {
+  display: grid !important;
+  grid-template-columns: minmax(0, 440px) minmax(340px, 1fr) !important;
+  column-gap: clamp(30px, 4vw, 64px) !important;
+  row-gap: 22px !important;
+  align-items: center !important;
+  width: 100% !important;
+  max-width: 1120px !important;
+}
+#thc-home .gathered-world > .gathered-world-kicker,
+#thc-home .gathered-world > h3,
+#thc-home .gathered-world > p {
+  grid-column: 1 / -1 !important;
+}
+#thc-home .gathered-world > .gathered-world-kicker { margin-bottom: 0 !important; }
+#thc-home .gathered-world > h3 { margin-bottom: 0 !important; }
+#thc-home .gathered-world > p { max-width: 900px !important; }
+#thc-home .gathered-world > .gathered-cover {
+  grid-column: 1 !important;
+  grid-row: auto !important;
+  align-self: center !important;
+  width: 100% !important;
+  max-width: 440px !important;
+  margin: 0 !important;
+}
+#thc-home .gathered-world > .gathered-listen {
+  grid-column: 2 !important;
+  grid-row: auto !important;
+  align-self: center !important;
+  width: 100% !important;
+  max-width: 620px !important;
+  margin: 0 !important;
+}
+@media (max-width: 850px) {
+  #thc-home .gathered-world {
+    grid-template-columns: minmax(0, 1fr) !important;
+    row-gap: 25px !important;
+  }
+  #thc-home .gathered-world > .gathered-world-kicker,
+  #thc-home .gathered-world > h3,
+  #thc-home .gathered-world > p,
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen {
+    grid-column: 1 !important;
+  }
+  #thc-home .gathered-world > .gathered-cover {
+    width: min(100%, 440px) !important;
+    margin: 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-listen {
+    width: 100% !important;
+    max-width: 620px !important;
+    margin: 0 !important;
+  }
+}
+</style>
+
+
+<style id="gathered-player-match-cover-height">
+/* Player alto quanto la copertina; 4 brani in ciascuna delle due colonne */
+#thc-home .gathered-world {
+  align-items: stretch !important;
+}
+#thc-home .gathered-world > .gathered-cover,
+#thc-home .gathered-world > .gathered-listen {
+  align-self: stretch !important;
+  height: 100% !important;
+  box-sizing: border-box !important;
+}
+#thc-home .gathered-world > .gathered-cover {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+}
+#thc-home .gathered-world > .gathered-cover img {
+  width: 100% !important;
+  height: auto !important;
+}
+#thc-home .gathered-world > .gathered-listen {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  min-height: 0 !important;
+  padding: 18px 20px 14px !important;
+}
+#thc-home .gathered-listen-heading {
+  flex: 0 0 auto !important;
+  margin-bottom: 8px !important;
+  padding-bottom: 10px !important;
+}
+#thc-home .gathered-tracklist {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  display: grid !important;
+  grid-auto-flow: column !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  grid-template-rows: repeat(4, minmax(0, 1fr)) !important;
+  column-gap: 18px !important;
+  row-gap: 0 !important;
+}
+#thc-home .gathered-track {
+  min-width: 0 !important;
+  min-height: 0 !important;
+  gap: 9px !important;
+  padding: 7px 0 !important;
+  box-sizing: border-box !important;
+}
+#thc-home .gathered-play {
+  width: 29px !important;
+  height: 29px !important;
+  flex: 0 0 29px !important;
+}
+#thc-home .gathered-track-title {
+  font-size: 11px !important;
+  line-height: 1.3 !important;
+}
+#thc-home .gathered-track-meta {
+  font-size: 7px !important;
+  letter-spacing: .11em !important;
+  margin-top: 3px !important;
+}
+#thc-home .gathered-track-progress {
+  margin-top: 5px !important;
+}
+#thc-home .gathered-track-time {
+  min-width: 26px !important;
+  font-size: 9px !important;
+}
+@media (max-width: 850px) {
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen {
+    height: auto !important;
+  }
+  #thc-home .gathered-world > .gathered-listen {
+    min-height: 430px !important;
+  }
+  #thc-home .gathered-tracklist {
+    grid-template-columns: minmax(0, 1fr) !important;
+    grid-template-rows: none !important;
+    grid-auto-flow: row !important;
+  }
+  #thc-home .gathered-track {
+    min-height: 58px !important;
+    padding: 9px 0 !important;
+  }
+  #thc-home .gathered-track-title { font-size: 13px !important; }
+  #thc-home .gathered-track-meta { font-size: 8px !important; }
+}
+</style>
+
+
+<style id="gathered-player-exact-image-edge-alignment">
+/* Allinea il bordo superiore e inferiore del player ai bordi della sola immagine */
+#thc-home .gathered-world {
+  align-items: stretch !important;
+}
+#thc-home .gathered-world > .gathered-cover {
+  position: relative !important;
+  align-self: stretch !important;
+  height: auto !important;
+  min-height: 0 !important;
+  justify-content: flex-start !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+#thc-home .gathered-world > .gathered-cover img {
+  display: block !important;
+  width: 100% !important;
+  height: auto !important;
+  margin: 0 !important;
+}
+#thc-home .gathered-world > .gathered-cover figcaption {
+  position: absolute !important;
+  top: calc(100% + 13px) !important;
+  left: 0 !important;
+  right: 0 !important;
+  margin: 0 !important;
+}
+#thc-home .gathered-world > .gathered-listen {
+  align-self: stretch !important;
+  height: auto !important;
+  min-height: 0 !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+}
+@media (max-width: 850px) {
+  #thc-home .gathered-world > .gathered-cover {
+    height: auto !important;
+  }
+  #thc-home .gathered-world > .gathered-cover figcaption {
+    position: static !important;
+    margin-top: 13px !important;
+  }
+  #thc-home .gathered-world > .gathered-listen {
+    height: auto !important;
+  }
+}
+</style>
+
+
+<style id="gathered-discogs-purchase-card">
+/* Acquisto album: affiancato alla tracklist */
+#thc-home .gathered-listen {
+  display:grid !important;
+  grid-template-columns:minmax(0,1fr) 178px !important;
+  grid-template-rows:auto minmax(0,1fr) !important;
+  column-gap:18px !important;
+  align-items:stretch !important;
+}
+#thc-home .gathered-listen-heading { grid-column:1 / -1 !important; }
+#thc-home .gathered-tracklist { grid-column:1 !important; min-width:0 !important; }
+#thc-home .gathered-buy-card {
+  grid-column:2; grid-row:2; align-self:stretch;
+  display:flex; flex-direction:column; justify-content:center;
+  padding:17px 15px; border:1px solid rgba(201,185,145,.28);
+  background:linear-gradient(155deg,rgba(201,185,145,.10),rgba(8,10,14,.62));
+  color:#e8e4dc; min-width:0;
+}
+#thc-home .gathered-buy-eyebrow {font-size:8px;letter-spacing:.2em;color:#c9b991;margin-bottom:12px}
+#thc-home .gathered-buy-card h3 {font-family:inherit;font-size:16px;line-height:1.3;font-weight:600;margin:0 0 10px;color:#f2eee7}
+#thc-home .gathered-buy-card p {font-size:11px;line-height:1.65;color:#aab1bd;margin:0 0 17px}
+#thc-home .gathered-buy-link {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 12px;border:1px solid rgba(201,185,145,.72);color:#e2d3b1;text-decoration:none;font-size:9px;letter-spacing:.12em;font-weight:700;transition:background .2s,color .2s}
+#thc-home .gathered-buy-link:hover {background:#c9b991;color:#101116}
+#thc-home .gathered-buy-note {font-size:8px;line-height:1.4;color:#758092;margin-top:12px}
+@media(max-width:850px) {
+  #thc-home .gathered-listen {grid-template-columns:minmax(0,1fr) !important;grid-template-rows:auto auto auto !important;row-gap:14px !important}
+  #thc-home .gathered-listen-heading,#thc-home .gathered-tracklist,#thc-home .gathered-buy-card {grid-column:1 !important}
+  #thc-home .gathered-buy-card {grid-row:3; padding:16px; min-height:0}
+}
+</style>
+
+
+<style id="gathered-discogs-card-separate-right">
+/* La scheda Discogs è esterna e separata dal riquadro dei brani, sulla sua destra. */
+#thc-home .gathered-world {
+  grid-template-columns: minmax(250px, 330px) minmax(420px, 1fr) minmax(190px, 225px) !important;
+  column-gap: clamp(18px, 2.2vw, 32px) !important;
+  max-width: 1440px !important;
+  align-items: stretch !important;
+}
+#thc-home .gathered-world > .gathered-cover {
+  grid-column: 1 !important;
+  grid-row: auto !important;
+}
+#thc-home .gathered-world > .gathered-listen {
+  grid-column: 2 !important;
+  grid-row: auto !important;
+  display: flex !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+}
+#thc-home .gathered-world > .gathered-buy-card {
+  grid-column: 3 !important;
+  grid-row: auto !important;
+  align-self: stretch !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 22px 18px !important;
+  border: 1px solid rgba(201,185,145,.32) !important;
+  background: linear-gradient(155deg,rgba(201,185,145,.11),rgba(8,10,14,.72)) !important;
+}
+#thc-home .gathered-listen-heading { grid-column: auto !important; }
+#thc-home .gathered-tracklist { grid-column: auto !important; }
+@media (max-width: 1050px) {
+  #thc-home .gathered-world {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr) !important;
+    max-width: 900px !important;
+  }
+  #thc-home .gathered-world > .gathered-cover { grid-column: 1 !important; }
+  #thc-home .gathered-world > .gathered-listen { grid-column: 2 !important; }
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 2 !important;
+    grid-row: auto !important;
+    min-height: 150px !important;
+  }
+}
+@media (max-width: 700px) {
+  #thc-home .gathered-world { grid-template-columns: minmax(0,1fr) !important; }
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen,
+  #thc-home .gathered-world > .gathered-buy-card { grid-column: 1 !important; }
+  #thc-home .gathered-world > .gathered-buy-card { min-height: 0 !important; }
+}
+</style>
+
+
+<style id="gathered-cover-vertical-centering">
+/* Centra verticalmente la copertina rispetto alle due schede affiancate */
+@media (min-width: 1051px) {
+  #thc-home .gathered-world > .gathered-cover {
+    align-self: center !important;
+    justify-self: center !important;
+    margin-top: 0 !important;
+    margin-bottom: 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    display: block !important;
+    margin: 0 auto !important;
+  }
+}
+</style>
+
+
+<style id="gathered-cover-match-tracklist-height">
+/* La copertina occupa esattamente l'altezza del riquadro della tracklist */
+@media (min-width: 1051px) {
+  #thc-home .gathered-world { align-items: stretch !important; }
+  #thc-home .gathered-world > .gathered-cover {
+    align-self: stretch !important;
+    justify-self: stretch !important;
+    display: flex !important;
+    flex-direction: column !important;
+    height: 100% !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    object-fit: fill !important;
+    margin: 0 !important;
+  }
+}
+</style>
+
+
+<style id="gathered-cover-square-proportions">
+/* Copertina quadrata: larghezza e altezza uguali, senza deformare l'artwork. */
+@media (min-width: 1051px) {
+  #thc-home .gathered-world > .gathered-cover {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+    background: #08090b !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+    object-fit: cover !important;
+    flex: 0 0 auto !important;
+  }
+}
+@media (max-width: 1050px) {
+  #thc-home .gathered-world > .gathered-cover img {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+    object-fit: cover !important;
+  }
+}
+</style>
+
+
+<style id="gathered-three-panels-aligned">
+/* Desktop: copertina, tracklist e scheda acquisto condividono la stessa altezza e gli stessi bordi superiore/inferiore. */
+@media (min-width: 1051px) {
+  #thc-home .gathered-world {
+    align-items: stretch !important;
+  }
+  #thc-home .gathered-world > .gathered-cover {
+    align-self: stretch !important;
+    justify-self: stretch !important;
+    display: flex !important;
+    align-items: stretch !important;
+    justify-content: stretch !important;
+    width: 100% !important;
+    height: 100% !important;
+    min-height: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-height: none !important;
+    aspect-ratio: auto !important;
+    object-fit: contain !important;
+    flex: 1 1 auto !important;
+    margin: 0 !important;
+  }
+}
+</style>
+
+
+<style id="gathered-three-equal-square-panels">
+/* Desktop: tre quadranti identici, affiancati e della stessa dimensione */
+@media (min-width: 1051px) {
+  #thc-home .gathered-world {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    column-gap: clamp(16px, 1.8vw, 26px) !important;
+    row-gap: 22px !important;
+    width: 100% !important;
+    max-width: 1440px !important;
+    align-items: stretch !important;
+  }
+
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen,
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-row: auto !important;
+    width: 100% !important;
+    max-width: none !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+    box-sizing: border-box !important;
+    align-self: stretch !important;
+    justify-self: stretch !important;
+    margin: 0 !important;
+  }
+
+  /* Copertina interamente visibile, dentro il suo quadrante */
+  #thc-home .gathered-world > .gathered-cover {
+    grid-column: 1 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+    background: #08090b !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-height: 100% !important;
+    object-fit: contain !important;
+    margin: 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-cover figcaption {
+    display: none !important;
+  }
+
+  /* Tracklist e scheda Discogs sono quadrati uguali alla copertina */
+  #thc-home .gathered-world > .gathered-listen {
+    grid-column: 2 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+    padding: clamp(14px, 1.5vw, 22px) !important;
+  }
+  #thc-home .gathered-world > .gathered-listen .gathered-listen-heading {
+    flex: 0 0 auto !important;
+  }
+  #thc-home .gathered-world > .gathered-listen .gathered-tracklist {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-rows: repeat(4, minmax(0, 1fr)) !important;
+    grid-auto-flow: column !important;
+  }
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 3 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+    padding: clamp(18px, 2vw, 30px) !important;
+  }
+}
+
+/* Tablet e mobile: impaginazione fluida, senza forzare quadrati troppo stretti */
+@media (max-width: 1050px) {
+  #thc-home .gathered-world {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    align-items: stretch !important;
+  }
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen,
+  #thc-home .gathered-world > .gathered-buy-card {
+    aspect-ratio: 1 / 1 !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+  #thc-home .gathered-world > .gathered-cover { grid-column: 1 !important; }
+  #thc-home .gathered-world > .gathered-listen { grid-column: 2 !important; }
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 1 / -1 !important;
+    grid-row: auto !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+  }
+}
+@media (max-width: 700px) {
+  #thc-home .gathered-world { grid-template-columns: minmax(0, 1fr) !important; }
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen,
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 1 !important;
+    aspect-ratio: auto !important;
+    min-height: 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-cover { aspect-ratio: 1 / 1 !important; }
+  #thc-home .gathered-world > .gathered-listen { min-height: 420px !important; }
+}
+</style>
+
+
+<style id="gathered-layout-centered-readable">
+/* Layout centrato: area introduttiva a tutta larghezza, poi tre pannelli ordinati.
+   Il pannello audio è più largo per evitare che i titoli delle tracce si sovrappongano. */
+#thc-home .gathered-world {
+  display: grid !important;
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.5fr) minmax(0, .95fr) !important;
+  gap: 22px !important;
+  width: min(1180px, calc(100% - 64px)) !important;
+  max-width: 1180px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+  align-items: stretch !important;
+}
+#thc-home .gathered-world > .gathered-world-kicker,
+#thc-home .gathered-world > h3,
+#thc-home .gathered-world > p {
+  grid-column: 1 / -1 !important;
+}
+#thc-home .gathered-world > .gathered-cover,
+#thc-home .gathered-world > .gathered-listen,
+#thc-home .gathered-world > .gathered-buy-card {
+  grid-row: auto !important;
+  align-self: stretch !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  max-width: none !important;
+  height: 350px !important;
+  min-height: 350px !important;
+  aspect-ratio: auto !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+}
+#thc-home .gathered-world > .gathered-cover {
+  grid-column: 1 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #08090b !important;
+}
+#thc-home .gathered-world > .gathered-cover img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  margin: 0 !important;
+}
+#thc-home .gathered-world > .gathered-cover figcaption { display: none !important; }
+
+#thc-home .gathered-world > .gathered-listen {
+  grid-column: 2 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+  padding: 20px 22px 16px !important;
+  margin-top: 0 !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-listen-heading {
+  flex: 0 0 auto !important;
+  margin-bottom: 10px !important;
+  padding-bottom: 12px !important;
+  gap: 12px !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-listen-kicker {
+  white-space: nowrap !important;
+  font-size: 9px !important;
+  letter-spacing: .2em !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-listen-heading p {
+  white-space: nowrap !important;
+  font-size: 12px !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-tracklist {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  grid-template-rows: repeat(4, minmax(0, 1fr)) !important;
+  grid-auto-flow: column !important;
+  column-gap: 18px !important;
+  row-gap: 0 !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-track {
+  min-width: 0 !important;
+  min-height: 0 !important;
+  display: grid !important;
+  grid-template-columns: 38px minmax(0, 1fr) 30px !important;
+  align-items: center !important;
+  gap: 9px !important;
+  padding: 5px 0 !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-track-main {
+  min-width: 0 !important;
+  overflow: hidden !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-track-title {
+  font-size: 12px !important;
+  line-height: 1.25 !important;
+  white-space: normal !important;
+  overflow-wrap: normal !important;
+  word-break: normal !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-track-meta {
+  font-size: 8px !important;
+  white-space: nowrap !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-track-time {
+  font-size: 10px !important;
+  white-space: nowrap !important;
+}
+#thc-home .gathered-world > .gathered-buy-card {
+  grid-column: 3 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+  padding: 24px !important;
+}
+#thc-home .gathered-world > .gathered-buy-card h3 {
+  font-size: clamp(17px, 1.5vw, 21px) !important;
+  line-height: 1.35 !important;
+}
+#thc-home .gathered-world > .gathered-buy-card p {
+  font-size: 13px !important;
+  line-height: 1.8 !important;
+}
+
+/* Riduce gradualmente la griglia su tablet; su mobile i riquadri vanno in colonna. */
+@media (max-width: 900px) {
+  #thc-home .gathered-world {
+    width: min(720px, calc(100% - 40px)) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+  #thc-home .gathered-world > .gathered-cover {
+    grid-column: 1 !important;
+    height: 340px !important;
+    min-height: 340px !important;
+  }
+  #thc-home .gathered-world > .gathered-listen {
+    grid-column: 2 !important;
+    height: 340px !important;
+    min-height: 340px !important;
+  }
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 1 / -1 !important;
+    height: auto !important;
+    min-height: 210px !important;
+  }
+}
+@media (max-width: 620px) {
+  #thc-home .gathered-world {
+    width: calc(100% - 32px) !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 16px !important;
+  }
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen,
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 1 !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-cover {
+    aspect-ratio: 1 / 1 !important;
+    height: auto !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+  }
+  #thc-home .gathered-world > .gathered-listen {
+    min-height: 390px !important;
+  }
+  #thc-home .gathered-world > .gathered-listen .gathered-tracklist {
+    grid-template-rows: repeat(4, minmax(0, 1fr)) !important;
+  }
+  #thc-home .gathered-world > .gathered-buy-card {
+    min-height: 220px !important;
+  }
+}
+</style>
+
+
+<style id="gathered-three-cards-centered-final">
+/* Tre finestre centrate nella pagina, con dimensioni esterne identiche */
+#thc-home .gathered-world {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: clamp(16px, 1.6vw, 24px) !important;
+  width: min(1280px, calc(100% - 64px)) !important;
+  max-width: 1280px !important;
+  margin: 78px auto 0 !important;
+  padding: 30px 0 0 !important;
+  justify-self: center !important;
+  align-items: stretch !important;
+  box-sizing: border-box !important;
+}
+#thc-home .gathered-world > .gathered-world-kicker,
+#thc-home .gathered-world > h3,
+#thc-home .gathered-world > p {
+  grid-column: 1 / -1 !important;
+}
+#thc-home .gathered-world > .gathered-cover,
+#thc-home .gathered-world > .gathered-listen,
+#thc-home .gathered-world > .gathered-buy-card {
+  grid-row: auto !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  height: 446px !important;
+  min-height: 446px !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  align-self: stretch !important;
+  justify-self: stretch !important;
+}
+
+/* Prima finestra: la copertina occupa il riquadro e resta interamente visibile */
+#thc-home .gathered-world > .gathered-cover {
+  grid-column: 1 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  background: #08090b !important;
+  border: 1px solid rgba(180,195,216,.18) !important;
+}
+#thc-home .gathered-world > .gathered-cover img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  margin: 0 !important;
+}
+#thc-home .gathered-world > .gathered-cover figcaption { display: none !important; }
+
+/* Seconda finestra: player e otto tracce sempre leggibili */
+#thc-home .gathered-world > .gathered-listen {
+  grid-column: 2 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+  padding: 20px 20px 16px !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-listen-heading {
+  flex: 0 0 auto !important;
+  min-width: 0 !important;
+  margin-bottom: 10px !important;
+  padding-bottom: 12px !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-listen-heading p {
+  white-space: normal !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-tracklist {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  grid-template-rows: repeat(4, minmax(0, 1fr)) !important;
+  grid-auto-flow: column !important;
+  column-gap: 14px !important;
+  row-gap: 0 !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-track {
+  display: flex !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  gap: 8px !important;
+  padding: 7px 0 !important;
+  align-items: center !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-track-main {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-track-title {
+  font-size: 11px !important;
+  line-height: 1.25 !important;
+  overflow-wrap: break-word !important;
+  word-break: normal !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-track-meta {
+  font-size: 7px !important;
+  letter-spacing: .08em !important;
+}
+#thc-home .gathered-world > .gathered-listen .gathered-track-time {
+  min-width: 26px !important;
+  font-size: 9px !important;
+}
+
+/* Terza finestra: acquisto Discogs, stessa misura delle altre */
+#thc-home .gathered-world > .gathered-buy-card {
+  grid-column: 3 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  overflow: hidden !important;
+  padding: 24px !important;
+}
+
+/* Tablet: due colonne e acquisto sotto */
+@media (max-width: 1050px) {
+  #thc-home .gathered-world {
+    width: min(820px, calc(100% - 40px)) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    margin-top: 55px !important;
+  }
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen {
+    height: 420px !important;
+    min-height: 420px !important;
+  }
+  #thc-home .gathered-world > .gathered-cover { grid-column: 1 !important; }
+  #thc-home .gathered-world > .gathered-listen { grid-column: 2 !important; }
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 1 / -1 !important;
+    height: auto !important;
+    min-height: 190px !important;
+  }
+}
+@media (max-width: 680px) {
+  #thc-home .gathered-world {
+    width: calc(100% - 32px) !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 16px !important;
+  }
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen,
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 1 !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-cover { aspect-ratio: 1 / 1 !important; }
+  #thc-home .gathered-world > .gathered-cover img { width: 100% !important; height: 100% !important; object-fit: contain !important; }
+  #thc-home .gathered-world > .gathered-listen { min-height: 430px !important; }
+  #thc-home .gathered-world > .gathered-buy-card { min-height: 210px !important; }
+}
+</style>
+
+
+<style id="gathered-cover-larger-no-frame">
+/* Copertina più ampia a sinistra; player e acquisto spostati verso destra */
+#thc-home .gathered-world {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.22fr) minmax(0, 1.12fr) minmax(0, .82fr) !important;
+  gap: clamp(18px, 2vw, 30px) !important;
+  width: min(1320px, calc(100% - 64px)) !important;
+  max-width: 1320px !important;
+  margin: 78px auto 0 !important;
+  justify-self: center !important;
+  align-items: stretch !important;
+}
+#thc-home .gathered-world > .gathered-cover,
+#thc-home .gathered-world > .gathered-listen,
+#thc-home .gathered-world > .gathered-buy-card {
+  height: 446px !important;
+  min-height: 446px !important;
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+}
+#thc-home .gathered-world > .gathered-cover {
+  grid-column: 1 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  overflow: visible !important;
+}
+#thc-home .gathered-world > .gathered-cover img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: 100% !important;
+  object-fit: contain !important;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  margin: 0 !important;
+}
+#thc-home .gathered-world > .gathered-listen { grid-column: 2 !important; }
+#thc-home .gathered-world > .gathered-buy-card { grid-column: 3 !important; }
+
+/* La griglia resta ordinata sui dispositivi più piccoli */
+@media (max-width: 1050px) {
+  #thc-home .gathered-world {
+    width: min(820px, calc(100% - 40px)) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 18px !important;
+  }
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen {
+    height: 420px !important;
+    min-height: 420px !important;
+  }
+  #thc-home .gathered-world > .gathered-cover { grid-column: 1 !important; }
+  #thc-home .gathered-world > .gathered-listen { grid-column: 2 !important; }
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 1 / -1 !important;
+    height: auto !important;
+    min-height: 190px !important;
+  }
+}
+@media (max-width: 680px) {
+  #thc-home .gathered-world {
+    width: calc(100% - 32px) !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen,
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 1 !important;
+    height: auto !important;
+    min-height: 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-cover {
+    aspect-ratio: 1 / 1 !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+  }
+  #thc-home .gathered-world > .gathered-listen { min-height: 430px !important; }
+  #thc-home .gathered-world > .gathered-buy-card { min-height: 210px !important; }
+}
+</style>
+
+
+<style id="gathered-cover-square-matching-player-height">
+/* Copertina quadrata: il lato è identico all'altezza del pannello di ascolto */
+@media (min-width: 1051px) {
+  #thc-home .gathered-world {
+    display: grid !important;
+    grid-template-columns: minmax(0, 446px) minmax(0, 1.12fr) minmax(0, .82fr) !important;
+    gap: clamp(18px, 2vw, 30px) !important;
+    width: min(1320px, calc(100% - 64px)) !important;
+    max-width: 1320px !important;
+    margin: 78px auto 0 !important;
+    justify-self: center !important;
+    align-items: stretch !important;
+  }
+  #thc-home .gathered-world > .gathered-cover {
+    grid-column: 1 !important;
+    width: 446px !important;
+    height: 446px !important;
+    min-width: 446px !important;
+    min-height: 446px !important;
+    max-width: 446px !important;
+    max-height: 446px !important;
+    aspect-ratio: 1 / 1 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    overflow: hidden !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    object-fit: contain !important;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-listen,
+  #thc-home .gathered-world > .gathered-buy-card {
+    height: 446px !important;
+    min-height: 446px !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+  }
+  #thc-home .gathered-world > .gathered-listen { grid-column: 2 !important; }
+  #thc-home .gathered-world > .gathered-buy-card { grid-column: 3 !important; }
+}
+
+/* Tablet: copertina quadrata e player affiancati; acquisto sotto */
+@media (max-width: 1050px) and (min-width: 681px) {
+  #thc-home .gathered-world {
+    width: min(820px, calc(100% - 40px)) !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+    gap: 18px !important;
+    margin: 55px auto 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-cover {
+    grid-column: 1 !important;
+    width: 100% !important;
+    height: auto !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    max-width: none !important;
+    max-height: none !important;
+    aspect-ratio: 1 / 1 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+  }
+  #thc-home .gathered-world > .gathered-listen {
+    grid-column: 2 !important;
+    height: 100% !important;
+    min-height: 420px !important;
+  }
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 1 / -1 !important;
+    height: auto !important;
+    min-height: 190px !important;
+  }
+}
+@media (max-width: 680px) {
+  #thc-home .gathered-world {
+    width: calc(100% - 32px) !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 16px !important;
+  }
+  #thc-home .gathered-world > .gathered-cover {
+    grid-column: 1 !important;
+    width: 100% !important;
+    height: auto !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    aspect-ratio: 1 / 1 !important;
+    border: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+  }
+  #thc-home .gathered-world > .gathered-listen {
+    grid-column: 1 !important;
+    height: auto !important;
+    min-height: 430px !important;
+  }
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 1 !important;
+    height: auto !important;
+    min-height: 210px !important;
+  }
+}
+</style>
+
+
+<style id="gathered-all-three-panels-same-square-size">
+@media (min-width: 1051px) {
+  #thc-home .gathered-world {
+    display: grid !important;
+    grid-template-columns: repeat(3, 446px) !important;
+    grid-auto-flow: row !important;
+    gap: 24px !important;
+    width: max-content !important;
+    max-width: calc(100% - 48px) !important;
+    margin: 78px auto 0 !important;
+    justify-self: center !important;
+    align-items: stretch !important;
+  }
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen,
+  #thc-home .gathered-world > .gathered-buy-card {
+    width: 446px !important;
+    height: 446px !important;
+    min-width: 446px !important;
+    min-height: 446px !important;
+    max-width: 446px !important;
+    max-height: 446px !important;
+    aspect-ratio: 1 / 1 !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    align-self: stretch !important;
+    justify-self: stretch !important;
+  }
+  #thc-home .gathered-world > .gathered-cover {
+    grid-column: 1 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    overflow: hidden !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    object-fit: contain !important;
+    border: 0 !important;
+    outline: 0 !important;
+    box-shadow: none !important;
+    margin: 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-listen {
+    grid-column: 2 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    overflow: hidden !important;
+    padding: 20px 20px 16px !important;
+  }
+  #thc-home .gathered-world > .gathered-listen .gathered-tracklist {
+    flex: 1 1 auto !important;
+    min-height: 0 !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-rows: repeat(4, minmax(0, 1fr)) !important;
+    grid-auto-flow: column !important;
+    column-gap: 14px !important;
+    row-gap: 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 3 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+    padding: 26px !important;
+  }
+}
+
+/* Tablet: pannelli in colonna quando non c'è spazio per tre quadrati affiancati */
+@media (max-width: 1050px) and (min-width: 681px) {
+  #thc-home .gathered-world {
+    width: min(446px, calc(100% - 40px)) !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 18px !important;
+    margin: 55px auto 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen,
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 1 !important;
+    width: 100% !important;
+    height: auto !important;
+    min-width: 0 !important;
+    min-height: 0 !important;
+    max-width: none !important;
+    max-height: none !important;
+  }
+  #thc-home .gathered-world > .gathered-cover {
+    aspect-ratio: 1 / 1 !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+  }
+  #thc-home .gathered-world > .gathered-listen {
+    min-height: 446px !important;
+  }
+  #thc-home .gathered-world > .gathered-buy-card {
+    min-height: 446px !important;
+  }
+}
+@media (max-width: 680px) {
+  #thc-home .gathered-world {
+    width: calc(100% - 32px) !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 16px !important;
+  }
+  #thc-home .gathered-world > .gathered-cover,
+  #thc-home .gathered-world > .gathered-listen,
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 1 !important;
+    width: 100% !important;
+    height: auto !important;
+    min-width: 0 !important;
+    max-width: none !important;
+  }
+  #thc-home .gathered-world > .gathered-cover {
+    aspect-ratio: 1 / 1 !important;
+    min-height: 0 !important;
+  }
+  #thc-home .gathered-world > .gathered-cover img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain !important;
+  }
+  #thc-home .gathered-world > .gathered-listen {
+    min-height: 430px !important;
+  }
+  #thc-home .gathered-world > .gathered-buy-card {
+    min-height: 260px !important;
+  }
+}
+</style>
+
+
+<style id="gathered-buy-panel-half-height">
+@media (min-width: 1051px) {
+  /* La scheda Discogs è alta la metà dei due quadranti a sinistra
+     e viene centrata verticalmente rispetto a essi. */
+  #thc-home .gathered-world {
+    align-items: center !important;
+  }
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 3 !important;
+    width: 446px !important;
+    height: 223px !important;
+    min-width: 446px !important;
+    min-height: 223px !important;
+    max-width: 446px !important;
+    max-height: 223px !important;
+    aspect-ratio: 2 / 1 !important;
+    align-self: center !important;
+    justify-self: stretch !important;
+    box-sizing: border-box !important;
+    padding: 22px 26px !important;
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+  }
+}
+</style>
+
+
+<style id="gathered-buy-panel-half-width-full-height">
+@media (min-width: 1051px) {
+  /* Discogs: stessa altezza dei due pannelli a sinistra,
+     larghezza pari alla metà della loro larghezza. */
+  #thc-home .gathered-world {
+    grid-template-columns: 446px 446px 223px !important;
+    width: max-content !important;
+    max-width: calc(100% - 48px) !important;
+    align-items: stretch !important;
+  }
+  #thc-home .gathered-world > .gathered-buy-card {
+    grid-column: 3 !important;
+    width: 223px !important;
+    min-width: 223px !important;
+    max-width: 223px !important;
+    height: 446px !important;
+    min-height: 446px !important;
+    max-height: 446px !important;
+    aspect-ratio: 1 / 2 !important;
+    align-self: stretch !important;
+    justify-self: stretch !important;
+    box-sizing: border-box !important;
+    padding: 22px 18px !important;
+    overflow: hidden !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+  }
+}
+</style>
+
+
+<style id="manifesto-copy-aligned-to-photo">
+@media (min-width: 761px) {
+  /* Il blocco testuale a destra inizia alla stessa quota del bordo superiore
+     della fotografia, non più in alto rispetto all'immagine. */
+  #thc-home .home-manifesto-grid {
+    align-items: start !important;
+  }
+  #thc-home .manifesto-copy {
+    align-self: start !important;
+    padding-top: calc(2.04 * clamp(46px, 5.1vw, 74px) + clamp(30px, 3.2vw, 42px)) !important;
+    margin-top: 0 !important;
+  }
+}
+@media (max-width: 760px) {
+  #thc-home .manifesto-copy {
+    padding-top: 0 !important;
+  }
+}
+</style>
+
+
+<style id="thc-social-icons-style">
+#thc-home .home-art-wrap .thc-social-icons {
+  display:flex;
+  justify-content:flex-end;
+  align-items:center;
+  gap:18px;
+  width:min(100%,560px);
+  margin:0 auto 18px;
+  padding:0 2px;
+  color:#d5d9e0;
+  position:relative;
+  z-index:2;
+}
+#thc-home .home-art-wrap .thc-social-icon {
+  display:inline-flex;
+  width:23px;
+  height:23px;
+  align-items:center;
+  justify-content:center;
+  opacity:.86;
+  transition:opacity .2s ease, transform .2s ease;
+}
+#thc-home .home-art-wrap .thc-social-icon svg {
+  display:block;
+  width:100%;
+  height:100%;
+}
+#thc-home .home-art-wrap .thc-social-icon:hover {
+  opacity:1;
+  transform:translateY(-2px);
+}
+@media(max-width:760px) {
+  #thc-home .home-art-wrap .thc-social-icons {
+    gap:16px;
+    margin-bottom:14px;
+  }
+}
+</style>
+
+
+<style id="faulks-hero-lifted">
+/* FAULKS: riduce lo spazio vuoto sopra la hero e alza il contenuto */
+#faulks-site .hero {
+  padding-top: 70px !important;
+  padding-bottom: 65px !important;
+  min-height: 700px !important;
+}
+@media (min-width: 801px) {
+  #faulks-site .hero-grid {
+    transform: translateY(-48px) !important;
+  }
+}
+@media (max-width: 800px) {
+  #faulks-site .hero {
+    padding-top: 82px !important;
+    padding-bottom: 65px !important;
+    min-height: auto !important;
+  }
+  #faulks-site .hero-grid {
+    transform: none !important;
+  }
+}
+</style>
+
+<link rel="icon" type="image/jpg" href="/src/assets/images/favicon.jpg">
 </head>
 <body>
 <div id="page-transition" aria-hidden="true"></div>
@@ -460,7 +2239,7 @@
   <div class="home-grain" aria-hidden="true"></div>
   <div class="home-orbit orbit-one" aria-hidden="true"></div><div class="home-orbit orbit-two" aria-hidden="true"></div>
   <header class="home-header">
-    <a class="home-wordmark" href="#home-top" aria-label="Time Haven Club home"><img src="/images/thc-monogram.webp" alt="THC monogram"><img class="brand-wordmark" src="/images/thc-wordmark-home.png" alt="TIME HAVEN CLUB"></a>
+    <a class="home-wordmark" href="#home-top" aria-label="Time Haven Club home"><img class="brand-symbol" src="/images/thc-monogram.webp" alt="" aria-hidden="true"><img class="brand-wordmark" src="/images/thc-wordmark-home.png" alt="Time Haven Club"></a>
     <div class="home-nav-right"><nav><a href="#home-manifesto" data-i18n="navBand">THE BAND</a><a href="#home-next" data-i18n="navNext">NEXT CHAPTER</a></nav><div class="language-switch" role="group" aria-label="Language"><button type="button" class="lang-choice active" data-lang="en" aria-pressed="true">EN</button><span></span><button type="button" class="lang-choice" data-lang="it" aria-pressed="false">IT</button></div></div>
   </header>
   <main id="home-top">
@@ -470,6 +2249,29 @@
         <p class="home-lead" data-i18n="lead">Born in Catania, Time Haven Club draw from the vast universe of rock, moving freely between progressive structures, hard-rock energy, melodic passages and more atmospheric, experimental soundscapes. Their music is built around the idea of creating places the listener can enter: each composition unfolds like a story, shifting between intensity, reflection and unexpected turns. Memorable themes, expressive arrangements and carefully shaped atmospheres invite you to listen beyond the surface. The result is a distinctive journey that can stay in your mind long after the music ends — not just as a melody, but as a feeling, a scene, a moment that becomes part of you.</p>
       </div>
       <div class="home-art-wrap">
+<div class="thc-social-icons" aria-label="Social network">
+  <a class="thc-social-icon" title="Facebook" aria-label="Facebook" href="https://www.facebook.com/share/1ETMkifD6e/" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.55c0-.93.26-1.56 1.6-1.56h1.7V3.12c-.3-.04-1.35-.12-2.57-.12-2.55 0-4.3 1.56-4.3 4.43V9.6H7.1v3.2h2.9V21h3.5Z" fill="currentColor"/></svg>
+  </a>
+  <a class="thc-social-icon" title="Instagram" aria-label="Instagram" href="https://www.instagram.com/timehavenclub?avpt=eTBwejZ4Z2lweDBp" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.1" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="17.7" cy="6.6" r="1.2" fill="currentColor"/></svg>
+  </a>
+  <a class="thc-social-icon" title="Threads" aria-label="Threads" href="https://www.threads.com/@timehavenclub" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M12.1 21c-5.2 0-8.4-3.4-8.4-9.1 0-5.6 3.1-9 8.2-9 4.2 0 6.9 2.2 7.6 6.1l-2.3.5c-.6-2.8-2.3-4.2-5.3-4.2-3.7 0-5.8 2.4-5.8 6.7 0 4.3 2.1 6.8 6 6.8 2.8 0 4.5-1.4 4.5-3.6 0-1.7-1-2.7-2.8-2.9-.2 2.4-1.5 3.8-3.6 3.8-2 0-3.4-1.2-3.4-3 0-2 1.7-3.3 4.4-3.3 1 0 1.9.1 2.7.4-.3-1.1-1.1-1.7-2.4-1.7-1 0-1.9.4-2.6 1.1l-1.6-1.6c1.1-1.1 2.6-1.7 4.3-1.7 3.2 0 5.1 1.9 5.1 5.2v.1c1.5.8 2.3 2.2 2.3 4.1 0 3.5-2.8 5.9-6.9 5.9Zm-.1-9.2c-1.3 0-2 .5-2 1.3 0 .6.4 1 1.1 1 1 0 1.6-.8 1.7-2.2-.3-.1-.5-.1-.8-.1Z" fill="currentColor"/></svg>
+  </a>
+
+  <a class="thc-social-icon" title="YouTube" aria-label="YouTube" href="https://youtube.com/@timehavenclub6559?si=-6tYdKExYdS6SWYH" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
+  </a>
+
+  <a class="thc-social-icon" title="TikTok" aria-label="TikTok" href="https://www.tiktok.com/@timehavenclub_official?_r=1&_t=ZG-9C4GutWjoyV" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M16.6 3c.3 2.1 1.5 3.5 3.4 3.9v3.1c-1.4 0-2.7-.4-3.8-1.2v6.3c0 3.6-2.5 5.9-5.8 5.9-3 0-5.4-2.2-5.4-5.2 0-3.4 2.8-5.8 6.3-5.4v3.2c-1.8-.5-3.1.5-3.1 2.1 0 1.2.9 2.1 2.1 2.1 1.5 0 2.5-1 2.5-2.8V3h3.8Z" fill="currentColor"/></svg>
+  </a>
+  <span class="thc-social-icon" title="Bandcamp" aria-label="Bandcamp">
+    <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M5.2 5h13.6l-4.9 14H.3L5.2 5Zm9.3 3.1h1.2c1.2 0 1.8.6 1.8 1.5 0 .7-.4 1.2-1.1 1.4.9.1 1.4.7 1.4 1.5 0 1-.7 1.6-2 1.6h-3.2l1.9-6Zm-.1 2.4h.8c.5 0 .8-.2.8-.6s-.3-.6-.8-.6h-.5l-.3 1.2Zm-.7 2.6h1c.6 0 .9-.2.9-.7s-.3-.7-.9-.7h-.6l-.4 1.4Z" fill="currentColor"/></svg>
+  </span>
+</div>
+
         <div class="home-art-halo"></div>
         <div class="home-art-frame"><img src="/images/home-art.webp" alt="FAULKS — artwork del nuovo concept album"></div><svg class="photo-mask-defs" aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;overflow:hidden">
           <defs>
@@ -487,9 +2289,70 @@
     </section>
     <section class="home-manifesto" id="home-manifesto">
       <div class="home-section-label" data-i18n="manifestoLabel">A SOUND. A VISION. A JOURNEY.</div>
-      <div class="home-manifesto-grid"><div class="manifesto-visual"><h2 data-i18n="manifestoTitle">We create worlds<br><em>in sound.</em></h2><figure class="manifesto-live-photo"><img src="/images/band-live.webp" alt="Time Haven Club dal vivo al Cinema Plaza, 2021"></figure></div><div class="manifesto-copy"><p data-i18n="manifestoText">Time Haven Club is an independent musical project exploring atmospheres, stories and soundscapes. Progressive rock, experimentation and freedom: every composition is a journey, every album a universe to explore.</p><p class="manifesto-album-intro" data-i18n="manifestoAlbumText">Our first album, <em>Gathered at Dusk</em>, is the place where this vision takes shape: a collection of musical landscapes in which rock opens up to emotion, contrasts and discovery. An invitation to leave the familiar behind and follow the music, wherever it may lead.</p><a class="gathered-discover" href="#gathered-at-dusk"><span data-i18n="gatheredButton">DISCOVER THE WORLD OF GATHERED AT DUSK</span><b aria-hidden="true">↗</b></a></div></div>
+      <div class="home-manifesto-grid"><div class="manifesto-visual"><h2 data-i18n="manifestoTitle">We create worlds<br><em>in sound.</em></h2>
+<figure class="manifesto-live-photo"><img src="/images/band-live.webp" alt="Time Haven Club dal vivo al Cinema Plaza, 2021"></figure></div><div class="manifesto-copy"><p data-i18n="manifestoText">Time Haven Club is an independent musical project exploring atmospheres, stories and soundscapes. Progressive rock, experimentation and freedom: every composition is a journey, every album a universe to explore.</p><p class="manifesto-album-intro" data-i18n="manifestoAlbumText">Our first album, <em>Gathered at Dusk</em>, is the place where this vision takes shape: a collection of musical landscapes in which rock opens up to emotion, contrasts and discovery. An invitation to leave the familiar behind and follow the music, wherever it may lead.</p><a class="gathered-discover" href="#gathered-at-dusk"><span data-i18n="gatheredButton">DISCOVER THE WORLD OF GATHERED AT DUSK</span><b aria-hidden="true">↗</b></a></div></div>
       <div class="home-rule"><span></span><span data-i18n="motto">EST. IN MUSIC · TIME HAS NO END</span><span></span></div>
-      <div class="gathered-world" id="gathered-at-dusk"><div class="gathered-world-kicker" data-i18n="gatheredKicker">THE FIRST CHAPTER · GATHERED AT DUSK</div><h3>Gathered <em>at Dusk</em></h3><p data-i18n="gatheredWorldText">A title that evokes the threshold between light and shadow, between what is ending and what is yet to come. <em>Gathered at Dusk</em> represents the first chapter of the Time Haven Club journey: an album to approach without haste, letting its sounds and atmospheres reveal their own path. It is the beginning of a musical identity built on curiosity, expressive freedom and the desire to create worlds that each listener can make their own.</p><figure class="gathered-cover"><img src="/images/gathered-at-dusk-cover.jpg" alt="Copertina dell'album Gathered at Dusk dei Time Haven Club"><figcaption>TIME HAVEN CLUB · GATHERED AT DUSK</figcaption></figure></div>
+      <div class="gathered-world" id="gathered-at-dusk"><div class="gathered-world-kicker" data-i18n="gatheredKicker">THE FIRST CHAPTER · GATHERED AT DUSK</div><h3>Gathered <em>at Dusk</em></h3><p data-i18n="gatheredWorldText">A title that evokes the threshold between light and shadow, between what is ending and what is yet to come. <em>Gathered at Dusk</em> represents the first chapter of the Time Haven Club journey: an album to approach without haste, letting its sounds and atmospheres reveal their own path. It is the beginning of a musical identity built on curiosity, expressive freedom and the desire to create worlds that each listener can make their own.</p><figure class="gathered-cover"><img src="/images/gathered-at-dusk-cover.jpg" alt="Copertina dell'album Gathered at Dusk dei Time Haven Club"><figcaption>TIME HAVEN CLUB · GATHERED AT DUSK</figcaption></figure>
+<div class="gathered-listen" id="gathered-listen">
+  <div class="gathered-listen-heading">
+    <div>
+      <div class="gathered-listen-kicker" data-i18n="listenKicker">ASCOLTA GLI ESTRATTI</div>
+      <p data-i18n="listenIntro">Otto brani · Mashup di 60 secondi</p>
+    </div>
+    <span class="gathered-listen-mark">THC · 01—08</span>
+  </div>
+  <div class="gathered-tracklist">
+    <div class="gathered-track" data-track="0">
+      <button class="gathered-play" type="button" aria-label="Riproduci Black Dot"><span class="play-symbol">▶</span></button>
+      <div class="gathered-track-main"><div class="gathered-track-title">Black Dot</div><div class="gathered-track-meta">01 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+      <time class="gathered-track-time">1:00</time>
+    </div>
+    <div class="gathered-track" data-track="1">
+      <button class="gathered-play" type="button" aria-label="Riproduci Dance of Krampus"><span class="play-symbol">▶</span></button>
+      <div class="gathered-track-main"><div class="gathered-track-title">Dance of Krampus</div><div class="gathered-track-meta">02 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+      <time class="gathered-track-time">1:00</time>
+    </div>
+    <div class="gathered-track" data-track="2">
+      <button class="gathered-play" type="button" aria-label="Riproduci Despite All This Darkness"><span class="play-symbol">▶</span></button>
+      <div class="gathered-track-main"><div class="gathered-track-title">Despite All This Darkness</div><div class="gathered-track-meta">03 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+      <time class="gathered-track-time">1:00</time>
+    </div>
+    <div class="gathered-track" data-track="3">
+      <button class="gathered-play" type="button" aria-label="Riproduci Untold Memories"><span class="play-symbol">▶</span></button>
+      <div class="gathered-track-main"><div class="gathered-track-title">Untold Memories</div><div class="gathered-track-meta">04 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+      <time class="gathered-track-time">1:00</time>
+    </div>
+    <div class="gathered-track" data-track="4">
+      <button class="gathered-play" type="button" aria-label="Riproduci Seas of Prayer"><span class="play-symbol">▶</span></button>
+      <div class="gathered-track-main"><div class="gathered-track-title">Seas of Prayer</div><div class="gathered-track-meta">05 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+      <time class="gathered-track-time">1:00</time>
+    </div>
+    <div class="gathered-track" data-track="5">
+      <button class="gathered-play" type="button" aria-label="Riproduci Almost Me"><span class="play-symbol">▶</span></button>
+      <div class="gathered-track-main"><div class="gathered-track-title">Almost Me</div><div class="gathered-track-meta">06 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+      <time class="gathered-track-time">1:00</time>
+    </div>
+    <div class="gathered-track" data-track="6">
+      <button class="gathered-play" type="button" aria-label="Riproduci The White Page"><span class="play-symbol">▶</span></button>
+      <div class="gathered-track-main"><div class="gathered-track-title">The White Page</div><div class="gathered-track-meta">07 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+      <time class="gathered-track-time">1:00</time>
+    </div>
+    <div class="gathered-track" data-track="7">
+      <button class="gathered-play" type="button" aria-label="Riproduci Gathered at Dusk"><span class="play-symbol">▶</span></button>
+      <div class="gathered-track-main"><div class="gathered-track-title">Gathered at Dusk</div><div class="gathered-track-meta">08 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+      <time class="gathered-track-time">1:00</time>
+    </div>
+  </div>
+  <audio id="gathered-audio" preload="none"></audio>
+</div>
+<aside class="gathered-buy-card" aria-label="Album purchase">
+  <div class="gathered-buy-eyebrow" data-i18n="buyEyebrow">EDIZIONE FISICA</div>
+  <h3 data-i18n="buyTitle">Vuoi acquistare l’album?</h3>
+  <p data-i18n="buyText">Se desideri avere <em>Gathered at Dusk</em>, puoi ordinarlo online su Discogs.</p>
+  <a class="gathered-buy-link" href="https://www.discogs.com/it/shop/item/1702339732" target="_blank" rel="noopener noreferrer"><span data-i18n="buyButton">ORDINA ONLINE</span> <span aria-hidden="true">↗</span></a>
+  <div class="gathered-buy-note" data-i18n="buyNote">Acquisto tramite Discogs</div>
+</aside>
+</div>
     </section>
     <section class="home-next" id="home-next">
       <div class="home-next-text"><div class="home-section-label" data-i18n="nextLabel">THE NEXT CHAPTER</div><h2>FAULKS</h2><p data-i18n="nextText">A new concept album.<br>A story about to begin.</p><a class="home-coming" id="open-faulks-page" href="#faulks-site" data-i18n="discover">DISCOVER</a></div>
@@ -502,7 +2365,7 @@
 <div id="faulks-site">
   <div class="grain"></div>
   <header class="home-header">
-    <a class="home-wordmark" href="#home-top" aria-label="Time Haven Club home"><img src="/images/thc-monogram.webp" alt="THC monogram"><img class="brand-wordmark" src="/images/thc-wordmark-home.png" alt="TIME HAVEN CLUB"></a>
+    <a class="home-wordmark" href="#home-top" aria-label="Time Haven Club home"><img class="brand-symbol" src="/images/thc-monogram.webp" alt="" aria-hidden="true"><img class="brand-wordmark" src="/images/thc-wordmark-home.png" alt="Time Haven Club"></a>
     <div class="home-nav-right"><nav><a id="back-to-home" href="#home-top" data-i18n="faNavHome">HOME</a><a href="#home-manifesto" data-i18n="navBand">THE BAND</a><a href="#home-next" data-i18n="navNext">NEXT CHAPTER</a></nav><div class="language-switch" role="group" aria-label="Language"><button type="button" class="lang-choice active" data-lang="en" aria-pressed="true">EN</button><span></span><button type="button" class="lang-choice" data-lang="it" aria-pressed="false">IT</button></div></div>
   </header>
 
@@ -520,7 +2383,7 @@
           </div>
         </div>
         <div class="artwork-frame">
-          <img class="artwork" src="/images/faulks-cover.webp" alt="Copertina del concept album FAULKS dei Time Haven Club">
+          <img class="artwork" src="/images/faulks-artwork.webp" alt="Copertina del concept album FAULKS dei Time Haven Club">
           <div class="art-label" data-i18n="faArtLabel">FAULKS · Copertina ufficiale dell’album</div>
         </div>
       </div>
@@ -619,11 +2482,11 @@
 (function(){
  const translations={
  en:{
-  homeTitle:'Where music<br><em>becomes emotion.</em>',lead:'Born in Catania, Time Haven Club draw from the vast universe of rock, moving freely between progressive structures, hard-rock energy, melodic passages and more atmospheric, experimental soundscapes. Their music is built around the idea of creating places the listener can enter: each composition unfolds like a story, shifting between intensity, reflection and unexpected turns. Memorable themes, expressive arrangements and carefully shaped atmospheres invite you to listen beyond the surface. The result is a distinctive journey that can stay in your mind long after the music ends — not just as a melody, but as a feeling, a scene, a moment that becomes part of you.',navBand:'THE BAND',navNext:'NEXT CHAPTER',manifestoLabel:'A SOUND. A VISION. A JOURNEY.',manifestoTitle:'We create<br>worlds <em>in sound.</em>',manifestoText:'Time Haven Club is an independent musical project exploring atmospheres, stories and soundscapes. Moving through the wider universe of rock, we bring together progressive structures, powerful passages, melodic openings and more intimate, atmospheric moments. We believe in music as a journey: a place where contrasts meet, emotions take shape and every listener can discover a world of their own.',manifestoAlbumText:'Our first album, <em>Gathered at Dusk</em>, is the place where this vision takes shape: a collection of musical landscapes in which rock opens up to emotion, contrasts and discovery. An invitation to leave the familiar behind and follow the music, wherever it may lead.',gatheredButton:'DISCOVER THE WORLD OF GATHERED AT DUSK',gatheredKicker:'THE FIRST CHAPTER · GATHERED AT DUSK',gatheredWorldText:'A title that evokes the threshold between light and shadow, between what is ending and what is yet to come. <em>Gathered at Dusk</em> represents the first chapter of the Time Haven Club journey: an album to approach without haste, letting its sounds and atmospheres reveal their own path. It is the beginning of a musical identity built on curiosity, expressive freedom and the desire to create worlds that each listener can make their own.',motto:'EST. IN MUSIC · TIME HAS NO END',nextLabel:'THE NEXT CHAPTER · OUT IN 2027',nextText:'<strong>COMING IN 2027</strong><br><br>A concept album shaped by the many shades of rock, weaving together different sounds, influences and atmospheres. Each composition draws the listener into an evocative journey, stirring emotions and shifting moods. Progressive energy meets cinematic depth and theatrical nuances, creating a world of its own — waiting to be discovered.',coming:'COMING SOON',discover:'DISCOVER',footerLine:'INDEPENDENT MUSIC · MADE WITH PASSION',
+  homeTitle:'Where music<br><em>becomes emotion.</em>',lead:'Born in Catania, Time Haven Club draw from the vast universe of rock, moving freely between progressive structures, hard-rock energy, melodic passages and more atmospheric, experimental soundscapes. Their music is built around the idea of creating places the listener can enter: each composition unfolds like a story, shifting between intensity, reflection and unexpected turns. Memorable themes, expressive arrangements and carefully shaped atmospheres invite you to listen beyond the surface. The result is a distinctive journey that can stay in your mind long after the music ends — not just as a melody, but as a feeling, a scene, a moment that becomes part of you.',navBand:'THE BAND',navNext:'NEXT CHAPTER',manifestoLabel:'A SOUND. A VISION. A JOURNEY.',manifestoTitle:'We create<br>worlds <em>in sound.</em>',manifestoText:'Time Haven Club is an independent musical project exploring atmospheres, stories and soundscapes. Moving through the wider universe of rock, we bring together progressive structures, powerful passages, melodic openings and more intimate, atmospheric moments. We believe in music as a journey: a place where contrasts meet, emotions take shape and every listener can discover a world of their own.',manifestoAlbumText:'Our first album, <em>Gathered at Dusk</em>, is the place where this vision takes shape: a collection of musical landscapes in which rock opens up to emotion, contrasts and discovery. An invitation to leave the familiar behind and follow the music, wherever it may lead.',gatheredButton:'DISCOVER THE WORLD OF GATHERED AT DUSK',buyEyebrow:'PHYSICAL EDITION',buyTitle:'Want to buy the album?',buyText:'If you would like to own <em>Gathered at Dusk</em>, you can order it online on Discogs.',buyButton:'ORDER ONLINE',buyNote:'Purchase via Discogs',gatheredKicker:'THE FIRST CHAPTER · GATHERED AT DUSK',gatheredWorldText:'A title that evokes the threshold between light and shadow, between what is ending and what is yet to come. <em>Gathered at Dusk</em> represents the first chapter of the Time Haven Club journey: an album to approach without haste, letting its sounds and atmospheres reveal their own path. It is the beginning of a musical identity built on curiosity, expressive freedom and the desire to create worlds that each listener can make their own.',listenKicker:'LISTEN TO THE EXCERPTS',listenIntro:'Eight tracks · 60-second mashup previews',trackPreview:'MASHUP · 60 SEC',motto:'EST. IN MUSIC · TIME HAS NO END',nextLabel:'THE NEXT CHAPTER · OUT IN 2027',nextText:'<strong>COMING IN 2027</strong><br><br>A concept album shaped by the many shades of rock, weaving together different sounds, influences and atmospheres. Each composition draws the listener into an evocative journey, stirring emotions and shifting moods. Progressive energy meets cinematic depth and theatrical nuances, creating a world of its own — waiting to be discovered.',coming:'COMING SOON',discover:'DISCOVER',footerLine:'INDEPENDENT MUSIC · MADE WITH PASSION',
   faNavHome:'HOME',faNavFaulks:'FAULKS',faNavStory:'THE STORY',faNavNews:'NEWS',faEyebrow:'Time Haven Club · New concept album',faSubtitle:'A new story',faHeroBold:'We are back. And we have a story to tell.',faHeroCopy:'After a long pause, Time Haven Club resume their journey with a new album: a voyage through time, memory, fears and the desire to find oneself again.',faDiscoverConcept:'DISCOVER THE CONCEPT',faStay:'STAY WITH US',faArtLabel:'FAULKS · Official album artwork',faScroll:'Scroll to enter the story',faWhere:'WHERE DID WE LEAVE OFF?',faTimeTitle:'Time took a different path.',faPastLead:'After <em>Gathered at Dusk</em>, the reviews, live activity and return to songwriting, our journey encountered an unexpected pause.',faPause:'In the meantime, we had written a new album and wanted to present it live before its release. But we had to stop. Not by choice, but because life asked us to.',faReturn:'It was a period of silence and waiting, but also of reflection. Today we are here to reclaim our time.',faConcept:'THE CONCEPT',faConceptTitle:'A life to revisit. A path to find oneself again.',faConceptBold:'FAULKS is our new concept album.',faConceptP1:'It tells the story of an ordinary man looking back on his life through fears, regrets and small joys, before withdrawing in search of a way to find himself again.',faConceptP2:'In a daily life shaped by racing against time, material rewards and distance from one’s true self, our protagonist searches for a way out. For him, isolation is the path to rediscovering a lost balance: a way to tune his being to a world he can no longer recognize.',faQuote:'“A man in the crowd, invisible and yet full of stories.”',faNewVoice:'A NEW VOICE',faItalianSongs:'For the first time, some songs will be sung in Italian.',faItalianText:'A choice that brings the story closer to those who listen, without giving up the project’s progressive and international identity.',faBigNote:'The same identity. A new way to tell it.',faJourney:'THE JOURNEY CONTINUES',faOnlyBeginning:'This is only the beginning.',faUpdatesText:'We will soon share the tracklist, the official artwork, listening previews and the release dates. Stay with us: the new chapter of Time Haven Club is on its way.',faTracklist:'Tracklist',faCover:'Artwork',faPreviews:'Listening previews',faReleaseDate:'Release date',faFooterAlbum:'FAULKS · New concept album',faBackTop:'Back to top ↑'
  },
  it:{
-  homeTitle:'Dove la musica<br><em>diventa emozione.</em>',lead:'Nati a Catania, i Time Haven Club attingono all’intero universo rock, muovendosi liberamente tra strutture progressive, energia hard rock, aperture melodiche e paesaggi sonori più atmosferici e sperimentali. La loro musica nasce dal desiderio di costruire luoghi in cui l’ascoltatore possa entrare: ogni composizione si sviluppa come un racconto, attraversando momenti di intensità, riflessione e svolte inattese. Temi capaci di lasciare il segno, arrangiamenti espressivi e atmosfere curate invitano ad ascoltare oltre la superficie. Ne prende forma un viaggio personale, destinato a restare nella mente anche quando la musica si ferma: non soltanto come una melodia, ma come una sensazione, un’immagine, un momento che continua a vivere dentro di noi.',navBand:'LA BAND',navNext:'IL PROSSIMO CAPITOLO',manifestoLabel:'UN SUONO. UNA VISIONE. UN VIAGGIO.',manifestoTitle:'Creiamo mondi<br><em>attraverso il suono.</em>',manifestoText:'Time Haven Club è un progetto musicale indipendente che attraversa atmosfere, racconti e paesaggi sonori. Muovendosi nell’intero universo del rock, la band intreccia strutture progressive, passaggi energici, aperture melodiche e momenti più intimi e contemplativi. La musica diventa così un viaggio: uno spazio in cui i contrasti si incontrano, le emozioni prendono forma e ogni ascoltatore può scoprire un mondo da vivere in prima persona.',manifestoAlbumText:'Il nostro primo album, <em>Gathered at Dusk</em>, è il luogo in cui questa visione prende forma: un insieme di paesaggi musicali in cui il rock si apre alle emozioni, ai contrasti e alla scoperta. Un invito a lasciare per un momento ciò che è familiare e seguire la musica, ovunque essa voglia condurci.',gatheredButton:'SCOPRI IL MONDO DI GATHERED AT DUSK',gatheredKicker:'IL PRIMO CAPITOLO · GATHERED AT DUSK',gatheredWorldText:'Un titolo che richiama la soglia tra luce e ombra, tra ciò che sta finendo e ciò che deve ancora arrivare. <em>Gathered at Dusk</em> rappresenta il primo capitolo del viaggio dei Time Haven Club: un album da attraversare senza fretta, lasciando che siano i suoni e le atmosfere a svelare il proprio percorso. È l’inizio di un’identità musicale fondata sulla curiosità, sulla libertà espressiva e sul desiderio di creare mondi nei quali ogni ascoltatore possa riconoscersi e trovare qualcosa di personale.',motto:'NATI NELLA MUSICA · IL TEMPO NON HA FINE',nextLabel:'IL PROSSIMO CAPITOLO · IN USCITA NEL 2027',nextText:'<strong>IN USCITA NEL 2027</strong><br><br>Un concept album che attraversa le molteplici sfumature del rock, intrecciando sonorità, influenze e atmosfere differenti. Ogni composizione accompagna l’ascoltatore in un viaggio suggestivo, capace di catturare l’attenzione e suscitare emozioni sempre nuove. L’energia del progressive incontra profondità cinematografiche e sfumature teatrali, dando vita a un universo musicale tutto da scoprire.',coming:'IN ARRIVO',discover:'SCOPRI',footerLine:'MUSICA INDIPENDENTE · FATTA CON PASSIONE',
+  homeTitle:'Dove la musica<br><em>diventa emozione.</em>',lead:'Nati a Catania, i Time Haven Club attingono all’intero universo rock, muovendosi liberamente tra strutture progressive, energia hard rock, aperture melodiche e paesaggi sonori più atmosferici e sperimentali. La loro musica nasce dal desiderio di costruire luoghi in cui l’ascoltatore possa entrare: ogni composizione si sviluppa come un racconto, attraversando momenti di intensità, riflessione e svolte inattese. Temi capaci di lasciare il segno, arrangiamenti espressivi e atmosfere curate invitano ad ascoltare oltre la superficie. Ne prende forma un viaggio personale, destinato a restare nella mente anche quando la musica si ferma: non soltanto come una melodia, ma come una sensazione, un’immagine, un momento che continua a vivere dentro di noi.',navBand:'LA BAND',navNext:'IL PROSSIMO CAPITOLO',manifestoLabel:'UN SUONO. UNA VISIONE. UN VIAGGIO.',manifestoTitle:'Creiamo mondi<br><em>attraverso il suono.</em>',manifestoText:'Time Haven Club è un progetto musicale indipendente che attraversa atmosfere, racconti e paesaggi sonori. Muovendosi nell’intero universo del rock, la band intreccia strutture progressive, passaggi energici, aperture melodiche e momenti più intimi e contemplativi. La musica diventa così un viaggio: uno spazio in cui i contrasti si incontrano, le emozioni prendono forma e ogni ascoltatore può scoprire un mondo da vivere in prima persona.',manifestoAlbumText:'Il nostro primo album, <em>Gathered at Dusk</em>, è il luogo in cui questa visione prende forma: un insieme di paesaggi musicali in cui il rock si apre alle emozioni, ai contrasti e alla scoperta. Un invito a lasciare per un momento ciò che è familiare e seguire la musica, ovunque essa voglia condurci.',gatheredButton:'SCOPRI IL MONDO DI GATHERED AT DUSK',buyEyebrow:'EDIZIONE FISICA',buyTitle:'Vuoi acquistare l’album?',buyText:'Se desideri avere <em>Gathered at Dusk</em>, puoi ordinarlo online su Discogs.',buyButton:'ORDINA ONLINE',buyNote:'Acquisto tramite Discogs',gatheredKicker:'IL PRIMO CAPITOLO · GATHERED AT DUSK',gatheredWorldText:'Un titolo che richiama la soglia tra luce e ombra, tra ciò che sta finendo e ciò che deve ancora arrivare. <em>Gathered at Dusk</em> rappresenta il primo capitolo del viaggio dei Time Haven Club: un album da attraversare senza fretta, lasciando che siano i suoni e le atmosfere a svelare il proprio percorso. È l’inizio di un’identità musicale fondata sulla curiosità, sulla libertà espressiva e sul desiderio di creare mondi nei quali ogni ascoltatore possa riconoscersi e trovare qualcosa di personale.',listenKicker:'ASCOLTA GLI ESTRATTI',listenIntro:'Otto brani · Mashup di 60 secondi',trackPreview:'MASHUP · 60 SEC',motto:'NATI NELLA MUSICA · IL TEMPO NON HA FINE',nextLabel:'IL PROSSIMO CAPITOLO · IN USCITA NEL 2027',nextText:'<strong>IN USCITA NEL 2027</strong><br><br>Un concept album che attraversa le molteplici sfumature del rock, intrecciando sonorità, influenze e atmosfere differenti. Ogni composizione accompagna l’ascoltatore in un viaggio suggestivo, capace di catturare l’attenzione e suscitare emozioni sempre nuove. L’energia del progressive incontra profondità cinematografiche e sfumature teatrali, dando vita a un universo musicale tutto da scoprire.',coming:'IN ARRIVO',discover:'SCOPRI',footerLine:'MUSICA INDIPENDENTE · FATTA CON PASSIONE',
   faNavHome:'HOME',faNavFaulks:'FAULKS',faNavStory:'IL RACCONTO',faNavNews:'NOVITÀ',faEyebrow:'Time Haven Club · Nuovo concept album',faSubtitle:'Un nuovo racconto',faHeroBold:'Siamo tornati. E abbiamo qualcosa da raccontarvi.',faHeroCopy:'Dopo una lunga pausa, i Time Haven Club riprendono il proprio percorso con un nuovo album: un viaggio tra tempo, memoria, paure e desiderio di ritrovare se stessi.',faDiscoverConcept:'SCOPRI IL CONCEPT',faStay:'RESTA CON NOI',faArtLabel:'FAULKS · Copertina ufficiale dell’album',faScroll:'Scorri per entrare nel racconto',faWhere:'DOVE ERAVAMO RIMASTI?',faTimeTitle:'Il tempo ha preso una strada diversa.',faPastLead:'Dopo <em>Gathered at Dusk</em>, le recensioni, l’attività live e il ritorno alla scrittura, la nostra strada ha incontrato una pausa inattesa.',faPause:'Nel frattempo avevamo scritto un nuovo album e desideravamo presentarlo dal vivo prima della pubblicazione. Ma ci siamo dovuti fermare. Non per scelta, ma perché la vita ci ha chiesto di farlo.',faReturn:'È stato un periodo di silenzio e attesa, ma anche di riflessione. Oggi siamo qui per riprenderci il tempo.',faConcept:'IL CONCEPT',faConceptTitle:'Una vita da rileggere. Una strada per ritrovarsi.',faConceptBold:'FAULKS è il nostro nuovo concept album.',faConceptP1:'È il racconto di un uomo qualunque che ripercorre la propria vita tra paure, rimpianti e piccole gioie, prima di isolarsi, cercando un modo per ritrovare se stesso.',faConceptP2:'In una quotidianità fatta di corse contro il tempo, gratificazioni materiali e distanza dalla propria essenza, il nostro uomo cerca una via d’uscita. Per lui, isolarsi è la strada per ritrovare quell’equilibrio perduto: lo strumento giusto per accordare il proprio essere a un mondo che non riesce più a riconoscere.',faQuote:'“Un uomo tra la folla, invisibile eppure pieno di storie.”',faNewVoice:'UNA NUOVA VOCE',faItalianSongs:'Per la prima volta, alcune canzoni saranno cantate in italiano.',faItalianText:'Una scelta che avvicina il racconto a chi lo ascolta, senza rinunciare all’identità progressive e internazionale del progetto.',faBigNote:'La stessa identità. Un nuovo modo di raccontarla.',faJourney:'IL VIAGGIO CONTINUA',faOnlyBeginning:'Questo è solo l’inizio.',faUpdatesText:'Condivideremo presto la tracklist, la copertina ufficiale, alcune anteprime di ascolto e le date di pubblicazione. Restate con noi: il nuovo capitolo dei Time Haven Club sta arrivando.',faTracklist:'Tracklist',faCover:'Copertina',faPreviews:'Anteprime di ascolto',faReleaseDate:'Data di pubblicazione',faFooterAlbum:'FAULKS · Nuovo concept album',faBackTop:'Torna all’inizio ↑'
  }
  };
@@ -793,49 +2656,84 @@ html, body, #thc-intro, #thc-home, #faulks-site {
 </style>
 
 
+<style id="gdrive-preview-style">
+#gdrive-preview-modal{position:fixed;inset:0;z-index:999999;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;padding:22px;backdrop-filter:blur(8px)}
+#gdrive-preview-modal.is-open{display:flex}
+#gdrive-preview-modal .gdrive-preview-panel{width:min(760px,96vw);background:#111;border:1px solid rgba(255,255,255,.2);border-radius:14px;overflow:hidden;box-shadow:0 20px 80px rgba(0,0,0,.6)}
+#gdrive-preview-modal .gdrive-preview-head{display:flex;align-items:center;justify-content:space-between;padding:13px 17px;color:#fff;font:600 14px/1.3 Arial,sans-serif;letter-spacing:.04em}
+#gdrive-preview-modal .gdrive-preview-close{border:0;background:transparent;color:#fff;font-size:27px;line-height:1;cursor:pointer;padding:0 3px}
+#gdrive-preview-frame{display:block;width:100%;height:160px;border:0;background:#000}
+@media(max-width:600px){#gdrive-preview-modal{padding:10px}#gdrive-preview-frame{height:150px}}
+
+
+/* Homepage hero: updated band photograph, landscape framing */
+#thc-home .home-art-wrap{width:min(100%,780px);padding:26px 36px 48px}
+#thc-home .home-art-frame{width:min(100%,700px);aspect-ratio:1.5}
+#thc-home .home-art-caption{width:min(100%,700px)}
+#thc-home .home-art-frame img{object-fit:cover}
+</style>
+<div id="gdrive-preview-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Riproduzione brano da Google Drive">
+  <div class="gdrive-preview-panel">
+    <div class="gdrive-preview-head"><span id="gdrive-preview-title">Riproduci da Google Drive</span><button class="gdrive-preview-close" type="button" aria-label="Chiudi">×</button></div>
+    <iframe id="gdrive-preview-frame" allow="autoplay" allowfullscreen></iframe>
+  </div>
+</div>
+<script id="gathered-audio-player-script">
+(function(){
+  const root=document.getElementById('gathered-listen');
+  const modal=document.getElementById('gdrive-preview-modal');
+  const frame=document.getElementById('gdrive-preview-frame');
+  const title=document.getElementById('gdrive-preview-title');
+  if(!root||!modal||!frame)return;
+  const tracks=[
+    {name:'Black Dot',id:'1If9GQC0NU_bAfvW9dVP3QjZgCnbjbQX-'},
+    {name:'Dance of Krampus',id:'1M9f-OUDZsUk2OQAMGYIPJzPf19nBbHOJ'},
+    {name:'Despite All This Darkness',id:'1Yqlpxne7-aoUiP_lP1_XHVWhE1le9tdY'},
+    {name:'Untold Memories',id:'1JWkiij0Eq9o5Sjkf21-IL1fUJGA0vGID'},
+    {name:'Seas of Prayer',id:'1v2zYg1WTdCl902RNZeV9QfXU6X_qSBgJ'},
+    {name:'Almost Me',id:'1NBXcDT-jwPPZ15s0kaYA6uqJ6bbhWjL8'},
+    {name:'The White Page',id:'11NeUzjbSl0KecgYrW3EzvR3e8QRuzkzN'},
+    {name:'Gathered at Dusk',id:'1fn6jKHgxUKibdAybxFdB_1Nzd0J9iKmT'}
+  ];
+  const rows=Array.from(root.querySelectorAll('.gathered-track'));
+  function close(){modal.classList.remove('is-open');modal.setAttribute('aria-hidden','true');frame.src='about:blank';rows.forEach(row=>{row.classList.remove('is-playing');const sym=row.querySelector('.play-symbol');if(sym)sym.textContent='▶';});}
+  rows.forEach((row,i)=>{
+    const btn=row.querySelector('.gathered-play');
+    if(!btn||!tracks[i])return;
+    btn.addEventListener('click',()=>{
+      rows.forEach(r=>{r.classList.remove('is-playing');const sym=r.querySelector('.play-symbol');if(sym)sym.textContent='▶';});
+      row.classList.add('is-playing');
+      const sym=btn.querySelector('.play-symbol');if(sym)sym.textContent='Ⅱ';
+      title.textContent=tracks[i].name;
+      frame.src='https://drive.google.com/file/d/'+tracks[i].id+'/preview';
+      modal.classList.add('is-open');modal.setAttribute('aria-hidden','false');
+    });
+  });
+  modal.querySelector('.gdrive-preview-close').addEventListener('click',close);
+  modal.addEventListener('click',e=>{if(e.target===modal)close();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('is-open'))close();});
+})();
+</script>
+
 <style id="thc-fix-ios-intro">
 /* Correzioni intro su telefoni (aggiunte in pubblicazione):
    - il logo appare solo in dissolvenza, senza blur/drop-shadow animati che su WebKit lo dipingono come un rettangolo bianco;
-   - ENTER, "Official web site", selettore lingua e crediti arrivano subito dopo il logo (~2 s) invece che dopo ~4,5 s. Su desktop resta tutto com'era. */
+   - ENTER e crediti arrivano subito dopo il logo (~2 s) invece che dopo ~4,5 s. Su desktop resta tutto com'era. */
 @media (max-width: 900px) and (prefers-reduced-motion: no-preference), (hover: none) and (prefers-reduced-motion: no-preference) {
   #thc-intro img { filter: none !important; animation: thc-logo-fade 1.2s ease-out .2s forwards !important; }
   #thc-intro .enter-label { animation-duration: .7s !important; animation-delay: 1.3s !important; }
   #thc-intro .intro-credit { animation-duration: .8s !important; animation-delay: 1.4s !important; }
-  #thc-intro .intro-language { animation-duration: .8s !important; animation-delay: 1.4s !important; }
-  #thc-intro .official-site-label { animation-duration: .7s !important; animation-delay: 1.35s !important; }
 }
 @media (max-width: 900px), (hover: none) {
   #thc-intro img, #thc-intro a:hover img { filter: none !important; }
 }
 @keyframes thc-logo-fade { from { opacity: 0 } to { opacity: 1 } }
 </style>
-
-<style id="thc-fix-mobile-header">
-/* Correzione intestazione su telefoni (aggiunta in pubblicazione): monogramma, scritta, menu e EN/IT
-   stanno tutti in una riga senza uscire dallo schermo; iPhone non ingrandisce più i testi da solo. */
-html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-@media (max-width: 600px) {
-  #thc-home .home-header, #faulks-site .home-header {
-    display: flex !important; flex-wrap: nowrap !important; justify-content: space-between !important; align-items: center !important;
-    gap: 2.2vw !important; padding: 0 3.5vw !important; height: 64px !important; max-width: 100% !important; overflow: hidden !important;
-  }
-  #thc-home .home-wordmark, #faulks-site .home-wordmark {
-    display: flex !important; align-items: center !important; gap: 2vw !important; margin: 0 !important;
-    width: auto !important; height: auto !important; flex: 0 1 auto !important; min-width: 0 !important;
-  }
-  #thc-home .home-wordmark img:first-child, #faulks-site .home-wordmark img:first-child {
-    width: 9vw !important; max-width: 40px !important; height: auto !important; flex: 0 0 auto !important;
-  }
-  #thc-home .home-wordmark img.brand-wordmark, #faulks-site .home-wordmark img.brand-wordmark {
-    width: 28vw !important; max-width: 140px !important; height: auto !important; flex: 0 1 auto !important; min-width: 0 !important;
-  }
-  #thc-home .home-nav-right, #faulks-site .home-nav-right {
-    display: flex !important; align-items: center !important; gap: 2.2vw !important; flex: 0 0 auto !important; margin-left: auto !important;
-  }
-  #thc-home .home-header nav, #faulks-site .home-header nav { display: flex !important; gap: 2.4vw !important; }
-  #thc-home .home-header nav a, #faulks-site .home-header nav a { font-size: 8px !important; letter-spacing: .06em !important; white-space: nowrap !important; }
-  #thc-home .home-header .language-switch, #faulks-site .home-header .language-switch { gap: 4px !important; padding: 4px 5px !important; }
-  #thc-home .home-header .language-switch button, #faulks-site .home-header .language-switch button { font-size: 8px !important; letter-spacing: .08em !important; padding: 2px 1px !important; }
+<style id="thc-fix-faulks-header">
+/* Correzione aggiunta in pubblicazione: sui telefoni la testata della pagina FAULKS va su due righe,
+   ma un'altezza fissa di 76px la tagliava e la sezione sotto copriva il menu (HOME non cliccabile). */
+@media (max-width: 650px) {
+  #faulks-site > header.home-header { height: auto !important; min-height: 76px !important; }
 }
 </style>
 </body>
