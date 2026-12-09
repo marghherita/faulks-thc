@@ -1,12 +1,13 @@
 <!DOCTYPE html>
+
 <html lang="it">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#090a0b">
-  <meta name="description" content="FAULKS, il nuovo concept album dei Time Haven Club. Siamo tornati. E abbiamo qualcosa da raccontarvi.">
-  <title>FAULKS — Time Haven Club</title>
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#090a0b" name="theme-color"/>
+<meta content="FAULKS, il nuovo concept album dei Time Haven Club. Siamo tornati. E abbiamo qualcosa da raccontarvi." name="description"/>
+<title>FAULKS — Time Haven Club</title>
+<style>
     :root {
       --bg: #050609;
       --panel: #0b0e14;
@@ -322,7 +323,6 @@
 }
 
 </style>
-
 <style>
 #thc-intro{position:fixed;inset:0;z-index:99999;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,rgba(76,91,117,.22),transparent 36%),radial-gradient(ellipse at 18% 82%,rgba(72,49,78,.16),transparent 34%),radial-gradient(ellipse at 86% 16%,rgba(42,72,86,.15),transparent 32%),linear-gradient(135deg,#030407 0%,#0b0e15 48%,#050609 100%);transition:opacity .85s ease,visibility .85s ease}
 #thc-intro:before{content:"";position:absolute;inset:-20%;pointer-events:none;opacity:.34;background:repeating-linear-gradient(0deg,transparent 0 79px,rgba(190,202,216,.055) 80px,transparent 81px),repeating-linear-gradient(90deg,transparent 0 79px,rgba(190,202,216,.045) 80px,transparent 81px);mask-image:radial-gradient(ellipse at center,#000 5%,transparent 76%);animation:intro-drift 32s linear infinite}
@@ -353,7 +353,6 @@
 @media(max-width:600px){#thc-intro a{width:min(86vw,440px)}}
 @media(prefers-reduced-motion:reduce){#thc-intro,#thc-intro a,#thc-intro img,#thc-intro:before,#thc-intro:after,#thc-intro .smoke,#thc-intro .smoke:before,#thc-intro .smoke:after{transition:none;animation:none}#thc-intro img{opacity:1;transform:none;filter:none}}
 </style>
-
 <style>
 #thc-home{display:none;position:relative;min-height:100vh;overflow:hidden;background:#05070b;color:#e9e8e4;font-family:Inter,"Segoe UI",Arial,sans-serif;isolation:isolate}
 #thc-home.visible{display:block;animation:home-in 1.1s ease both}
@@ -410,7 +409,7 @@
 #thc-home .home-next-text{position:relative;z-index:2;max-width:min(620px,58vw)}#thc-home .home-next h2{font-size:clamp(58px,8vw,108px);letter-spacing:.06em;font-weight:300;line-height:1;margin:24px 0 12px}#thc-home .home-next p{color:#aab2bd;line-height:1.9;font-size:14px;max-width:590px}#thc-home .home-next p strong{display:inline-block;color:#e4e8ef;font-size:10px;letter-spacing:.24em;font-weight:500}#thc-home .home-coming{display:inline-block;margin-top:20px;padding:10px 16px;border:1px solid rgba(177,194,217,.35);color:#c4cfdd;font-size:8px;letter-spacing:.3em}
 #thc-home a.home-coming{text-decoration:none;cursor:pointer;transition:background .25s,border-color .25s,color .25s,letter-spacing .25s}#thc-home a.home-coming:hover,#thc-home a.home-coming:focus-visible{background:rgba(190,205,225,.12);border-color:rgba(220,230,245,.75);color:#fff;letter-spacing:.38em;outline:none}
 #thc-home .home-next-art{position:absolute;right:12%;top:-20%;height:140%;width:35%;transform:rotate(8deg);opacity:.28;filter:blur(.2px)}#thc-home .home-next-art img{height:100%;width:100%;object-fit:cover;object-position:center;filter:grayscale(.35)}#thc-home .home-next-overlay{position:absolute;inset:0;background:linear-gradient(90deg,#070a0f 0%,transparent 60%),linear-gradient(0deg,#070a0f 0%,transparent 40%)}#thc-home .home-next-art span{position:absolute;bottom:15%;right:5%;font-size:8px;letter-spacing:.25em;color:#e0e5ed;white-space:nowrap}
-#thc-home .home-footer{max-width:1380px;margin:auto;padding:28px 6vw;display:flex;justify-content:space-between;gap:20px;color:#687484;font-size:8px;letter-spacing:.19em}
+#thc-home .home-footer{max-width:1380px;margin:auto;padding:28px 6vw;display:flex;justify-content:space-between;gap:20px;color:#687484;font-size:8px;letter-spacing:.19em}#thc-home .home-contact-details a{color:#aeb8c7;text-decoration:none;letter-spacing:.08em}#thc-home .home-contact-details a:hover{color:#fff;text-decoration:underline}
 @keyframes home-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}@keyframes halo-breathe{0%,100%{opacity:.55;transform:translate(-50%,-50%) scale(.97)}50%{opacity:1;transform:translate(-50%,-50%) scale(1.03)}}
 @media(max-width:760px){#thc-home .home-header{height:72px;padding:0 22px}#thc-home .home-header nav{gap:16px}#thc-home .home-header nav a{font-size:8px;letter-spacing:.12em}#thc-home .home-wordmark{font-size:10px;letter-spacing:.18em}#thc-home .home-hero{padding:60px 26px 85px;grid-template-columns:1fr;gap:15px}#thc-home .home-copy{padding:10px 0 0}#thc-home .home-kicker{margin-bottom:40px}#thc-home h1{font-size:clamp(34px,8vw,48px);line-height:1.02;margin-bottom:22px}#thc-home .home-art-wrap{justify-self:center;width:min(88%,390px);padding:15px 24px 35px}#thc-home .home-art-frame{width:min(75vw,330px)}#thc-home .home-index{left:26px;bottom:24px}#thc-home .home-manifesto{padding:75px 26px}#thc-home .home-manifesto-grid{grid-template-columns:1fr;gap:28px}#thc-home .manifesto-copy{justify-self:start}#thc-home .gathered-world{margin-top:55px;padding-left:22px}#thc-home .home-rule{margin-top:48px}#thc-home .home-next{min-height:390px;padding:65px 26px}#thc-home .home-next-art{right:-8%;width:65%;opacity:.22}#thc-home .home-footer{padding:25px 26px;flex-direction:column;gap:9px}}
 @media(prefers-reduced-motion:reduce){#thc-home.visible,#thc-home .home-art-halo{animation:none}}
@@ -423,7 +422,6 @@
 @media(max-width:760px){#thc-home .home-nav-right{gap:12px}#thc-home .home-header nav{gap:12px}#thc-home .language-switch{gap:6px;padding:6px 8px}}
 
 </style>
-
 <style>
 #thc-home .home-wordmark{display:flex;align-items:center;width:158px;height:66px;flex:0 0 auto}
 #thc-home .home-wordmark img{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 2px 12px rgba(0,0,0,.42));opacity:.94;transition:opacity .3s ease,filter .3s ease}
@@ -443,14 +441,12 @@
 #thc-home .home-wordmark span{font-size:15px;letter-spacing:.08em}
 }
 </style>
-
 <style>
 #thc-home .manifesto-visual{min-width:0}
 #thc-home .manifesto-live-photo{width:min(100%,500px);margin:34px 0 0;padding:0;overflow:hidden;border:1px solid rgba(190,205,225,.18);box-shadow:0 22px 60px rgba(0,0,0,.38)}
 #thc-home .manifesto-live-photo img{display:block;width:100%;height:auto;object-fit:cover;filter:saturate(.88) contrast(1.04)}
 @media(max-width:760px){#thc-home .manifesto-live-photo{width:min(100%,520px);margin:26px auto 0}}
 </style>
-
 <style>
 /* Full Time Haven Club wordmark in homepage and FAULKS headers */
 .home-wordmark { width: clamp(190px, 23vw, 270px) !important; height: 94px !important; }
@@ -466,8 +462,6 @@
   .home-wordmark { width:min(43vw, 165px) !important; height:62px !important; }
 }
 </style>
-
-
 <style>
 /* Layout armonizzato della sezione manifesto Time Haven Club */
 #thc-home .home-manifesto {
@@ -614,8 +608,6 @@
   }
 }
 </style>
-
-
 <style id="uniform-thc-header-lockup-and-navigation">
 /* Un'unica testata per homepage Time Haven Club e pagina FAULKS */
 #thc-home .home-header,
@@ -798,8 +790,6 @@
   }
 }
 </style>
-
-
 <style id="faulks-header-align-with-hero-title">
 /* Nella pagina FAULKS il bordo sinistro del logo coincide con quello del titolo FAULKS */
 #faulks-site > header.home-header {
@@ -818,8 +808,6 @@
   }
 }
 </style>
-
-
 <style id="gathered-audio-player-style">
 #thc-home .gathered-listen{width:min(100%,650px);margin:38px auto 0 0;padding:24px 26px 18px;border:1px solid rgba(180,195,216,.18);background:linear-gradient(145deg,rgba(18,22,29,.82),rgba(7,9,13,.72));box-shadow:0 20px 55px rgba(0,0,0,.2)}
 #thc-home .gathered-listen-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:15px;padding-bottom:16px;border-bottom:1px solid rgba(180,195,216,.16)}
@@ -841,8 +829,6 @@
 #thc-home .gathered-track-time{color:#8994a4;font-size:10px;font-variant-numeric:tabular-nums;min-width:30px;text-align:right}
 @media(max-width:760px){#thc-home .gathered-listen{padding:19px 16px 13px;margin-top:28px}#thc-home .gathered-listen-heading{align-items:flex-start}#thc-home .gathered-listen-mark{font-size:7px}#thc-home .gathered-track{gap:11px;padding:11px 0}}
 </style>
-
-
 <style id="gathered-cover-player-two-column-layout">
 /* Sezione album: descrizione sopra, copertina e player affiancati */
 #thc-home .gathered-world {
@@ -901,8 +887,6 @@
   }
 }
 </style>
-
-
 <style id="gathered-player-match-cover-height">
 /* Player alto quanto la copertina; 4 brani in ciascuna delle due colonne */
 #thc-home .gathered-world {
@@ -994,8 +978,6 @@
   #thc-home .gathered-track-meta { font-size: 8px !important; }
 }
 </style>
-
-
 <style id="gathered-player-exact-image-edge-alignment">
 /* Allinea il bordo superiore e inferiore del player ai bordi della sola immagine */
 #thc-home .gathered-world {
@@ -1043,8 +1025,6 @@
   }
 }
 </style>
-
-
 <style id="gathered-discogs-purchase-card">
 /* Acquisto album: affiancato alla tracklist */
 #thc-home .gathered-listen {
@@ -1075,8 +1055,6 @@
   #thc-home .gathered-buy-card {grid-row:3; padding:16px; min-height:0}
 }
 </style>
-
-
 <style id="gathered-discogs-card-separate-right">
 /* La scheda Discogs è esterna e separata dal riquadro dei brani, sulla sua destra. */
 #thc-home .gathered-world {
@@ -1134,8 +1112,6 @@
   #thc-home .gathered-world > .gathered-buy-card { min-height: 0 !important; }
 }
 </style>
-
-
 <style id="gathered-cover-vertical-centering">
 /* Centra verticalmente la copertina rispetto alle due schede affiancate */
 @media (min-width: 1051px) {
@@ -1151,8 +1127,6 @@
   }
 }
 </style>
-
-
 <style id="gathered-cover-match-tracklist-height">
 /* La copertina occupa esattamente l'altezza del riquadro della tracklist */
 @media (min-width: 1051px) {
@@ -1177,8 +1151,6 @@
   }
 }
 </style>
-
-
 <style id="gathered-cover-square-proportions">
 /* Copertina quadrata: larghezza e altezza uguali, senza deformare l'artwork. */
 @media (min-width: 1051px) {
@@ -1206,8 +1178,6 @@
   }
 }
 </style>
-
-
 <style id="gathered-three-panels-aligned">
 /* Desktop: copertina, tracklist e scheda acquisto condividono la stessa altezza e gli stessi bordi superiore/inferiore. */
 @media (min-width: 1051px) {
@@ -1239,8 +1209,6 @@
   }
 }
 </style>
-
-
 <style id="gathered-three-equal-square-panels">
 /* Desktop: tre quadranti identici, affiancati e della stessa dimensione */
 @media (min-width: 1051px) {
@@ -1362,8 +1330,6 @@
   #thc-home .gathered-world > .gathered-listen { min-height: 420px !important; }
 }
 </style>
-
-
 <style id="gathered-layout-centered-readable">
 /* Layout centrato: area introduttiva a tutta larghezza, poi tre pannelli ordinati.
    Il pannello audio è più largo per evitare che i titoli delle tracce si sovrappongano. */
@@ -1548,8 +1514,6 @@
   }
 }
 </style>
-
-
 <style id="gathered-three-cards-centered-final">
 /* Tre finestre centrate nella pagina, con dimensioni esterne identiche */
 #thc-home .gathered-world {
@@ -1709,8 +1673,6 @@
   #thc-home .gathered-world > .gathered-buy-card { min-height: 210px !important; }
 }
 </style>
-
-
 <style id="gathered-cover-larger-no-frame">
 /* Copertina più ampia a sinistra; player e acquisto spostati verso destra */
 #thc-home .gathered-world {
@@ -1804,8 +1766,6 @@
   #thc-home .gathered-world > .gathered-buy-card { min-height: 210px !important; }
 }
 </style>
-
-
 <style id="gathered-cover-square-matching-player-height">
 /* Copertina quadrata: il lato è identico all'altezza del pannello di ascolto */
 @media (min-width: 1051px) {
@@ -1934,8 +1894,6 @@
   }
 }
 </style>
-
-
 <style id="gathered-all-three-panels-same-square-size">
 @media (min-width: 1051px) {
   #thc-home .gathered-world {
@@ -2081,8 +2039,6 @@
   }
 }
 </style>
-
-
 <style id="gathered-buy-panel-half-height">
 @media (min-width: 1051px) {
   /* La scheda Discogs è alta la metà dei due quadranti a sinistra
@@ -2110,8 +2066,6 @@
   }
 }
 </style>
-
-
 <style id="gathered-buy-panel-half-width-full-height">
 @media (min-width: 1051px) {
   /* Discogs: stessa altezza dei due pannelli a sinistra,
@@ -2142,8 +2096,6 @@
   }
 }
 </style>
-
-
 <style id="manifesto-copy-aligned-to-photo">
 @media (min-width: 761px) {
   /* Il blocco testuale a destra inizia alla stessa quota del bordo superiore
@@ -2163,8 +2115,6 @@
   }
 }
 </style>
-
-
 <style id="thc-social-icons-style">
 #thc-home .home-art-wrap .thc-social-icons {
   display:flex;
@@ -2203,8 +2153,6 @@
   }
 }
 </style>
-
-
 <style id="faulks-hero-lifted">
 /* FAULKS: riduce lo spazio vuoto sopra la hero e alza il contenuto */
 #faulks-site .hero {
@@ -2228,229 +2176,808 @@
   }
 }
 </style>
+<style id="faulks-mobile-header-visibility-fix">
+/* Mobile: testata FAULKS su due righe, senza tagliare il menu */
+@media (max-width: 650px) {
+  #faulks-site > header.home-header {
+    position: relative !important;
+    top: auto !important; left: auto !important; right: auto !important;
+    width: calc(100% - 30px) !important;
+    max-width: none !important;
+    height: auto !important; min-height: 0 !important;
+    display: flex !important; flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important; justify-content: center !important;
+    gap: 12px !important;
+    padding: 12px 0 14px !important;
+    margin: 0 auto !important;
+    overflow: visible !important;
+    box-sizing: border-box !important;
+  }
+  #faulks-site > header.home-header > .home-wordmark {
+    width: 100% !important; height: auto !important;
+    display: flex !important; flex: 0 0 auto !important;
+    justify-content: flex-start !important; align-items: center !important;
+    gap: 10px !important; margin: 0 !important;
+  }
+  #faulks-site > header.home-header > .home-wordmark img.brand-symbol,
+  #faulks-site > header.home-header > .home-wordmark img:first-child {
+    width: 43px !important; height: 40px !important;
+    flex: 0 0 43px !important; object-fit: contain !important;
+  }
+  #faulks-site > header.home-header > .home-wordmark img.brand-wordmark {
+    width: min(47vw, 190px) !important; height: auto !important;
+    max-width: 190px !important; flex: 0 1 auto !important;
+  }
+  #faulks-site > header.home-header > .home-nav-right {
+    width: 100% !important; min-width: 0 !important;
+    display: flex !important; flex: 0 0 auto !important;
+    flex-direction: row !important; flex-wrap: nowrap !important;
+    align-items: center !important; justify-content: space-between !important;
+    gap: 8px !important; margin: 0 !important;
+  }
+  #faulks-site > header.home-header .home-nav-right nav {
+    display: flex !important; flex: 1 1 auto !important;
+    min-width: 0 !important; flex-direction: row !important;
+    flex-wrap: nowrap !important; align-items: center !important;
+    justify-content: space-between !important; gap: clamp(7px, 2.2vw, 12px) !important;
+    margin: 0 !important;
+  }
+  #faulks-site > header.home-header .home-nav-right nav a {
+    display: inline-block !important; flex: 0 1 auto !important;
+    white-space: nowrap !important; font-size: clamp(7px, 2vw, 8px) !important;
+    letter-spacing: .07em !important; line-height: 1.3 !important;
+  }
+  #faulks-site > header.home-header .language-switch {
+    display: inline-flex !important; flex: 0 0 auto !important;
+    min-height: 30px !important; height: 30px !important;
+  }
+  #faulks-site > header.home-header .language-switch button {
+    min-width: 27px !important; width: 27px !important;
+    height: 28px !important; padding: 0 3px !important;
+    font-size: 7px !important;
+  }
+  #faulks-site > .hero { padding-top: 48px !important; }
+}
+@media (max-width: 360px) {
+  #faulks-site > header.home-header { gap: 10px !important; }
+  #faulks-site > header.home-header .home-nav-right { gap: 5px !important; }
+  #faulks-site > header.home-header .home-nav-right nav { gap: 6px !important; }
+  #faulks-site > header.home-header .home-nav-right nav a { font-size: 6.7px !important; letter-spacing: .045em !important; }
+  #faulks-site > header.home-header .language-switch button { min-width: 24px !important; width: 24px !important; }
+}
+</style>
+<style id="fixed-top-navigation-scroll-content">
+/* Menu sempre visibile durante lo scorrimento: i contenuti scorrono sotto la testata. */
+html { scroll-padding-top: 108px; }
+#thc-home { overflow: clip !important; }
+#thc-home > .home-header,
+#faulks-site > header.home-header {
+  position: sticky !important;
+  top: 0 !important;
+  z-index: 99990 !important;
+  background: rgba(5, 7, 11, .96) !important;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .24);
+}
+#thc-home > .home-header {
+  width: 100% !important;
+}
+#faulks-site > header.home-header {
+  /* La fascia FAULKS occupa tutta la larghezza, mantenendo il logo allineato al contenuto. */
+  width: 100% !important;
+  max-width: none !important;
+  padding-left: max(24px, calc((100vw - 1180px) / 2)) !important;
+  padding-right: max(24px, calc((100vw - 1180px) / 2)) !important;
+}
+#thc-home [id], #faulks-site [id] { scroll-margin-top: 108px; }
+@media (max-width: 650px) {
+  html { scroll-padding-top: 96px; }
+  #thc-home [id], #faulks-site [id] { scroll-margin-top: 96px; }
+}
+</style>
+<style id="faulks-artwork-color-transition">
+/* Un'unica copertina FAULKS: tre tonalità in dissolvenza, 6 secondi per fase. */
+#faulks-site .artwork-transition {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  isolation: isolate;
+  background: #050505;
+  box-shadow: 0 30px 90px rgba(0,0,0,.55);
+}
+#faulks-site .artwork-transition .artwork-phase {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  opacity: 0;
+  animation: faulksArtworkCycle 18s linear infinite;
+  will-change: opacity;
+}
+#faulks-site .artwork-transition .artwork-grayscale { opacity: 1; animation-delay: 0s; }
+#faulks-site .artwork-transition .artwork-copper { animation-delay: 0s; }
+#faulks-site .artwork-transition .artwork-color { animation-delay: 0s; }
 
-<link rel="icon" type="image/jpg" href="/src/assets/images/favicon.jpg">
+@keyframes faulksArtworkCycle {
+  0%, 26.666% { opacity: 1; }
+  33.333%, 93.333% { opacity: 0; }
+  100% { opacity: 1; }
+}
+#faulks-site .artwork-transition .artwork-copper {
+  animation-name: faulksArtworkCopper;
+}
+@keyframes faulksArtworkCopper {
+  0%, 26.666% { opacity: 0; }
+  33.333%, 60% { opacity: 1; }
+  66.666%, 100% { opacity: 0; }
+}
+#faulks-site .artwork-transition .artwork-color {
+  animation-name: faulksArtworkColor;
+}
+@keyframes faulksArtworkColor {
+  0%, 60% { opacity: 0; }
+  66.666%, 93.333% { opacity: 1; }
+  100% { opacity: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #faulks-site .artwork-transition .artwork-phase { animation: none !important; }
+  #faulks-site .artwork-transition .artwork-grayscale { opacity: 1 !important; }
+  #faulks-site .artwork-transition .artwork-copper,
+  #faulks-site .artwork-transition .artwork-color { opacity: 0 !important; }
+}
+</style>
+<style id="faulks-backcover-inline-transition">
+#faulks-site .artwork-transition{cursor:pointer}
+#faulks-site .artwork-transition:focus-visible{outline:2px solid rgba(235,225,195,.9);outline-offset:7px}
+#faulks-site .artwork-transition .backcover-transition-layer{position:absolute;inset:0;z-index:3;display:none;overflow:hidden;background:#050505}
+#faulks-site .artwork-transition[data-view="back"] .backcover-transition-layer{display:block}
+#faulks-site .artwork-transition[data-view="back"] > .artwork-phase{opacity:0!important;animation:none!important}
+#faulks-site .artwork-transition .backcover-phase{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:contain;opacity:0;animation:none;will-change:opacity}
+#faulks-site .artwork-transition[data-view="back"] .backcover-grayscale{opacity:1;animation:backcoverGray 18s linear infinite}
+#faulks-site .artwork-transition[data-view="back"] .backcover-copper{animation:backcoverCopper 18s linear infinite}
+#faulks-site .artwork-transition[data-view="back"] .backcover-color{animation:backcoverColor 18s linear infinite}
+@keyframes backcoverGray{0%,26.666%{opacity:1}33.333%,93.333%{opacity:0}100%{opacity:1}}
+@keyframes backcoverCopper{0%,26.666%{opacity:0}33.333%,60%{opacity:1}66.666%,100%{opacity:0}}
+@keyframes backcoverColor{0%,60%{opacity:0}66.666%,93.333%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){#faulks-site .artwork-transition .backcover-phase{animation:none!important}#faulks-site .artwork-transition .backcover-grayscale{opacity:1!important}#faulks-site .artwork-transition .backcover-copper,#faulks-site .artwork-transition .backcover-color{opacity:0!important}}
+</style>
+<style id="gathered-physical-release-info">
+#thc-home .gathered-release-info{grid-column:1/-1;width:100%;margin:42px 0 0;padding:30px 0 8px;border-top:1px solid rgba(180,195,216,.2);color:#e5e8ec}
+#thc-home .gathered-release-heading{max-width:760px;margin:0 auto 24px;text-align:center}
+#thc-home .gathered-release-kicker{display:block;margin-bottom:12px;color:#c9b991;font-size:8px;letter-spacing:.28em}
+#thc-home .gathered-release-heading h4{margin:0 0 12px;color:#edf0f4;font-size:clamp(22px,2.7vw,32px);font-weight:300;letter-spacing:-.025em}
+#thc-home .gathered-release-heading p{max-width:700px;margin:0 auto;color:#aab2bd;font-size:12px;line-height:1.9}
+#thc-home .gathered-release-details{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:900px;margin:0 auto}
+#thc-home .gathered-release-detail{min-height:92px;padding:17px 18px;border:1px solid rgba(180,195,216,.16);background:linear-gradient(145deg,rgba(18,22,29,.7),rgba(7,9,13,.55));display:flex;flex-direction:column;justify-content:center;gap:7px}
+#thc-home .gathered-release-detail>span{color:#8e9aab;font-size:8px;letter-spacing:.2em}
+#thc-home .gathered-release-detail strong{color:#eee9dd;font-size:16px;font-weight:500;letter-spacing:.035em}
+#thc-home .gathered-release-detail strong a{color:inherit;text-decoration:none;border-bottom:1px solid rgba(201,185,145,.5)}
+#thc-home .gathered-release-detail strong a:hover{color:#d8c9a8}
+#thc-home .gathered-release-detail small{color:#7f8b9b;font-size:10px}
+#thc-home .gathered-release-links{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px 25px;margin:22px auto 0;color:#8e9aab;font-size:8px;letter-spacing:.17em}
+#thc-home .gathered-release-links a{color:#d8c9a8;text-decoration:none;font-size:10px;letter-spacing:.08em;border-bottom:1px solid rgba(201,185,145,.35);padding-bottom:3px}
+#thc-home .gathered-release-links a:hover{color:#fff}
+@media(max-width:760px){#thc-home .gathered-release-info{margin-top:30px;padding-top:24px}#thc-home .gathered-release-details{grid-template-columns:1fr;gap:9px}#thc-home .gathered-release-detail{min-height:75px;padding:14px 16px}#thc-home .gathered-release-links{gap:12px 18px}}
+</style>
+<style id="faulks-home-artwork-visibility-adjustment">
+/* Immagine FAULKS nella sezione "The Next Chapter": più leggibile senza perdere l'atmosfera scura */
+#thc-home .home-next-art {
+  opacity: .46 !important;
+  filter: blur(0) !important;
+}
+#thc-home .home-next-art img {
+  filter: grayscale(.18) contrast(1.12) brightness(1.08) !important;
+}
+#thc-home .home-next-overlay {
+  background:
+    linear-gradient(90deg, #070a0f 0%, rgba(7,10,15,.72) 42%, rgba(7,10,15,.06) 76%),
+    linear-gradient(0deg, rgba(7,10,15,.42) 0%, transparent 42%) !important;
+}
+@media (max-width:760px) {
+  #thc-home .home-next-art {
+    opacity: .34 !important;
+  }
+}
+</style>
+<style id="faulks-home-artwork-fully-opaque">
+#thc-home .home-next-art {
+  opacity: 1 !important;
+  filter: none !important;
+}
+#thc-home .home-next-art img {
+  opacity: 1 !important;
+  filter: grayscale(.18) contrast(1.08) brightness(1.04) !important;
+}
+#thc-home .home-next-overlay {
+  background: linear-gradient(90deg,
+    rgba(7,10,15,.88) 0%,
+    rgba(7,10,15,.48) 34%,
+    rgba(7,10,15,.08) 68%,
+    transparent 100%) !important;
+}
+@media (max-width:760px) {
+  #thc-home .home-next-art,
+  #thc-home .home-next-art img {
+    opacity: 1 !important;
+  }
+}
+</style>
+<style id="faulks-artwork-subtle-motion">
+#thc-home .home-next-art {
+  overflow:hidden;
+}
+#thc-home .home-next-art img {
+  transform-origin:50% 50%;
+  animation:faulks-artwork-slow-drift 32s ease-in-out infinite alternate;
+  will-change:transform;
+}
+@keyframes faulks-artwork-slow-drift {
+  0%   { transform:scale(1.015) translate3d(-.35%, .15%, 0); }
+  50%  { transform:scale(1.055) translate3d(.35%, -.3%, 0); }
+  100% { transform:scale(1.025) translate3d(-.2%, .25%, 0); }
+}
+@media(prefers-reduced-motion:reduce) {
+  #thc-home .home-next-art img {
+    animation:none !important;
+    transform:none !important;
+  }
+}
+</style>
+<style id="faulks-individual-grid-image-motion">
+/* Contenuti animati confinati con precisione dentro i riquadri originali. */
+#faulks-site .artwork-transition { position:relative; }
+#faulks-site .faulks-motion-phase { position:absolute; inset:0; z-index:2; pointer-events:none; overflow:hidden; opacity:0; }
+#faulks-site .faulks-motion-tile { position:absolute; overflow:hidden; box-sizing:border-box; background:#050505; }
+#faulks-site .faulks-motion-tile img {
+  position:absolute; left:-7%; top:-7%; width:114%; height:114%;
+  max-width:none; object-fit:cover; display:block;
+  animation:faulks-panel-drift 17s ease-in-out infinite alternate; will-change:transform;
+}
+#faulks-site .tile-clock img { animation-duration:21s; animation-delay:-7s; }
+#faulks-site .tile-orbits img { animation-duration:24s; animation-delay:-13s; }
+#faulks-site .tile-face img { animation-duration:19s; animation-delay:-5s; }
+#faulks-site .tile-aqueduct img { animation-duration:26s; animation-delay:-17s; }
+#faulks-site .tile-stairs img { animation-duration:22s; animation-delay:-9s; }
+#faulks-site .tile-moon img { animation-duration:25s; animation-delay:-14s; }
+#faulks-site .tile-profile img { animation-duration:23s; animation-delay:-11s; }
+#faulks-site .tile-landscape img { animation-duration:27s; animation-delay:-18s; }
+#faulks-site .tile-cracked-ground img { animation-duration:20s; animation-delay:-6s; }
+#faulks-site .tile-storm img { animation-duration:24s; animation-delay:-15s; }
+#faulks-site .tile-arch img { animation-duration:22s; animation-delay:-8s; }
+#faulks-site .faulks-motion-tile.motion-rotate img { left:-17%; top:-17%; width:134%; height:134%; animation:faulks-gear-turn 46s linear infinite; }
+#faulks-site .tile-gears img { animation-duration:42s; animation-delay:-19s; }
+#faulks-site .tile-clockwork img { animation-duration:52s; animation-delay:-27s; }
+@keyframes faulks-panel-drift {
+  0% { transform:scale(1.02) translate3d(-1.1%,-.7%,0); }
+  50% { transform:scale(1.09) translate3d(.8%,.6%,0); }
+  100% { transform:scale(1.04) translate3d(-.5%,1%,0); }
+}
+@keyframes faulks-gear-turn { from { transform:rotate(0deg) scale(1.02); } to { transform:rotate(360deg) scale(1.02); } }
+#faulks-site .artwork-transition:not([data-view="back"]) .motion-phase-grayscale { animation:faulks-motion-gray 18s linear infinite; }
+#faulks-site .artwork-transition:not([data-view="back"]) .motion-phase-copper { animation:faulks-motion-copper 18s linear infinite; }
+#faulks-site .artwork-transition:not([data-view="back"]) .motion-phase-color { animation:faulks-motion-color 18s linear infinite; }
+@keyframes faulks-motion-gray { 0%,26.666%{opacity:1} 33.333%,93.333%{opacity:0} 100%{opacity:1} }
+@keyframes faulks-motion-copper { 0%,26.666%{opacity:0} 33.333%,60%{opacity:1} 66.666%,100%{opacity:0} }
+@keyframes faulks-motion-color { 0%,60%{opacity:0} 66.666%,93.333%{opacity:1} 100%{opacity:0} }
+#faulks-site .artwork-transition[data-view="back"] .faulks-motion-phase { animation:none !important; opacity:0 !important; }
+@media(prefers-reduced-motion:reduce) { #faulks-site .faulks-motion-phase { display:none !important; } }
+</style>
+<style id="faulks-backcover-grid-image-motion">
+/* Anche la retrocopertina: animazioni interne ai pannelli, griglia e testi fermi. */
+#faulks-site .backcover-transition-layer { position:absolute; }
+#faulks-site .faulks-back-motion-phase {
+  position:absolute; inset:0; z-index:2; pointer-events:none; overflow:hidden; opacity:0;
+}
+#faulks-site .faulks-back-motion-tile {
+  position:absolute; overflow:hidden; box-sizing:border-box; background:#050505;
+}
+#faulks-site .faulks-back-motion-tile img {
+  position:absolute; left:-7%; top:-7%; width:114%; height:114%;
+  max-width:none; object-fit:cover; display:block;
+  animation:faulks-back-panel-drift 19s ease-in-out infinite alternate;
+  will-change:transform;
+}
+#faulks-site .tile-back-clock img { animation-duration:23s; animation-delay:-8s; }
+#faulks-site .tile-back-arches-top img { animation-duration:25s; animation-delay:-14s; }
+#faulks-site .tile-back-moon img { animation-duration:28s; animation-delay:-5s; }
+#faulks-site .tile-back-aqueduct img { animation-duration:24s; animation-delay:-17s; }
+#faulks-site .tile-back-ruins img { animation-duration:21s; animation-delay:-11s; }
+#faulks-site .tile-back-figure img { animation-duration:26s; animation-delay:-19s; }
+#faulks-site .tile-back-face img { animation-duration:22s; animation-delay:-6s; }
+#faulks-site .tile-back-landscape img { animation-duration:29s; animation-delay:-15s; }
+#faulks-site .tile-back-castle img { animation-duration:27s; animation-delay:-9s; }
+#faulks-site .faulks-back-motion-tile.motion-rotate img {
+  left:-17%; top:-17%; width:134%; height:134%;
+  animation:faulks-back-gear-turn 48s linear infinite;
+}
+@keyframes faulks-back-panel-drift {
+  0% { transform:scale(1.02) translate3d(-1%,-.65%,0); }
+  50% { transform:scale(1.085) translate3d(.7%,.55%,0); }
+  100% { transform:scale(1.035) translate3d(-.4%,.85%,0); }
+}
+@keyframes faulks-back-gear-turn {
+  from { transform:rotate(0deg) scale(1.02); }
+  to { transform:rotate(360deg) scale(1.02); }
+}
+#faulks-site .artwork-transition[data-view="back"] .back-motion-grayscale {
+  animation:faulks-back-gray 18s linear infinite;
+}
+#faulks-site .artwork-transition[data-view="back"] .back-motion-copper {
+  animation:faulks-back-copper 18s linear infinite;
+}
+#faulks-site .artwork-transition[data-view="back"] .back-motion-color {
+  animation:faulks-back-color 18s linear infinite;
+}
+@keyframes faulks-back-gray { 0%,26.666%{opacity:1} 33.333%,93.333%{opacity:0} 100%{opacity:1} }
+@keyframes faulks-back-copper { 0%,26.666%{opacity:0} 33.333%,60%{opacity:1} 66.666%,100%{opacity:0} }
+@keyframes faulks-back-color { 0%,60%{opacity:0} 66.666%,93.333%{opacity:1} 100%{opacity:0} }
+@media(prefers-reduced-motion:reduce) {
+  #faulks-site .faulks-back-motion-phase { display:none !important; }
+}
+</style>
+<style id="thc-members-gallery">
+#thc-home .thc-members-grid{
+  display:grid;
+  grid-template-columns:repeat(6,minmax(0,1fr));
+  gap:clamp(14px,2.1vw,30px);
+  width:100%;
+  max-width:none;
+  box-sizing:border-box;
+  position:relative;
+  margin:clamp(28px,3vw,42px) 0 0;
+  padding:0;
+  align-items:start;
+  justify-items:stretch;
+}
+#thc-home .thc-member-card{
+  min-width:0;
+  margin:0;
+  text-align:center;
+}
+#thc-home .thc-member-card img{
+  display:block;
+  width:100%;
+  aspect-ratio:3/4;
+  object-fit:cover;
+  object-position:50% 50%;
+  border:1px solid rgba(190,205,225,.2);
+  background:#080b11;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);
+  filter:grayscale(1) contrast(1.06);
+  transition:transform .35s ease,filter .35s ease,border-color .35s ease;
+}
+#thc-home .thc-member-card:hover img{
+  transform:translateY(-4px);
+  filter:grayscale(0) sepia(.72) saturate(1.25) hue-rotate(350deg) contrast(1.08);
+  border-color:rgba(205,170,130,.72);
+}
+/* Sui dispositivi con puntatore: il rame compare solo al passaggio del mouse. */
+@media (hover:hover) and (pointer:fine){
+  #thc-home .thc-member-card img{filter:grayscale(1) contrast(1.06);}
+  #thc-home .thc-member-card:hover img{
+    filter:grayscale(0) sepia(.72) saturate(1.25) hue-rotate(350deg) contrast(1.08);
+  }
+}
+
+#thc-home .thc-member-card figcaption .member-name{
+  display:block;
+  font-size:1em;
+  font-style:italic;
+  letter-spacing:.08em;
+}
+#thc-home .thc-member-card figcaption .member-role{
+  display:block;
+  margin-top:4px;
+  color:rgba(198,206,218,.72);
+  font-family:Arial,Helvetica,sans-serif;
+  font-size:clamp(9px,.72vw,12px);
+  font-style:normal;
+  font-weight:400;
+  letter-spacing:.06em;
+  line-height:1.35;
+}
+#thc-home .thc-member-card img{cursor:zoom-in;}
+#thc-home .thc-member-card figcaption{
+  margin-top:11px;
+  color:#c6ceda;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:clamp(14px,1.15vw,18px);
+  font-style:italic;
+  letter-spacing:.08em;
+  line-height:1.3;
+}
+@media(max-width:700px){
+  #thc-home .thc-members-grid{
+    grid-template-columns:repeat(6,minmax(0,1fr));
+    gap:clamp(6px,1.2vw,12px);
+    width:100%;
+    margin:24px 0 0;
+  }
+  #thc-home .thc-member-card figcaption{
+    margin-top:8px;
+    font-size:clamp(8px,1.7vw,12px);
+    letter-spacing:.02em;
+  }
+}
+
+#thc-photo-lightbox{
+  position:fixed;
+  inset:0;
+  z-index:99999;
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:4vh 4vw;
+  background:rgba(0,0,0,.92);
+  backdrop-filter:blur(5px);
+  cursor:zoom-out;
+}
+#thc-photo-lightbox.is-open{display:flex;}
+#thc-photo-lightbox img{
+  display:block;
+  max-width:min(92vw,1100px);
+  max-height:90vh;
+  width:auto;
+  height:auto;
+  object-fit:contain;
+  border:1px solid rgba(205,170,130,.5);
+  box-shadow:0 20px 70px rgba(0,0,0,.7);
+  cursor:default;
+}
+#thc-photo-lightbox .lightbox-close{
+  position:absolute;
+  top:18px;
+  right:26px;
+  border:0;
+  background:transparent;
+  color:#f0e7dc;
+  font-size:38px;
+  line-height:1;
+  cursor:pointer;
+}
+</style>
+<style id="faulks-mobile-hero-readability-only">
+/* Solo smartphone: rende leggibile la hero FAULKS senza cambiare la resa PC. */
+@media screen and (max-width: 650px) {
+  #faulks-site > .hero {
+    min-height: 0 !important;
+    padding: 46px 0 54px !important;
+    overflow: hidden !important;
+  }
+  #faulks-site > .hero .hero-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    align-items: start !important;
+    gap: 30px !important;
+    width: calc(100% - 36px) !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    transform: none !important;
+  }
+  #faulks-site > .hero .hero-grid > div:first-child {
+    position: relative !important;
+    z-index: 2 !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+    background: linear-gradient(90deg, rgba(5,6,9,.98), rgba(5,6,9,.94)) !important;
+  }
+  #faulks-site > .hero .eyebrow {
+    font-size: 9px !important;
+    line-height: 1.7 !important;
+    letter-spacing: .22em !important;
+    overflow-wrap: anywhere !important;
+  }
+  #faulks-site > .hero h1 {
+    font-size: clamp(54px, 16vw, 76px) !important;
+    line-height: .95 !important;
+    letter-spacing: -.055em !important;
+    margin: 22px 0 24px !important;
+    overflow-wrap: anywhere !important;
+  }
+  #faulks-site > .hero h1 span {
+    font-size: .25em !important;
+    line-height: 1.5 !important;
+    letter-spacing: .24em !important;
+    margin-top: 20px !important;
+  }
+  #faulks-site > .hero .hero-copy {
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    font-size: clamp(15px, 4.1vw, 17px) !important;
+    line-height: 1.8 !important;
+    overflow-wrap: break-word !important;
+    word-break: normal !important;
+    color: #c5c6c3 !important;
+  }
+  #faulks-site > .hero .actions {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    margin-top: 28px !important;
+  }
+  #faulks-site > .hero .actions .button {
+    width: 100% !important;
+    min-height: 48px !important;
+  }
+  #faulks-site > .hero .artwork-frame {
+    position: relative !important;
+    z-index: 1 !important;
+    justify-self: center !important;
+    width: min(88%, 360px) !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+  }
+}
+</style>
+<style id="manifesto-photo-bw-copper-hover">
+
+/* Foto live nella sezione manifesto: bianco e nero con tonalità rame al passaggio del mouse. */
+#thc-home .manifesto-live-photo img{
+  filter:grayscale(1) contrast(1.06);
+  transition:filter .4s ease;
+}
+@media (hover:hover) and (pointer:fine){
+  #thc-home .manifesto-live-photo:hover img{
+    filter:grayscale(0) sepia(.72) saturate(1.25) hue-rotate(350deg) contrast(1.08);
+  }
+}
+</style>
+<style id="lightbox-member-name-caption">
+#thc-photo-lightbox { flex-direction:column; gap:14px; }
+#thc-photo-lightbox .lightbox-content {
+  display:flex; flex-direction:column; align-items:center; justify-content:center;
+  max-width:94vw; max-height:94vh;
+}
+#thc-photo-lightbox .lightbox-caption {
+  margin-top:12px; color:#f1dfca; font-family:Georgia,serif;
+  font-size:clamp(18px,2.4vw,25px); letter-spacing:.08em;
+  text-align:center; text-shadow:0 2px 12px rgba(0,0,0,.8);
+}
+#thc-photo-lightbox img { max-height:82vh; }
+</style><link rel="icon" type="image/jpg" href="/src/assets/images/favicon.jpg">
 </head>
 <body>
-<div id="page-transition" aria-hidden="true"></div>
-<div id="thc-intro"><div class="smoke" aria-hidden="true"></div><a href="#faulks" id="enter-faulks" aria-label="Enter the FAULKS world"><img src="/images/thc-intro-logo.webp" alt="Time Haven Club"><span class="enter-label" id="intro-enter-label">ENTER</span><span class="official-site-label">OFFICIAL WEB SITE</span><div class="language-switch intro-language" role="group" aria-label="Language"><button type="button" class="lang-choice" data-lang="en">EN</button><span></span><button type="button" class="lang-choice" data-lang="it">IT</button></div></a><div class="intro-credit">COPYRIGHT 2027 THC <span>·</span> WEBSITE DESIGN BY SALVO AND ENZO</div></div>
-
-<div id="thc-home" aria-label="Time Haven Club home page">
-  <div class="home-grain" aria-hidden="true"></div>
-  <div class="home-orbit orbit-one" aria-hidden="true"></div><div class="home-orbit orbit-two" aria-hidden="true"></div>
-  <header class="home-header">
-    <a class="home-wordmark" href="#home-top" aria-label="Time Haven Club home"><img class="brand-symbol" src="/images/thc-monogram.webp" alt="" aria-hidden="true"><img class="brand-wordmark" src="/images/thc-wordmark-home.png" alt="Time Haven Club"></a>
-    <div class="home-nav-right"><nav><a href="#home-manifesto" data-i18n="navBand">THE BAND</a><a href="#home-next" data-i18n="navNext">NEXT CHAPTER</a></nav><div class="language-switch" role="group" aria-label="Language"><button type="button" class="lang-choice active" data-lang="en" aria-pressed="true">EN</button><span></span><button type="button" class="lang-choice" data-lang="it" aria-pressed="false">IT</button></div></div>
-  </header>
-  <main id="home-top">
-    <section class="home-hero">
-      <div class="home-copy">
-        <h1 data-i18n="homeTitle">Where music<br><em>becomes emotion.</em></h1>
-        <p class="home-lead" data-i18n="lead">Born in Catania, Time Haven Club draw from the vast universe of rock, moving freely between progressive structures, hard-rock energy, melodic passages and more atmospheric, experimental soundscapes. Their music is built around the idea of creating places the listener can enter: each composition unfolds like a story, shifting between intensity, reflection and unexpected turns. Memorable themes, expressive arrangements and carefully shaped atmospheres invite you to listen beyond the surface. The result is a distinctive journey that can stay in your mind long after the music ends — not just as a melody, but as a feeling, a scene, a moment that becomes part of you.</p>
-      </div>
-      <div class="home-art-wrap">
-<div class="thc-social-icons" aria-label="Social network">
-  <a class="thc-social-icon" title="Facebook" aria-label="Facebook" href="https://www.facebook.com/share/1ETMkifD6e/" target="_blank" rel="noopener noreferrer">
-    <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.55c0-.93.26-1.56 1.6-1.56h1.7V3.12c-.3-.04-1.35-.12-2.57-.12-2.55 0-4.3 1.56-4.3 4.43V9.6H7.1v3.2h2.9V21h3.5Z" fill="currentColor"/></svg>
-  </a>
-  <a class="thc-social-icon" title="Instagram" aria-label="Instagram" href="https://www.instagram.com/timehavenclub?avpt=eTBwejZ4Z2lweDBp" target="_blank" rel="noopener noreferrer">
-    <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.1" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="17.7" cy="6.6" r="1.2" fill="currentColor"/></svg>
-  </a>
-  <a class="thc-social-icon" title="Threads" aria-label="Threads" href="https://www.threads.com/@timehavenclub" target="_blank" rel="noopener noreferrer">
-    <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M12.1 21c-5.2 0-8.4-3.4-8.4-9.1 0-5.6 3.1-9 8.2-9 4.2 0 6.9 2.2 7.6 6.1l-2.3.5c-.6-2.8-2.3-4.2-5.3-4.2-3.7 0-5.8 2.4-5.8 6.7 0 4.3 2.1 6.8 6 6.8 2.8 0 4.5-1.4 4.5-3.6 0-1.7-1-2.7-2.8-2.9-.2 2.4-1.5 3.8-3.6 3.8-2 0-3.4-1.2-3.4-3 0-2 1.7-3.3 4.4-3.3 1 0 1.9.1 2.7.4-.3-1.1-1.1-1.7-2.4-1.7-1 0-1.9.4-2.6 1.1l-1.6-1.6c1.1-1.1 2.6-1.7 4.3-1.7 3.2 0 5.1 1.9 5.1 5.2v.1c1.5.8 2.3 2.2 2.3 4.1 0 3.5-2.8 5.9-6.9 5.9Zm-.1-9.2c-1.3 0-2 .5-2 1.3 0 .6.4 1 1.1 1 1 0 1.6-.8 1.7-2.2-.3-.1-.5-.1-.8-.1Z" fill="currentColor"/></svg>
-  </a>
-
-  <a class="thc-social-icon" title="YouTube" aria-label="YouTube" href="https://youtube.com/@timehavenclub6559?si=-6tYdKExYdS6SWYH" target="_blank" rel="noopener noreferrer">
-    <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path fill="currentColor" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
-  </a>
-
-  <a class="thc-social-icon" title="TikTok" aria-label="TikTok" href="https://www.tiktok.com/@timehavenclub_official?_r=1&_t=ZG-9C4GutWjoyV" target="_blank" rel="noopener noreferrer">
-    <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M16.6 3c.3 2.1 1.5 3.5 3.4 3.9v3.1c-1.4 0-2.7-.4-3.8-1.2v6.3c0 3.6-2.5 5.9-5.8 5.9-3 0-5.4-2.2-5.4-5.2 0-3.4 2.8-5.8 6.3-5.4v3.2c-1.8-.5-3.1.5-3.1 2.1 0 1.2.9 2.1 2.1 2.1 1.5 0 2.5-1 2.5-2.8V3h3.8Z" fill="currentColor"/></svg>
-  </a>
-  <span class="thc-social-icon" title="Bandcamp" aria-label="Bandcamp">
-    <svg viewBox="0 0 24 24" role="img" aria-hidden="true"><path d="M5.2 5h13.6l-4.9 14H.3L5.2 5Zm9.3 3.1h1.2c1.2 0 1.8.6 1.8 1.5 0 .7-.4 1.2-1.1 1.4.9.1 1.4.7 1.4 1.5 0 1-.7 1.6-2 1.6h-3.2l1.9-6Zm-.1 2.4h.8c.5 0 .8-.2.8-.6s-.3-.6-.8-.6h-.5l-.3 1.2Zm-.7 2.6h1c.6 0 .9-.2.9-.7s-.3-.7-.9-.7h-.6l-.4 1.4Z" fill="currentColor"/></svg>
-  </span>
+<div aria-hidden="true" id="page-transition"></div>
+<div id="thc-intro"><div aria-hidden="true" class="smoke"></div><a aria-label="Enter the FAULKS world" href="#faulks" id="enter-faulks"><img alt="Time Haven Club" decoding="async" loading="lazy" src="/images/thc-intro-logo.webp"/><span class="enter-label" id="intro-enter-label">ENTER</span><span class="official-site-label">OFFICIAL WEB SITE</span><div aria-label="Language" class="language-switch intro-language" role="group"><button class="lang-choice" data-lang="en" type="button">EN</button><span></span><button class="lang-choice" data-lang="it" type="button">IT</button></div></a><div class="intro-credit">© COPYRIGHT 2027 THC <span>·</span> WEBSITE DESIGN BY SALVO AND ENZO</div></div>
+<div aria-label="Time Haven Club home page" id="thc-home">
+<div aria-hidden="true" class="home-grain"></div>
+<div aria-hidden="true" class="home-orbit orbit-one"></div><div aria-hidden="true" class="home-orbit orbit-two"></div>
+<header class="home-header">
+<a aria-label="Time Haven Club home" class="home-wordmark" href="#home-top"><img alt="" aria-hidden="true" class="brand-symbol" decoding="async" src="/images/thc-monogram.webp"/><img alt="Time Haven Club" class="brand-wordmark" decoding="async" loading="lazy" src="/images/thc-wordmark-home.webp"/></a>
+<div class="home-nav-right"><nav><a data-i18n="navBand" href="#home-manifesto">THE BAND</a><a data-i18n="navNext" href="#home-next">NEXT CHAPTER</a><a data-i18n="navContact" href="#home-contact">CONTACT</a></nav><div aria-label="Language" class="language-switch" role="group"><button aria-pressed="true" class="lang-choice active" data-lang="en" type="button">EN</button><span></span><button aria-pressed="false" class="lang-choice" data-lang="it" type="button">IT</button></div></div>
+</header>
+<main id="home-top">
+<section class="home-hero">
+<div class="home-copy">
+<h1 data-i18n="homeTitle">Where music<br/><em>becomes emotion.</em></h1>
+<p class="home-lead" data-i18n="lead">Born in Catania, Time Haven Club draw from the vast universe of rock, moving freely between progressive structures, hard-rock energy, melodic passages and more atmospheric, experimental soundscapes. Their music is built around the idea of creating places the listener can enter: each composition unfolds like a story, shifting between intensity, reflection and unexpected turns. Memorable themes, expressive arrangements and carefully shaped atmospheres invite you to listen beyond the surface. The result is a distinctive journey that can stay in your mind long after the music ends — not just as a melody, but as a feeling, a scene, a moment that becomes part of you.</p>
 </div>
-
-        <div class="home-art-halo"></div>
-        <div class="home-art-frame"><img src="/images/home-art.webp" alt="FAULKS — artwork del nuovo concept album"></div><svg class="photo-mask-defs" aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute;overflow:hidden">
-          <defs>
-            <filter id="thcWavyFeather" x="-12%" y="-12%" width="124%" height="124%" color-interpolation-filters="sRGB">
-              <feTurbulence type="fractalNoise" baseFrequency="0.018 0.026" numOctaves="2" seed="17" result="edgeNoise"/>
-              <feDisplacementMap in="SourceGraphic" in2="edgeNoise" scale="22" xChannelSelector="R" yChannelSelector="G" result="wavyEdge"/>
-              <feGaussianBlur in="wavyEdge" stdDeviation="0.012"/>
-            </filter>
-            <mask id="thcWavyFeatherMask" maskUnits="objectBoundingBox" maskContentUnits="objectBoundingBox" x="-0.12" y="-0.12" width="1.24" height="1.24">
-              <rect x="0" y="0" width="1" height="1" fill="white" filter="url(#thcWavyFeather)"/>
-            </mask>
-          </defs>
-        </svg>
-      </div>
-    </section>
-    <section class="home-manifesto" id="home-manifesto">
-      <div class="home-section-label" data-i18n="manifestoLabel">A SOUND. A VISION. A JOURNEY.</div>
-      <div class="home-manifesto-grid"><div class="manifesto-visual"><h2 data-i18n="manifestoTitle">We create worlds<br><em>in sound.</em></h2>
-<figure class="manifesto-live-photo"><img src="/images/band-live.webp" alt="Time Haven Club dal vivo al Cinema Plaza, 2021"></figure></div><div class="manifesto-copy"><p data-i18n="manifestoText">Time Haven Club is an independent musical project exploring atmospheres, stories and soundscapes. Progressive rock, experimentation and freedom: every composition is a journey, every album a universe to explore.</p><p class="manifesto-album-intro" data-i18n="manifestoAlbumText">Our first album, <em>Gathered at Dusk</em>, is the place where this vision takes shape: a collection of musical landscapes in which rock opens up to emotion, contrasts and discovery. An invitation to leave the familiar behind and follow the music, wherever it may lead.</p><a class="gathered-discover" href="#gathered-at-dusk"><span data-i18n="gatheredButton">DISCOVER THE WORLD OF GATHERED AT DUSK</span><b aria-hidden="true">↗</b></a></div></div>
-      <div class="home-rule"><span></span><span data-i18n="motto">EST. IN MUSIC · TIME HAS NO END</span><span></span></div>
-      <div class="gathered-world" id="gathered-at-dusk"><div class="gathered-world-kicker" data-i18n="gatheredKicker">THE FIRST CHAPTER · GATHERED AT DUSK</div><h3>Gathered <em>at Dusk</em></h3><p data-i18n="gatheredWorldText">A title that evokes the threshold between light and shadow, between what is ending and what is yet to come. <em>Gathered at Dusk</em> represents the first chapter of the Time Haven Club journey: an album to approach without haste, letting its sounds and atmospheres reveal their own path. It is the beginning of a musical identity built on curiosity, expressive freedom and the desire to create worlds that each listener can make their own.</p><figure class="gathered-cover"><img src="/images/gathered-at-dusk-cover.jpg" alt="Copertina dell'album Gathered at Dusk dei Time Haven Club"><figcaption>TIME HAVEN CLUB · GATHERED AT DUSK</figcaption></figure>
+<div class="home-art-wrap">
+<div aria-label="Social network" class="thc-social-icons">
+<a aria-label="Facebook" class="thc-social-icon" href="https://www.facebook.com/share/1ETMkifD6e/" rel="noopener noreferrer" target="_blank" title="Facebook">
+<svg aria-hidden="true" role="img" viewbox="0 0 24 24"><path d="M13.5 21v-8.2h2.8l.4-3.2h-3.2V7.55c0-.93.26-1.56 1.6-1.56h1.7V3.12c-.3-.04-1.35-.12-2.57-.12-2.55 0-4.3 1.56-4.3 4.43V9.6H7.1v3.2h2.9V21h3.5Z" fill="currentColor"></path></svg>
+</a>
+<a aria-label="Instagram" class="thc-social-icon" href="https://www.instagram.com/timehavenclub?avpt=eTBwejZ4Z2lweDBp" rel="noopener noreferrer" target="_blank" title="Instagram">
+<svg aria-hidden="true" role="img" viewbox="0 0 24 24"><rect fill="none" height="17.6" rx="5.1" stroke="currentColor" stroke-width="1.9" width="17.6" x="3.2" y="3.2"></rect><circle cx="12" cy="12" fill="none" r="4.1" stroke="currentColor" stroke-width="1.9"></circle><circle cx="17.7" cy="6.6" fill="currentColor" r="1.2"></circle></svg>
+</a>
+<a aria-label="Threads" class="thc-social-icon" href="https://www.threads.com/@timehavenclub" rel="noopener noreferrer" target="_blank" title="Threads">
+<svg aria-hidden="true" role="img" viewbox="0 0 24 24"><path d="M12.1 21c-5.2 0-8.4-3.4-8.4-9.1 0-5.6 3.1-9 8.2-9 4.2 0 6.9 2.2 7.6 6.1l-2.3.5c-.6-2.8-2.3-4.2-5.3-4.2-3.7 0-5.8 2.4-5.8 6.7 0 4.3 2.1 6.8 6 6.8 2.8 0 4.5-1.4 4.5-3.6 0-1.7-1-2.7-2.8-2.9-.2 2.4-1.5 3.8-3.6 3.8-2 0-3.4-1.2-3.4-3 0-2 1.7-3.3 4.4-3.3 1 0 1.9.1 2.7.4-.3-1.1-1.1-1.7-2.4-1.7-1 0-1.9.4-2.6 1.1l-1.6-1.6c1.1-1.1 2.6-1.7 4.3-1.7 3.2 0 5.1 1.9 5.1 5.2v.1c1.5.8 2.3 2.2 2.3 4.1 0 3.5-2.8 5.9-6.9 5.9Zm-.1-9.2c-1.3 0-2 .5-2 1.3 0 .6.4 1 1.1 1 1 0 1.6-.8 1.7-2.2-.3-.1-.5-.1-.8-.1Z" fill="currentColor"></path></svg>
+</a>
+<a aria-label="YouTube" class="thc-social-icon" href="https://youtube.com/@timehavenclub6559?si=-6tYdKExYdS6SWYH" rel="noopener noreferrer" target="_blank" title="YouTube">
+<svg aria-hidden="true" role="img" viewbox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z" fill="currentColor"></path></svg>
+</a>
+<a aria-label="TikTok" class="thc-social-icon" href="https://www.tiktok.com/@timehavenclub_official?_r=1&amp;_t=ZG-9C4GutWjoyV" rel="noopener noreferrer" target="_blank" title="TikTok">
+<svg aria-hidden="true" role="img" viewbox="0 0 24 24"><path d="M16.6 3c.3 2.1 1.5 3.5 3.4 3.9v3.1c-1.4 0-2.7-.4-3.8-1.2v6.3c0 3.6-2.5 5.9-5.8 5.9-3 0-5.4-2.2-5.4-5.2 0-3.4 2.8-5.8 6.3-5.4v3.2c-1.8-.5-3.1.5-3.1 2.1 0 1.2.9 2.1 2.1 2.1 1.5 0 2.5-1 2.5-2.8V3h3.8Z" fill="currentColor"></path></svg>
+</a>
+<span aria-label="Bandcamp" class="thc-social-icon" title="Bandcamp">
+<svg aria-hidden="true" role="img" viewbox="0 0 24 24"><path d="M5.2 5h13.6l-4.9 14H.3L5.2 5Zm9.3 3.1h1.2c1.2 0 1.8.6 1.8 1.5 0 .7-.4 1.2-1.1 1.4.9.1 1.4.7 1.4 1.5 0 1-.7 1.6-2 1.6h-3.2l1.9-6Zm-.1 2.4h.8c.5 0 .8-.2.8-.6s-.3-.6-.8-.6h-.5l-.3 1.2Zm-.7 2.6h1c.6 0 .9-.2.9-.7s-.3-.7-.9-.7h-.6l-.4 1.4Z" fill="currentColor"></path></svg>
+</span>
+</div>
+<div class="home-art-halo"></div>
+<div class="home-art-frame"><img alt="FAULKS — artwork del nuovo concept album" decoding="async" loading="lazy" src="/images/home-art.webp"/></div><svg aria-hidden="true" class="photo-mask-defs" focusable="false" height="0" style="position:absolute;overflow:hidden" width="0">
+<defs>
+<filter color-interpolation-filters="sRGB" height="124%" id="thcWavyFeather" width="124%" x="-12%" y="-12%">
+<feturbulence basefrequency="0.018 0.026" numoctaves="2" result="edgeNoise" seed="17" type="fractalNoise"></feturbulence>
+<fedisplacementmap in="SourceGraphic" in2="edgeNoise" result="wavyEdge" scale="22" xchannelselector="R" ychannelselector="G"></fedisplacementmap>
+<fegaussianblur in="wavyEdge" stddeviation="0.012"></fegaussianblur>
+</filter>
+<mask height="1.24" id="thcWavyFeatherMask" maskcontentunits="objectBoundingBox" maskunits="objectBoundingBox" width="1.24" x="-0.12" y="-0.12">
+<rect fill="white" filter="url(#thcWavyFeather)" height="1" width="1" x="0" y="0"></rect>
+</mask>
+</defs>
+</svg>
+</div>
+</section>
+<section class="home-manifesto" id="home-manifesto">
+<div class="home-section-label" data-i18n="manifestoLabel">A SOUND. A VISION. A JOURNEY.</div>
+<div class="home-manifesto-grid"><div class="manifesto-visual"><h2 data-i18n="manifestoTitle">We create worlds<br/><em>in sound.</em></h2>
+<figure class="manifesto-live-photo"><img alt="Time Haven Club dal vivo al Cinema Plaza, 2021" decoding="async" loading="lazy" src="/images/band-live.webp"/></figure>
+</div><div class="manifesto-copy"><p data-i18n="manifestoText">Time Haven Club is an independent musical project exploring atmospheres, stories and soundscapes. Progressive rock, experimentation and freedom: every composition is a journey, every album a universe to explore.</p><p class="manifesto-album-intro" data-i18n="manifestoAlbumText">Our first album, <em>Gathered at Dusk</em>, is the place where this vision takes shape: a collection of musical landscapes in which rock opens up to emotion, contrasts and discovery. An invitation to leave the familiar behind and follow the music, wherever it may lead.</p><a class="gathered-discover" href="#gathered-at-dusk"><span data-i18n="gatheredButton">DISCOVER THE WORLD OF GATHERED AT DUSK</span><b aria-hidden="true">↗</b></a></div></div>
+<div aria-label="I musicisti dei Time Haven Club" class="thc-members-grid"><figure class="thc-member-card"><img alt="Time Haven Club - Enzo Somma" decoding="async" loading="lazy" src="/images/member-enzo-somma.webp"/><figcaption><span class="member-name">Enzo Somma</span><span class="member-role" data-i18n="memberRoleEnzo">Chitarre e Voce</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Marco Giugno" decoding="async" loading="lazy" src="/images/member-marco-giugno.webp"/><figcaption><span class="member-name">Marco Giugno</span><span class="member-role" data-i18n="memberRoleMarco">Batteria</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Gino Asero" decoding="async" loading="lazy" src="/images/member-gino-asero.webp"/><figcaption><span class="member-name">Gino Asero</span><span class="member-role" data-i18n="memberRoleGino">Tastiere</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Marcello Romeo" decoding="async" loading="lazy" src="/images/member-marcello-romeo.webp"/><figcaption><span class="member-name">Marcello Romeo</span><span class="member-role" data-i18n="memberRoleMarcello">Basso</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Salvo Savatteri" decoding="async" loading="lazy" src="/images/member-salvo-savatteri.webp"/><figcaption><span class="member-name">Salvo Savatteri</span><span class="member-role" data-i18n="memberRoleSalvo">Chitarre e Chitarra Solista</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Enza Maugeri" decoding="async" loading="lazy" src="/images/member-enza-maugeri.webp"/><figcaption><span class="member-name">Enza Maugeri</span><span class="member-role" data-i18n="memberRoleEnza">Voce</span></figcaption></figure></div>
+<div class="home-rule"><span></span><span data-i18n="motto">EST. IN MUSIC · TIME HAS NO END</span><span></span></div>
+<div class="gathered-world" id="gathered-at-dusk"><div class="gathered-world-kicker" data-i18n="gatheredKicker">THE FIRST CHAPTER · GATHERED AT DUSK</div><h3>Gathered <em>at Dusk</em></h3><p data-i18n="gatheredWorldText">A title that evokes the threshold between light and shadow, between what is ending and what is yet to come. <em>Gathered at Dusk</em> represents the first chapter of the Time Haven Club journey: an album to approach without haste, letting its sounds and atmospheres reveal their own path. It is the beginning of a musical identity built on curiosity, expressive freedom and the desire to create worlds that each listener can make their own.</p><figure class="gathered-cover"><img alt="Copertina dell'album Gathered at Dusk dei Time Haven Club" decoding="async" loading="lazy" src="/images/gathered-at-dusk-cover.webp"/><figcaption>TIME HAVEN CLUB · GATHERED AT DUSK</figcaption></figure>
 <div class="gathered-listen" id="gathered-listen">
-  <div class="gathered-listen-heading">
-    <div>
-      <div class="gathered-listen-kicker" data-i18n="listenKicker">ASCOLTA GLI ESTRATTI</div>
-      <p data-i18n="listenIntro">Otto brani · Mashup di 60 secondi</p>
-    </div>
-    <span class="gathered-listen-mark">THC · 01—08</span>
-  </div>
-  <div class="gathered-tracklist">
-    <div class="gathered-track" data-track="0">
-      <button class="gathered-play" type="button" aria-label="Riproduci Black Dot"><span class="play-symbol">▶</span></button>
-      <div class="gathered-track-main"><div class="gathered-track-title">Black Dot</div><div class="gathered-track-meta">01 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
-      <time class="gathered-track-time">1:00</time>
-    </div>
-    <div class="gathered-track" data-track="1">
-      <button class="gathered-play" type="button" aria-label="Riproduci Dance of Krampus"><span class="play-symbol">▶</span></button>
-      <div class="gathered-track-main"><div class="gathered-track-title">Dance of Krampus</div><div class="gathered-track-meta">02 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
-      <time class="gathered-track-time">1:00</time>
-    </div>
-    <div class="gathered-track" data-track="2">
-      <button class="gathered-play" type="button" aria-label="Riproduci Despite All This Darkness"><span class="play-symbol">▶</span></button>
-      <div class="gathered-track-main"><div class="gathered-track-title">Despite All This Darkness</div><div class="gathered-track-meta">03 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
-      <time class="gathered-track-time">1:00</time>
-    </div>
-    <div class="gathered-track" data-track="3">
-      <button class="gathered-play" type="button" aria-label="Riproduci Untold Memories"><span class="play-symbol">▶</span></button>
-      <div class="gathered-track-main"><div class="gathered-track-title">Untold Memories</div><div class="gathered-track-meta">04 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
-      <time class="gathered-track-time">1:00</time>
-    </div>
-    <div class="gathered-track" data-track="4">
-      <button class="gathered-play" type="button" aria-label="Riproduci Seas of Prayer"><span class="play-symbol">▶</span></button>
-      <div class="gathered-track-main"><div class="gathered-track-title">Seas of Prayer</div><div class="gathered-track-meta">05 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
-      <time class="gathered-track-time">1:00</time>
-    </div>
-    <div class="gathered-track" data-track="5">
-      <button class="gathered-play" type="button" aria-label="Riproduci Almost Me"><span class="play-symbol">▶</span></button>
-      <div class="gathered-track-main"><div class="gathered-track-title">Almost Me</div><div class="gathered-track-meta">06 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
-      <time class="gathered-track-time">1:00</time>
-    </div>
-    <div class="gathered-track" data-track="6">
-      <button class="gathered-play" type="button" aria-label="Riproduci The White Page"><span class="play-symbol">▶</span></button>
-      <div class="gathered-track-main"><div class="gathered-track-title">The White Page</div><div class="gathered-track-meta">07 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
-      <time class="gathered-track-time">1:00</time>
-    </div>
-    <div class="gathered-track" data-track="7">
-      <button class="gathered-play" type="button" aria-label="Riproduci Gathered at Dusk"><span class="play-symbol">▶</span></button>
-      <div class="gathered-track-main"><div class="gathered-track-title">Gathered at Dusk</div><div class="gathered-track-meta">08 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
-      <time class="gathered-track-time">1:00</time>
-    </div>
-  </div>
-  <audio id="gathered-audio" preload="none"></audio>
+<div class="gathered-listen-heading">
+<div>
+<div class="gathered-listen-kicker" data-i18n="listenKicker">ASCOLTA GLI ESTRATTI</div>
+<p data-i18n="listenIntro">Otto brani · Mashup di 60 secondi</p>
 </div>
-<aside class="gathered-buy-card" aria-label="Album purchase">
-  <div class="gathered-buy-eyebrow" data-i18n="buyEyebrow">EDIZIONE FISICA</div>
-  <h3 data-i18n="buyTitle">Vuoi acquistare l’album?</h3>
-  <p data-i18n="buyText">Se desideri avere <em>Gathered at Dusk</em>, puoi ordinarlo online su Discogs.</p>
-  <a class="gathered-buy-link" href="https://www.discogs.com/it/shop/item/1702339732" target="_blank" rel="noopener noreferrer"><span data-i18n="buyButton">ORDINA ONLINE</span> <span aria-hidden="true">↗</span></a>
-  <div class="gathered-buy-note" data-i18n="buyNote">Acquisto tramite Discogs</div>
+<span class="gathered-listen-mark">THC · 01—08</span>
+</div>
+<div class="gathered-tracklist">
+<div class="gathered-track" data-track="0">
+<button aria-label="Riproduci Black Dot" class="gathered-play" type="button"><span class="play-symbol">▶</span></button>
+<div class="gathered-track-main"><div class="gathered-track-title">Black Dot</div><div class="gathered-track-meta">01 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+<time class="gathered-track-time">1:00</time>
+</div>
+<div class="gathered-track" data-track="1">
+<button aria-label="Riproduci Dance of Krampus" class="gathered-play" type="button"><span class="play-symbol">▶</span></button>
+<div class="gathered-track-main"><div class="gathered-track-title">Dance of Krampus</div><div class="gathered-track-meta">02 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+<time class="gathered-track-time">1:00</time>
+</div>
+<div class="gathered-track" data-track="2">
+<button aria-label="Riproduci Despite All This Darkness" class="gathered-play" type="button"><span class="play-symbol">▶</span></button>
+<div class="gathered-track-main"><div class="gathered-track-title">Despite All This Darkness</div><div class="gathered-track-meta">03 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+<time class="gathered-track-time">1:00</time>
+</div>
+<div class="gathered-track" data-track="3">
+<button aria-label="Riproduci Untold Memories" class="gathered-play" type="button"><span class="play-symbol">▶</span></button>
+<div class="gathered-track-main"><div class="gathered-track-title">Untold Memories</div><div class="gathered-track-meta">04 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+<time class="gathered-track-time">1:00</time>
+</div>
+<div class="gathered-track" data-track="4">
+<button aria-label="Riproduci Seas of Prayer" class="gathered-play" type="button"><span class="play-symbol">▶</span></button>
+<div class="gathered-track-main"><div class="gathered-track-title">Seas of Prayer</div><div class="gathered-track-meta">05 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+<time class="gathered-track-time">1:00</time>
+</div>
+<div class="gathered-track" data-track="5">
+<button aria-label="Riproduci Almost Me" class="gathered-play" type="button"><span class="play-symbol">▶</span></button>
+<div class="gathered-track-main"><div class="gathered-track-title">Almost Me</div><div class="gathered-track-meta">06 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+<time class="gathered-track-time">1:00</time>
+</div>
+<div class="gathered-track" data-track="6">
+<button aria-label="Riproduci The White Page" class="gathered-play" type="button"><span class="play-symbol">▶</span></button>
+<div class="gathered-track-main"><div class="gathered-track-title">The White Page</div><div class="gathered-track-meta">07 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+<time class="gathered-track-time">1:00</time>
+</div>
+<div class="gathered-track" data-track="7">
+<button aria-label="Riproduci Gathered at Dusk" class="gathered-play" type="button"><span class="play-symbol">▶</span></button>
+<div class="gathered-track-main"><div class="gathered-track-title">Gathered at Dusk</div><div class="gathered-track-meta">08 <span>·</span> <span data-i18n="trackPreview">MASHUP · 60 SEC</span></div><div class="gathered-track-progress"><span></span></div></div>
+<time class="gathered-track-time">1:00</time>
+</div>
+</div>
+<audio id="gathered-audio" preload="none"></audio>
+</div>
+<aside aria-label="Album purchase" class="gathered-buy-card">
+<div class="gathered-buy-eyebrow" data-i18n="buyEyebrow">EDIZIONE FISICA</div>
+<h3 data-i18n="buyTitle">Vuoi acquistare l’album?</h3>
+<p data-i18n="buyText">Se desideri avere <em>Gathered at Dusk</em>, puoi ordinarlo online su Discogs.</p>
+<a class="gathered-buy-link" href="https://www.discogs.com/it/shop/item/1702339732" rel="noopener noreferrer" target="_blank"><span data-i18n="buyButton">ORDINA ONLINE</span> <span aria-hidden="true">↗</span></a>
+<div class="gathered-buy-note" data-i18n="buyNote">Acquisto tramite Discogs</div>
 </aside>
+<section aria-labelledby="gathered-release-title" class="gathered-release-info">
+<div class="gathered-release-heading">
+<span class="gathered-release-kicker" data-i18n="releaseKicker">THE PHYSICAL EDITION</span>
+<h4 data-i18n="releaseTitle" id="gathered-release-title">An album released on CD in 2021</h4>
+<p data-i18n="releaseIntro">The first Time Haven Club album was released in Italy by the independent label M.P. Records, marking the beginning of the band's recorded journey.</p>
 </div>
-    </section>
-    <section class="home-next" id="home-next">
-      <div class="home-next-text"><div class="home-section-label" data-i18n="nextLabel">THE NEXT CHAPTER</div><h2>FAULKS</h2><p data-i18n="nextText">A new concept album.<br>A story about to begin.</p><a class="home-coming" id="open-faulks-page" href="#faulks-site" data-i18n="discover">DISCOVER</a></div>
-      <div class="home-next-art"><img src="/images/faulks-cover.webp" alt="Copertina FAULKS"><div class="home-next-overlay"></div><span>TIME HAVEN CLUB · 2027</span></div>
-    </section>
-  </main>
-  <footer class="home-footer"><span>© 2027 TIME HAVEN CLUB</span><span data-i18n="footerLine">INDEPENDENT MUSIC · MADE WITH PASSION</span><span>WEBSITE DESIGN BY SALVO AND ENZO</span></footer>
+<div class="gathered-release-details">
+<div class="gathered-release-detail"><span data-i18n="releaseLabel">LABEL</span><strong><a href="https://www.mprecords.it/discography/time-haven-club-gathered-at-dusk-cd/" rel="noopener noreferrer" target="_blank">M.P. Records</a></strong><small data-i18n="releaseCountry">Italy</small></div>
+<div class="gathered-release-detail"><span data-i18n="releaseCatalog">CATALOGUE NUMBER</span><strong>MPRCD094</strong><small>CD Album</small></div>
+<div class="gathered-release-detail"><span>EAN</span><strong>8001902100944</strong><small>Barcode</small></div>
 </div>
-
+<div class="gathered-release-links">
+<span data-i18n="releaseAvailable">DISCOVER THE RELEASE</span>
+<a href="https://www.discogs.com/release/18007714-Time-Haven-Club-Gathered-At-Dusk" rel="noopener noreferrer" target="_blank">Discogs ↗</a>
+<a href="https://www.ibs.it/time-haven-club-gathered-at-cd-vari/e/8001902100944" rel="noopener noreferrer" target="_blank">IBS ↗</a>
+<a href="https://www.lafeltrinelli.it/time-haven-club-gathered-at-cd-vari/e/8001902100944" rel="noopener noreferrer" target="_blank">Feltrinelli ↗</a>
+</div>
+</section>
+</div>
+</section>
+<section class="home-next" id="home-next">
+<div class="home-next-text"><div class="home-section-label" data-i18n="nextLabel">THE NEXT CHAPTER</div><h2>FAULKS</h2><p data-i18n="nextText">A new concept album.<br/>A story about to begin.</p><a class="home-coming" data-i18n="discover" href="#faulks-site" id="open-faulks-page">DISCOVER</a></div>
+<div class="home-next-art"><img alt="Copertina FAULKS" decoding="async" loading="lazy" src="/images/faulks-cover.webp"/><div class="home-next-overlay"></div><span>TIME HAVEN CLUB · 2027</span></div>
+</section>
+</main>
+<footer class="home-footer" id="home-contact"><span>© 2027 TIME HAVEN CLUB</span><span data-i18n="footerLine">MUSICA, PASSIONE E DIVERTIMENTO</span><span class="home-contact-details"><span data-i18n="contactLabel">CONTACT US</span> · <a href="mailto:timehavenclub@gmail.com">timehavenclub@gmail.com</a></span><span>WEBSITE DESIGN BY SALVO AND ENZO</span></footer>
+</div>
 <div id="faulks-site">
-  <div class="grain"></div>
-  <header class="home-header">
-    <a class="home-wordmark" href="#home-top" aria-label="Time Haven Club home"><img class="brand-symbol" src="/images/thc-monogram.webp" alt="" aria-hidden="true"><img class="brand-wordmark" src="/images/thc-wordmark-home.png" alt="Time Haven Club"></a>
-    <div class="home-nav-right"><nav><a id="back-to-home" href="#home-top" data-i18n="faNavHome">HOME</a><a href="#home-manifesto" data-i18n="navBand">THE BAND</a><a href="#home-next" data-i18n="navNext">NEXT CHAPTER</a></nav><div class="language-switch" role="group" aria-label="Language"><button type="button" class="lang-choice active" data-lang="en" aria-pressed="true">EN</button><span></span><button type="button" class="lang-choice" data-lang="it" aria-pressed="false">IT</button></div></div>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <div class="wrap hero-grid">
-        <div>
-          <div class="eyebrow" data-i18n="faEyebrow">Time Haven Club · Nuovo concept album</div>
-          <h1>FAULKS<span data-i18n="faSubtitle">Un nuovo racconto</span></h1>
-          <p class="hero-copy"><strong data-i18n="faHeroBold">Siamo tornati. E abbiamo qualcosa da raccontarvi.</strong><br>
-          <span data-i18n="faHeroCopy">Dopo una lunga pausa, i Time Haven Club riprendono il proprio percorso con un nuovo album: un viaggio tra tempo, memoria, paure e desiderio di ritrovare se stessi.</span></p>
-          <div class="actions">
-            <a class="button primary" href="#racconto" data-i18n="faDiscoverConcept">Scopri il concept</a>
-            <a class="button" href="#novita" data-i18n="faStay">Resta con noi</a>
-          </div>
-        </div>
-        <div class="artwork-frame">
-          <img class="artwork" src="/images/faulks-artwork.webp" alt="Copertina del concept album FAULKS dei Time Haven Club">
-          <div class="art-label" data-i18n="faArtLabel">FAULKS · Copertina ufficiale dell’album</div>
-        </div>
-      </div>
-      <div class="scroll-mark" data-i18n="faScroll">Scorri per entrare nel racconto</div>
-    </section>
-
-    <section class="intro" id="faulks">
-      <div class="wrap intro-grid">
-        <div>
-          <div class="section-kicker" data-i18n="faWhere">Dove eravamo rimasti?</div>
-          <h2 data-i18n="faTimeTitle">Il tempo ha preso una strada diversa.</h2>
-        </div>
-        <div>
-          <p class="lead" data-i18n="faPastLead">Dopo <em>Gathered at Dusk</em>, le recensioni, l'attività live e il ritorno alla scrittura, la nostra strada ha incontrato una pausa inattesa.</p>
-          <p data-i18n="faPause">Nel frattempo avevamo scritto un nuovo album e desideravamo presentarlo dal vivo prima della pubblicazione. Ma ci siamo dovuti fermare. Non per scelta, ma perché la vita ci ha chiesto di farlo.</p>
-          <p data-i18n="faReturn">È stato un periodo di silenzio e attesa, ma anche di riflessione. Oggi siamo qui per riprenderci il tempo.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="racconto">
-      <div class="wrap story">
-        <div>
-          <div class="section-kicker" data-i18n="faConcept">Il concept</div>
-          <h2 data-i18n="faConceptTitle">Una vita da rileggere. Una strada per ritrovarsi.</h2>
-        </div>
-        <div class="story-text">
-          <p><strong data-i18n="faConceptBold">FAULKS è il nostro nuovo concept album.</strong></p>
-          <p data-i18n="faConceptP1">È il racconto di un uomo qualunque che ripercorre la propria vita tra paure, rimpianti e piccole gioie, prima di isolarsi, cercando un modo per ritrovare se stesso.</p>
-          <p data-i18n="faConceptP2">In una quotidianità fatta di corse contro il tempo, gratificazioni materiali e distanza dalla propria essenza, il nostro uomo cerca una via d'uscita. Per lui, isolarsi è la strada per ritrovare quell'equilibrio perduto: lo strumento giusto per accordare il proprio essere a un mondo che non riesce più a riconoscere.</p>
-          <div class="quote" data-i18n="faQuote">“Un uomo tra la folla, invisibile eppure pieno di storie.”</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="italian">
-      <div class="wrap">
-        <div class="section-kicker" data-i18n="faNewVoice">Una nuova voce</div>
-        <h2 data-i18n="faItalianSongs">Per la prima volta, alcune canzoni saranno cantate in italiano.</h2>
-        <p data-i18n="faItalianText">Una scelta che avvicina il racconto a chi lo ascolta, senza rinunciare all'identità progressive e internazionale del progetto.</p>
-        <div class="big-note" data-i18n="faBigNote">La stessa identità. Un nuovo modo di raccontarla.</div>
-      </div>
-    </section>
-
-    <section class="updates" id="novita">
-      <div class="wrap">
-        <div class="section-kicker" data-i18n="faJourney">Il viaggio continua</div>
-        <h2 data-i18n="faOnlyBeginning">Questo è solo l'inizio.</h2>
-        <p data-i18n="faUpdatesText">Condivideremo presto la tracklist, la copertina ufficiale, alcune anteprime di ascolto e le date di pubblicazione. Restate con noi: il nuovo capitolo dei Time Haven Club sta arrivando.</p>
-        <div class="update-list">
-          <span data-i18n="faTracklist">Tracklist</span><span data-i18n="faCover">Copertina</span><span data-i18n="faPreviews">Anteprime di ascolto</span><span data-i18n="faReleaseDate">Data di pubblicazione</span>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap footer-row">
-      <a class="footer-logo" href="#home">
-        <img src="/images/thc-intro-logo.webp" alt="">
-        <small>Time Haven Club<br><span data-i18n="faFooterAlbum">FAULKS · Nuovo concept album</span></small>
-      </a>
-      <p>© <span id="year"></span> Time Haven Club</p>
-      <a class="top" href="#home" data-i18n="faBackTop">Torna all'inizio ↑</a>
-    </div>
-  </footer>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<div class="grain"></div>
+<header class="home-header">
+<a aria-label="Time Haven Club home" class="home-wordmark" href="#home-top"><img alt="" aria-hidden="true" class="brand-symbol" decoding="async" src="/images/thc-monogram.webp"/><img alt="Time Haven Club" class="brand-wordmark" decoding="async" loading="lazy" src="/images/thc-wordmark-home.webp"/></a>
+<div class="home-nav-right"><nav><a data-i18n="faNavHome" href="#home-top" id="back-to-home">HOME</a></nav><div aria-label="Language" class="language-switch" role="group"><button aria-pressed="true" class="lang-choice active" data-lang="en" type="button">EN</button><span></span><button aria-pressed="false" class="lang-choice" data-lang="it" type="button">IT</button></div></div>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="wrap hero-grid">
+<div>
+<div class="eyebrow" data-i18n="faEyebrow">Time Haven Club · Nuovo concept album</div>
+<h1>FAULKS<span data-i18n="faSubtitle">Un nuovo racconto</span></h1>
+<div class="faulks-new-story-artwork-wrap"><img class="faulks-new-story-artwork" alt="FAULKS · Artwork ufficiale dell’album" decoding="async" loading="eager" src="/images/faulks-story-artwork.webp"/></div>
+<p class="hero-copy"><strong data-i18n="faHeroBold">Siamo tornati. E abbiamo qualcosa da raccontarvi.</strong><br/>
+<span data-i18n="faHeroCopy">Dopo una lunga pausa, i Time Haven Club riprendono il proprio percorso con un nuovo album: un viaggio tra tempo, memoria, paure e desiderio di ritrovare se stessi.</span></p>
+<div class="actions">
+<a class="button primary" data-i18n="faDiscoverConcept" href="#racconto">Scopri il concept</a>
+<a class="button" data-i18n="faStay" href="#novita">Resta con noi</a>
+</div>
+</div>
+<div class="artwork-frame">
+<div aria-label="Mostra la retrocopertina FAULKS; clicca di nuovo per tornare alla copertina" aria-pressed="false" class="artwork artwork-transition" role="button" tabindex="0"><img alt="" aria-hidden="true" class="artwork-phase artwork-grayscale" decoding="async" loading="lazy" src="/images/faulks-artwork-grayscale.webp"/><img alt="" aria-hidden="true" class="artwork-phase artwork-copper" decoding="async" loading="lazy" src="/images/faulks-artwork-copper.webp"/><img alt="" aria-hidden="true" class="artwork-phase artwork-color" decoding="async" loading="lazy" src="/images/faulks-artwork-color.webp"/><div aria-hidden="true" class="faulks-motion-phase motion-phase-grayscale"><div class="faulks-motion-tile tile-clock motion-drift" style="left:3.82775%;top:3.82775%;width:22.32855%;height:22.00957%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-grayscale-clock.webp"/></div><div class="faulks-motion-tile tile-orbits motion-drift" style="left:27.43222%;top:3.82775%;width:22.32855%;height:22.00957%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-grayscale-orbits.webp"/></div><div class="faulks-motion-tile tile-face motion-drift" style="left:51.03668%;top:3.82775%;width:21.21212%;height:22.00957%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-grayscale-face.webp"/></div><div class="faulks-motion-tile tile-aqueduct motion-drift" style="left:73.52472%;top:3.82775%;width:22.40829%;height:22.00957%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-grayscale-aqueduct.webp"/></div><div class="faulks-motion-tile tile-stairs motion-drift" style="left:3.82775%;top:27.11324%;width:22.32855%;height:21.77033%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-grayscale-stairs.webp"/></div><div class="faulks-motion-tile tile-moon motion-drift" style="left:51.03668%;top:27.11324%;width:21.21212%;height:21.77033%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-grayscale-moon.webp"/></div><div class="faulks-motion-tile tile-gears motion-rotate" style="left:73.52472%;top:27.11324%;width:22.40829%;height:21.77033%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-grayscale-gears.webp"/></div><div class="faulks-motion-tile tile-profile motion-drift" style="left:3.82775%;top:50.15949%;width:22.32855%;height:21.69059%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-grayscale-profile.webp"/></div><div class="faulks-motion-tile tile-landscape motion-drift" style="left:27.43222%;top:50.15949%;width:44.81659%;height:21.69059%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-grayscale-landscape.webp"/></div><div class="faulks-motion-tile tile-cracked-ground motion-drift" style="left:73.52472%;top:50.15949%;width:22.40829%;height:21.69059%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-grayscale-cracked-ground.webp"/></div><div class="faulks-motion-tile tile-storm motion-drift" style="left:3.82775%;top:73.12600%;width:22.32855%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-grayscale-storm.webp"/></div><div class="faulks-motion-tile tile-arch motion-drift" style="left:27.43222%;top:73.12600%;width:22.32855%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-grayscale-arch.webp"/></div><div class="faulks-motion-tile tile-clockwork motion-rotate" style="left:51.03668%;top:73.12600%;width:21.21212%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-grayscale-clockwork.webp"/></div></div><div aria-hidden="true" class="faulks-motion-phase motion-phase-copper"><div class="faulks-motion-tile tile-clock motion-drift" style="left:3.82775%;top:3.82775%;width:22.32855%;height:22.00957%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-copper-clock.webp"/></div><div class="faulks-motion-tile tile-orbits motion-drift" style="left:27.43222%;top:3.82775%;width:22.32855%;height:22.00957%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-copper-orbits.webp"/></div><div class="faulks-motion-tile tile-face motion-drift" style="left:51.03668%;top:3.82775%;width:21.21212%;height:22.00957%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-copper-face.webp"/></div><div class="faulks-motion-tile tile-aqueduct motion-drift" style="left:73.52472%;top:3.82775%;width:22.40829%;height:22.00957%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-copper-aqueduct.webp"/></div><div class="faulks-motion-tile tile-stairs motion-drift" style="left:3.82775%;top:27.11324%;width:22.32855%;height:21.77033%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-copper-stairs.webp"/></div><div class="faulks-motion-tile tile-moon motion-drift" style="left:51.03668%;top:27.11324%;width:21.21212%;height:21.77033%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-copper-moon.webp"/></div><div class="faulks-motion-tile tile-gears motion-rotate" style="left:73.52472%;top:27.11324%;width:22.40829%;height:21.77033%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-copper-gears.webp"/></div><div class="faulks-motion-tile tile-profile motion-drift" style="left:3.82775%;top:50.15949%;width:22.32855%;height:21.69059%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-copper-profile.webp"/></div><div class="faulks-motion-tile tile-landscape motion-drift" style="left:27.43222%;top:50.15949%;width:44.81659%;height:21.69059%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-copper-landscape.webp"/></div><div class="faulks-motion-tile tile-cracked-ground motion-drift" style="left:73.52472%;top:50.15949%;width:22.40829%;height:21.69059%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-copper-cracked-ground.webp"/></div><div class="faulks-motion-tile tile-storm motion-drift" style="left:3.82775%;top:73.12600%;width:22.32855%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-copper-storm.webp"/></div><div class="faulks-motion-tile tile-arch motion-drift" style="left:27.43222%;top:73.12600%;width:22.32855%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-copper-arch.webp"/></div><div class="faulks-motion-tile tile-clockwork motion-rotate" style="left:51.03668%;top:73.12600%;width:21.21212%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-copper-clockwork.webp"/></div></div><div aria-hidden="true" class="faulks-motion-phase motion-phase-color"><div class="faulks-motion-tile tile-clock motion-drift" style="left:3.82775%;top:3.82775%;width:22.32855%;height:22.00957%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-color-clock.webp"/></div><div class="faulks-motion-tile tile-orbits motion-drift" style="left:27.43222%;top:3.82775%;width:22.32855%;height:22.00957%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-color-orbits.webp"/></div><div class="faulks-motion-tile tile-face motion-drift" style="left:51.03668%;top:3.82775%;width:21.21212%;height:22.00957%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-color-face.webp"/></div><div class="faulks-motion-tile tile-aqueduct motion-drift" style="left:73.52472%;top:3.82775%;width:22.40829%;height:22.00957%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-color-aqueduct.webp"/></div><div class="faulks-motion-tile tile-stairs motion-drift" style="left:3.82775%;top:27.11324%;width:22.32855%;height:21.77033%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-color-stairs.webp"/></div><div class="faulks-motion-tile tile-moon motion-drift" style="left:51.03668%;top:27.11324%;width:21.21212%;height:21.77033%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-color-moon.webp"/></div><div class="faulks-motion-tile tile-gears motion-rotate" style="left:73.52472%;top:27.11324%;width:22.40829%;height:21.77033%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-color-gears.webp"/></div><div class="faulks-motion-tile tile-profile motion-drift" style="left:3.82775%;top:50.15949%;width:22.32855%;height:21.69059%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-color-profile.webp"/></div><div class="faulks-motion-tile tile-landscape motion-drift" style="left:27.43222%;top:50.15949%;width:44.81659%;height:21.69059%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-color-landscape.webp"/></div><div class="faulks-motion-tile tile-cracked-ground motion-drift" style="left:73.52472%;top:50.15949%;width:22.40829%;height:21.69059%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-color-cracked-ground.webp"/></div><div class="faulks-motion-tile tile-storm motion-drift" style="left:3.82775%;top:73.12600%;width:22.32855%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-color-storm.webp"/></div><div class="faulks-motion-tile tile-arch motion-drift" style="left:27.43222%;top:73.12600%;width:22.32855%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-color-arch.webp"/></div><div class="faulks-motion-tile tile-clockwork motion-rotate" style="left:51.03668%;top:73.12600%;width:21.21212%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/faulks-tile-color-clockwork.webp"/></div></div><div aria-hidden="true" class="backcover-transition-layer"><img alt="Retrocopertina FAULKS in bianco e nero" class="backcover-phase backcover-grayscale" decoding="async" loading="lazy" src="/images/faulks-backcover-grayscale.webp"/><img alt="Retrocopertina FAULKS color rame" class="backcover-phase backcover-copper" decoding="async" loading="lazy" src="/images/faulks-backcover-copper.webp"/><img alt="Retrocopertina FAULKS a colori" class="backcover-phase backcover-color" decoding="async" loading="lazy" src="/images/faulks-backcover-color.webp"/><div aria-hidden="true" class="faulks-back-motion-phase back-motion-grayscale"><div class="faulks-back-motion-tile tile-back-clock motion-drift" style="left:3.34928%;top:3.42903%;width:22.40829%;height:20.65391%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-grayscale-clock.webp"/></div><div class="faulks-back-motion-tile tile-back-arches-top motion-drift" style="left:26.87400%;top:3.42903%;width:21.21212%;height:20.65391%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-grayscale-arches-top.webp"/></div><div class="faulks-back-motion-tile tile-back-moon motion-drift" style="left:49.20255%;top:3.42903%;width:24.40191%;height:20.65391%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-grayscale-moon.webp"/></div><div class="faulks-back-motion-tile tile-back-aqueduct motion-drift" style="left:74.72089%;top:3.42903%;width:22.00957%;height:20.65391%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-grayscale-aqueduct.webp"/></div><div class="faulks-back-motion-tile tile-back-ruins motion-drift" style="left:3.34928%;top:25.19936%;width:22.40829%;height:22.88676%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-grayscale-ruins.webp"/></div><div class="faulks-back-motion-tile tile-back-figure motion-drift" style="left:3.34928%;top:49.20255%;width:22.40829%;height:22.88676%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-grayscale-figure.webp"/></div><div class="faulks-back-motion-tile tile-back-face motion-drift" style="left:74.72089%;top:25.19936%;width:22.00957%;height:22.88676%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-grayscale-face.webp"/></div><div class="faulks-back-motion-tile tile-back-gears motion-rotate" style="left:74.72089%;top:49.20255%;width:22.00957%;height:22.88676%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-grayscale-gears.webp"/></div><div class="faulks-back-motion-tile tile-back-landscape motion-drift" style="left:3.34928%;top:73.20574%;width:35.96491%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-grayscale-landscape.webp"/></div><div class="faulks-back-motion-tile tile-back-castle motion-drift" style="left:40.43062%;top:73.20574%;width:33.17384%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-grayscale-castle.webp"/></div></div><div aria-hidden="true" class="faulks-back-motion-phase back-motion-copper"><div class="faulks-back-motion-tile tile-back-clock motion-drift" style="left:3.34928%;top:3.42903%;width:22.40829%;height:20.65391%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-copper-clock.webp"/></div><div class="faulks-back-motion-tile tile-back-arches-top motion-drift" style="left:26.87400%;top:3.42903%;width:21.21212%;height:20.65391%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-copper-arches-top.webp"/></div><div class="faulks-back-motion-tile tile-back-moon motion-drift" style="left:49.20255%;top:3.42903%;width:24.40191%;height:20.65391%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-copper-moon.webp"/></div><div class="faulks-back-motion-tile tile-back-aqueduct motion-drift" style="left:74.72089%;top:3.42903%;width:22.00957%;height:20.65391%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-copper-aqueduct.webp"/></div><div class="faulks-back-motion-tile tile-back-ruins motion-drift" style="left:3.34928%;top:25.19936%;width:22.40829%;height:22.88676%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-copper-ruins.webp"/></div><div class="faulks-back-motion-tile tile-back-figure motion-drift" style="left:3.34928%;top:49.20255%;width:22.40829%;height:22.88676%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-copper-figure.webp"/></div><div class="faulks-back-motion-tile tile-back-face motion-drift" style="left:74.72089%;top:25.19936%;width:22.00957%;height:22.88676%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-copper-face.webp"/></div><div class="faulks-back-motion-tile tile-back-gears motion-rotate" style="left:74.72089%;top:49.20255%;width:22.00957%;height:22.88676%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-copper-gears.webp"/></div><div class="faulks-back-motion-tile tile-back-landscape motion-drift" style="left:3.34928%;top:73.20574%;width:35.96491%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-copper-landscape.webp"/></div><div class="faulks-back-motion-tile tile-back-castle motion-drift" style="left:40.43062%;top:73.20574%;width:33.17384%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-copper-castle.webp"/></div></div><div aria-hidden="true" class="faulks-back-motion-phase back-motion-color"><div class="faulks-back-motion-tile tile-back-clock motion-drift" style="left:3.34928%;top:3.42903%;width:22.40829%;height:20.65391%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-color-clock.webp"/></div><div class="faulks-back-motion-tile tile-back-arches-top motion-drift" style="left:26.87400%;top:3.42903%;width:21.21212%;height:20.65391%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-color-arches-top.webp"/></div><div class="faulks-back-motion-tile tile-back-moon motion-drift" style="left:49.20255%;top:3.42903%;width:24.40191%;height:20.65391%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-color-moon.webp"/></div><div class="faulks-back-motion-tile tile-back-aqueduct motion-drift" style="left:74.72089%;top:3.42903%;width:22.00957%;height:20.65391%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-color-aqueduct.webp"/></div><div class="faulks-back-motion-tile tile-back-ruins motion-drift" style="left:3.34928%;top:25.19936%;width:22.40829%;height:22.88676%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-color-ruins.webp"/></div><div class="faulks-back-motion-tile tile-back-figure motion-drift" style="left:3.34928%;top:49.20255%;width:22.40829%;height:22.88676%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-color-figure.webp"/></div><div class="faulks-back-motion-tile tile-back-face motion-drift" style="left:74.72089%;top:25.19936%;width:22.00957%;height:22.88676%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-color-face.webp"/></div><div class="faulks-back-motion-tile tile-back-gears motion-rotate" style="left:74.72089%;top:49.20255%;width:22.00957%;height:22.88676%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-color-gears.webp"/></div><div class="faulks-back-motion-tile tile-back-landscape motion-drift" style="left:3.34928%;top:73.20574%;width:35.96491%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-color-landscape.webp"/></div><div class="faulks-back-motion-tile tile-back-castle motion-drift" style="left:40.43062%;top:73.20574%;width:33.17384%;height:22.24880%"><img alt="" decoding="async" loading="lazy" src="/images/backcover-tile-color-castle.webp"/></div></div></div></div>
+<div class="art-label" data-i18n="faArtLabel">FAULKS · Copertina ufficiale dell’album</div>
+</div>
+</div>
+<div class="scroll-mark" data-i18n="faScroll">Scorri per entrare nel racconto</div>
+</section>
+<section class="intro" id="faulks">
+<div class="wrap intro-grid">
+<div>
+<div class="section-kicker" data-i18n="faWhere">Dove eravamo rimasti?</div>
+<h2 data-i18n="faTimeTitle">Il tempo ha preso una strada diversa.</h2>
+</div>
+<div>
+<p class="lead" data-i18n="faPastLead">Dopo <em>Gathered at Dusk</em>, le recensioni, l'attività live e il ritorno alla scrittura, la nostra strada ha incontrato una pausa inattesa.</p>
+<p data-i18n="faPause">Nel frattempo avevamo scritto un nuovo album e desideravamo presentarlo dal vivo prima della pubblicazione. Ma ci siamo dovuti fermare. Non per scelta, ma perché la vita ci ha chiesto di farlo.</p>
+<p data-i18n="faReturn">È stato un periodo di silenzio e attesa, ma anche di riflessione. Oggi siamo qui per riprenderci il tempo.</p>
+</div>
+</div>
+</section>
+<section id="racconto">
+<div class="wrap story">
+<div>
+<div class="section-kicker" data-i18n="faConcept">Il concept</div>
+<h2 data-i18n="faConceptTitle">Una vita da rileggere. Una strada per ritrovarsi.</h2>
+</div>
+<div class="story-text">
+<p><strong data-i18n="faConceptBold">FAULKS è il nostro nuovo concept album.</strong></p>
+<p data-i18n="faConceptP1">È il racconto di un uomo qualunque che ripercorre la propria vita tra paure, rimpianti e piccole gioie, prima di isolarsi, cercando un modo per ritrovare se stesso.</p>
+<p data-i18n="faConceptP2">In una quotidianità fatta di corse contro il tempo, gratificazioni materiali e distanza dalla propria essenza, il nostro uomo cerca una via d'uscita. Per lui, isolarsi è la strada per ritrovare quell'equilibrio perduto: lo strumento giusto per accordare il proprio essere a un mondo che non riesce più a riconoscere.</p>
+<div class="quote" data-i18n="faQuote">“Un uomo tra la folla, invisibile eppure pieno di storie.”</div>
+</div>
+</div>
+</section>
+<section class="italian">
+<div class="wrap">
+<div class="section-kicker" data-i18n="faNewVoice">Una nuova voce</div>
+<h2 data-i18n="faItalianSongs">Per la prima volta, alcune canzoni saranno cantate in italiano.</h2>
+<p data-i18n="faItalianText">Una scelta che avvicina il racconto a chi lo ascolta, senza rinunciare all'identità progressive e internazionale del progetto.</p>
+<div class="big-note" data-i18n="faBigNote">La stessa identità. Un nuovo modo di raccontarla.</div>
+</div>
+</section>
+<section class="updates" id="novita">
+<div class="wrap">
+<div class="section-kicker" data-i18n="faJourney">Il viaggio continua</div>
+<h2 data-i18n="faOnlyBeginning">Questo è solo l'inizio.</h2>
+<p data-i18n="faUpdatesText">Condivideremo presto la tracklist, la copertina ufficiale, alcune anteprime di ascolto e le date di pubblicazione. Restate con noi: il nuovo capitolo dei Time Haven Club sta arrivando.</p>
+<div class="update-list">
+<span data-i18n="faTracklist">Tracklist</span><span data-i18n="faCover">Copertina</span><span data-i18n="faPreviews">Anteprime di ascolto</span><span data-i18n="faReleaseDate">Data di pubblicazione</span>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap footer-row">
+<a class="footer-logo" href="#home">
+<img alt="" decoding="async" loading="lazy" src="/images/thc-intro-logo.webp"/>
+<small>Time Haven Club<br/><span data-i18n="faFooterAlbum">FAULKS · Nuovo concept album</span></small>
+</a>
+<p>© <span id="year"></span> Time Haven Club</p>
+<a class="top" data-i18n="faBackTop" href="#home">Torna all'inizio ↑</a>
+</div>
+</footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </div>
 <script>
 (function(){
@@ -2462,8 +2989,25 @@
      if(from && from.id==='thc-intro') from.classList.add('dismissed');
      to.classList.add('visible');
      document.body.style.overflow='';
-     window.scrollTo({top:0,behavior:'instant'});
-     requestAnimationFrame(function(){requestAnimationFrame(function(){veil.classList.remove('active');});});
+     /* Ogni cambio pagina riparte dall'inizio, anche su smartphone:
+        azzera sia lo scroll della finestra sia quello dei contenitori. */
+     window.scrollTo({top:0,left:0,behavior:'instant'});
+     document.documentElement.scrollTop=0;
+     document.body.scrollTop=0;
+     to.scrollTop=0;
+     requestAnimationFrame(function(){
+       window.scrollTo({top:0,left:0,behavior:'instant'});
+       document.documentElement.scrollTop=0;
+       document.body.scrollTop=0;
+       to.scrollTop=0;
+       requestAnimationFrame(function(){
+         window.scrollTo({top:0,left:0,behavior:'instant'});
+         document.documentElement.scrollTop=0;
+         document.body.scrollTop=0;
+         to.scrollTop=0;
+         veil.classList.remove('active');
+       });
+     });
    },560);
  }
  document.getElementById('enter-faulks').addEventListener('click',function(e){
@@ -2477,16 +3021,17 @@
  });
 })();
 </script>
-
 <script>
 (function(){
  const translations={
  en:{
-  homeTitle:'Where music<br><em>becomes emotion.</em>',lead:'Born in Catania, Time Haven Club draw from the vast universe of rock, moving freely between progressive structures, hard-rock energy, melodic passages and more atmospheric, experimental soundscapes. Their music is built around the idea of creating places the listener can enter: each composition unfolds like a story, shifting between intensity, reflection and unexpected turns. Memorable themes, expressive arrangements and carefully shaped atmospheres invite you to listen beyond the surface. The result is a distinctive journey that can stay in your mind long after the music ends — not just as a melody, but as a feeling, a scene, a moment that becomes part of you.',navBand:'THE BAND',navNext:'NEXT CHAPTER',manifestoLabel:'A SOUND. A VISION. A JOURNEY.',manifestoTitle:'We create<br>worlds <em>in sound.</em>',manifestoText:'Time Haven Club is an independent musical project exploring atmospheres, stories and soundscapes. Moving through the wider universe of rock, we bring together progressive structures, powerful passages, melodic openings and more intimate, atmospheric moments. We believe in music as a journey: a place where contrasts meet, emotions take shape and every listener can discover a world of their own.',manifestoAlbumText:'Our first album, <em>Gathered at Dusk</em>, is the place where this vision takes shape: a collection of musical landscapes in which rock opens up to emotion, contrasts and discovery. An invitation to leave the familiar behind and follow the music, wherever it may lead.',gatheredButton:'DISCOVER THE WORLD OF GATHERED AT DUSK',buyEyebrow:'PHYSICAL EDITION',buyTitle:'Want to buy the album?',buyText:'If you would like to own <em>Gathered at Dusk</em>, you can order it online on Discogs.',buyButton:'ORDER ONLINE',buyNote:'Purchase via Discogs',gatheredKicker:'THE FIRST CHAPTER · GATHERED AT DUSK',gatheredWorldText:'A title that evokes the threshold between light and shadow, between what is ending and what is yet to come. <em>Gathered at Dusk</em> represents the first chapter of the Time Haven Club journey: an album to approach without haste, letting its sounds and atmospheres reveal their own path. It is the beginning of a musical identity built on curiosity, expressive freedom and the desire to create worlds that each listener can make their own.',listenKicker:'LISTEN TO THE EXCERPTS',listenIntro:'Eight tracks · 60-second mashup previews',trackPreview:'MASHUP · 60 SEC',motto:'EST. IN MUSIC · TIME HAS NO END',nextLabel:'THE NEXT CHAPTER · OUT IN 2027',nextText:'<strong>COMING IN 2027</strong><br><br>A concept album shaped by the many shades of rock, weaving together different sounds, influences and atmospheres. Each composition draws the listener into an evocative journey, stirring emotions and shifting moods. Progressive energy meets cinematic depth and theatrical nuances, creating a world of its own — waiting to be discovered.',coming:'COMING SOON',discover:'DISCOVER',footerLine:'INDEPENDENT MUSIC · MADE WITH PASSION',
+  memberRoleEnzo:'Guitar & vocals',memberRoleMarco:'Drums',memberRoleGino:'Keyboards',memberRoleMarcello:'Bass',memberRoleSalvo:'Guitars & Lead Guitar',memberRoleEnza:'Vocals',
+  homeTitle:'Where music<br><em>becomes emotion.</em>',lead:'Born in Catania, Time Haven Club draw from the vast universe of rock, moving freely between progressive structures, hard-rock energy, melodic passages and more atmospheric, experimental soundscapes. Their music is built around the idea of creating places the listener can enter: each composition unfolds like a story, shifting between intensity, reflection and unexpected turns. Memorable themes, expressive arrangements and carefully shaped atmospheres invite you to listen beyond the surface. The result is a distinctive journey that can stay in your mind long after the music ends — not just as a melody, but as a feeling, a scene, a moment that becomes part of you.',navBand:'THE BAND',navNext:'NEXT CHAPTER',navContact:'CONTACT',contactLabel:'CONTACT US',manifestoLabel:'A SOUND. A VISION. A JOURNEY.',manifestoTitle:'We create<br>worlds <em>in sound.</em>',manifestoText:'Time Haven Club is an independent musical project exploring atmospheres, stories and soundscapes. Moving through the wider universe of rock, we bring together progressive structures, powerful passages, melodic openings and more intimate, atmospheric moments. We believe in music as a journey: a place where contrasts meet, emotions take shape and every listener can discover a world of their own.',manifestoAlbumText:'Our first album, <em>Gathered at Dusk</em>, is the place where this vision takes shape: a collection of musical landscapes in which rock opens up to emotion, contrasts and discovery. An invitation to leave the familiar behind and follow the music, wherever it may lead.',gatheredButton:'DISCOVER THE WORLD OF GATHERED AT DUSK',buyEyebrow:'PHYSICAL EDITION',buyTitle:'Want to buy the album?',buyText:'If you would like to own <em>Gathered at Dusk</em>, you can order it online on Discogs.',buyButton:'ORDER ONLINE',buyNote:'Purchase via Discogs',releaseKicker:'THE PHYSICAL EDITION',releaseTitle:'An album released on CD in 2021',releaseIntro:'The first Time Haven Club album was released in Italy by the independent label M.P. Records, marking the beginning of the band’s recorded journey.',releaseLabel:'LABEL',releaseCountry:'Italy',releaseCatalog:'CATALOGUE NUMBER',releaseAvailable:'DISCOVER THE RELEASE',gatheredKicker:'THE FIRST CHAPTER · GATHERED AT DUSK',gatheredWorldText:'A title that evokes the threshold between light and shadow, between what is ending and what is yet to come. <em>Gathered at Dusk</em> represents the first chapter of the Time Haven Club journey: an album to approach without haste, letting its sounds and atmospheres reveal their own path. It is the beginning of a musical identity built on curiosity, expressive freedom and the desire to create worlds that each listener can make their own.',listenKicker:'LISTEN TO THE EXCERPTS',listenIntro:'Eight tracks · 60-second mashup previews',trackPreview:'MASHUP · 60 SEC',motto:'EST. IN MUSIC · TIME HAS NO END',nextLabel:'THE NEXT CHAPTER · OUT IN 2027',nextText:'<strong>COMING IN 2027</strong><br><br>A concept album shaped by the many shades of rock, weaving together different sounds, influences and atmospheres. Each composition draws the listener into an evocative journey, stirring emotions and shifting moods. Progressive energy meets cinematic depth and theatrical nuances, creating a world of its own — waiting to be discovered.',coming:'COMING SOON',discover:'DISCOVER',footerLine:'INDEPENDENT MUSIC · MADE WITH PASSION',
   faNavHome:'HOME',faNavFaulks:'FAULKS',faNavStory:'THE STORY',faNavNews:'NEWS',faEyebrow:'Time Haven Club · New concept album',faSubtitle:'A new story',faHeroBold:'We are back. And we have a story to tell.',faHeroCopy:'After a long pause, Time Haven Club resume their journey with a new album: a voyage through time, memory, fears and the desire to find oneself again.',faDiscoverConcept:'DISCOVER THE CONCEPT',faStay:'STAY WITH US',faArtLabel:'FAULKS · Official album artwork',faScroll:'Scroll to enter the story',faWhere:'WHERE DID WE LEAVE OFF?',faTimeTitle:'Time took a different path.',faPastLead:'After <em>Gathered at Dusk</em>, the reviews, live activity and return to songwriting, our journey encountered an unexpected pause.',faPause:'In the meantime, we had written a new album and wanted to present it live before its release. But we had to stop. Not by choice, but because life asked us to.',faReturn:'It was a period of silence and waiting, but also of reflection. Today we are here to reclaim our time.',faConcept:'THE CONCEPT',faConceptTitle:'A life to revisit. A path to find oneself again.',faConceptBold:'FAULKS is our new concept album.',faConceptP1:'It tells the story of an ordinary man looking back on his life through fears, regrets and small joys, before withdrawing in search of a way to find himself again.',faConceptP2:'In a daily life shaped by racing against time, material rewards and distance from one’s true self, our protagonist searches for a way out. For him, isolation is the path to rediscovering a lost balance: a way to tune his being to a world he can no longer recognize.',faQuote:'“A man in the crowd, invisible and yet full of stories.”',faNewVoice:'A NEW VOICE',faItalianSongs:'For the first time, some songs will be sung in Italian.',faItalianText:'A choice that brings the story closer to those who listen, without giving up the project’s progressive and international identity.',faBigNote:'The same identity. A new way to tell it.',faJourney:'THE JOURNEY CONTINUES',faOnlyBeginning:'This is only the beginning.',faUpdatesText:'We will soon share the tracklist, the official artwork, listening previews and the release dates. Stay with us: the new chapter of Time Haven Club is on its way.',faTracklist:'Tracklist',faCover:'Artwork',faPreviews:'Listening previews',faReleaseDate:'Release date',faFooterAlbum:'FAULKS · New concept album',faBackTop:'Back to top ↑'
  },
  it:{
-  homeTitle:'Dove la musica<br><em>diventa emozione.</em>',lead:'Nati a Catania, i Time Haven Club attingono all’intero universo rock, muovendosi liberamente tra strutture progressive, energia hard rock, aperture melodiche e paesaggi sonori più atmosferici e sperimentali. La loro musica nasce dal desiderio di costruire luoghi in cui l’ascoltatore possa entrare: ogni composizione si sviluppa come un racconto, attraversando momenti di intensità, riflessione e svolte inattese. Temi capaci di lasciare il segno, arrangiamenti espressivi e atmosfere curate invitano ad ascoltare oltre la superficie. Ne prende forma un viaggio personale, destinato a restare nella mente anche quando la musica si ferma: non soltanto come una melodia, ma come una sensazione, un’immagine, un momento che continua a vivere dentro di noi.',navBand:'LA BAND',navNext:'IL PROSSIMO CAPITOLO',manifestoLabel:'UN SUONO. UNA VISIONE. UN VIAGGIO.',manifestoTitle:'Creiamo mondi<br><em>attraverso il suono.</em>',manifestoText:'Time Haven Club è un progetto musicale indipendente che attraversa atmosfere, racconti e paesaggi sonori. Muovendosi nell’intero universo del rock, la band intreccia strutture progressive, passaggi energici, aperture melodiche e momenti più intimi e contemplativi. La musica diventa così un viaggio: uno spazio in cui i contrasti si incontrano, le emozioni prendono forma e ogni ascoltatore può scoprire un mondo da vivere in prima persona.',manifestoAlbumText:'Il nostro primo album, <em>Gathered at Dusk</em>, è il luogo in cui questa visione prende forma: un insieme di paesaggi musicali in cui il rock si apre alle emozioni, ai contrasti e alla scoperta. Un invito a lasciare per un momento ciò che è familiare e seguire la musica, ovunque essa voglia condurci.',gatheredButton:'SCOPRI IL MONDO DI GATHERED AT DUSK',buyEyebrow:'EDIZIONE FISICA',buyTitle:'Vuoi acquistare l’album?',buyText:'Se desideri avere <em>Gathered at Dusk</em>, puoi ordinarlo online su Discogs.',buyButton:'ORDINA ONLINE',buyNote:'Acquisto tramite Discogs',gatheredKicker:'IL PRIMO CAPITOLO · GATHERED AT DUSK',gatheredWorldText:'Un titolo che richiama la soglia tra luce e ombra, tra ciò che sta finendo e ciò che deve ancora arrivare. <em>Gathered at Dusk</em> rappresenta il primo capitolo del viaggio dei Time Haven Club: un album da attraversare senza fretta, lasciando che siano i suoni e le atmosfere a svelare il proprio percorso. È l’inizio di un’identità musicale fondata sulla curiosità, sulla libertà espressiva e sul desiderio di creare mondi nei quali ogni ascoltatore possa riconoscersi e trovare qualcosa di personale.',listenKicker:'ASCOLTA GLI ESTRATTI',listenIntro:'Otto brani · Mashup di 60 secondi',trackPreview:'MASHUP · 60 SEC',motto:'NATI NELLA MUSICA · IL TEMPO NON HA FINE',nextLabel:'IL PROSSIMO CAPITOLO · IN USCITA NEL 2027',nextText:'<strong>IN USCITA NEL 2027</strong><br><br>Un concept album che attraversa le molteplici sfumature del rock, intrecciando sonorità, influenze e atmosfere differenti. Ogni composizione accompagna l’ascoltatore in un viaggio suggestivo, capace di catturare l’attenzione e suscitare emozioni sempre nuove. L’energia del progressive incontra profondità cinematografiche e sfumature teatrali, dando vita a un universo musicale tutto da scoprire.',coming:'IN ARRIVO',discover:'SCOPRI',footerLine:'MUSICA INDIPENDENTE · FATTA CON PASSIONE',
+  memberRoleEnzo:'Chitarre e Voce',memberRoleMarco:'Batteria',memberRoleGino:'Tastiere',memberRoleMarcello:'Basso',memberRoleSalvo:'Chitarre e Chitarra Solista',memberRoleEnza:'Voce',
+  homeTitle:'Dove la musica<br><em>diventa emozione.</em>',lead:'Nati a Catania, i Time Haven Club attingono all’intero universo rock, muovendosi liberamente tra strutture progressive, energia hard rock, aperture melodiche e paesaggi sonori più atmosferici e sperimentali. La loro musica nasce dal desiderio di costruire luoghi in cui l’ascoltatore possa entrare: ogni composizione si sviluppa come un racconto, attraversando momenti di intensità, riflessione e svolte inattese. Temi capaci di lasciare il segno, arrangiamenti espressivi e atmosfere curate invitano ad ascoltare oltre la superficie. Ne prende forma un viaggio personale, destinato a restare nella mente anche quando la musica si ferma: non soltanto come una melodia, ma come una sensazione, un’immagine, un momento che continua a vivere dentro di noi.',navBand:'LA BAND',navNext:'IL PROSSIMO CAPITOLO',navContact:'CONTATTI',contactLabel:'CONTATTACI',manifestoLabel:'UN SUONO. UNA VISIONE. UN VIAGGIO.',manifestoTitle:'Creiamo mondi<br><em>attraverso il suono.</em>',manifestoText:'Time Haven Club è un progetto musicale indipendente che attraversa atmosfere, racconti e paesaggi sonori. Muovendosi nell’intero universo del rock, la band intreccia strutture progressive, passaggi energici, aperture melodiche e momenti più intimi e contemplativi. La musica diventa così un viaggio: uno spazio in cui i contrasti si incontrano, le emozioni prendono forma e ogni ascoltatore può scoprire un mondo da vivere in prima persona.',manifestoAlbumText:'Il nostro primo album, <em>Gathered at Dusk</em>, è il luogo in cui questa visione prende forma: un insieme di paesaggi musicali in cui il rock si apre alle emozioni, ai contrasti e alla scoperta. Un invito a lasciare per un momento ciò che è familiare e seguire la musica, ovunque essa voglia condurci.',gatheredButton:'SCOPRI IL MONDO DI GATHERED AT DUSK',buyEyebrow:'EDIZIONE FISICA',buyTitle:'Vuoi acquistare l’album?',buyText:'Se desideri avere <em>Gathered at Dusk</em>, puoi ordinarlo online su Discogs.',buyButton:'ORDINA ONLINE',buyNote:'Acquisto tramite Discogs',releaseKicker:'L’EDIZIONE FISICA',releaseTitle:'Un album pubblicato in CD nel 2021',releaseIntro:'Il primo album dei Time Haven Club è stato pubblicato in Italia dall’etichetta indipendente M.P. Records: il primo capitolo del percorso discografico della band.',releaseLabel:'ETICHETTA',releaseCountry:'Italia',releaseCatalog:'NUMERO DI CATALOGO',releaseAvailable:'SCOPRI LA PUBBLICAZIONE',gatheredKicker:'IL PRIMO CAPITOLO · GATHERED AT DUSK',gatheredWorldText:'Un titolo che richiama la soglia tra luce e ombra, tra ciò che sta finendo e ciò che deve ancora arrivare. <em>Gathered at Dusk</em> rappresenta il primo capitolo del viaggio dei Time Haven Club: un album da attraversare senza fretta, lasciando che siano i suoni e le atmosfere a svelare il proprio percorso. È l’inizio di un’identità musicale fondata sulla curiosità, sulla libertà espressiva e sul desiderio di creare mondi nei quali ogni ascoltatore possa riconoscersi e trovare qualcosa di personale.',listenKicker:'ASCOLTA GLI ESTRATTI',listenIntro:'Otto brani · Mashup di 60 secondi',trackPreview:'MASHUP · 60 SEC',motto:'NATI NELLA MUSICA · IL TEMPO NON HA FINE',nextLabel:'IL PROSSIMO CAPITOLO · IN USCITA NEL 2027',nextText:'<strong>IN USCITA NEL 2027</strong><br><br>Un concept album che attraversa le molteplici sfumature del rock, intrecciando sonorità, influenze e atmosfere differenti. Ogni composizione accompagna l’ascoltatore in un viaggio suggestivo, capace di catturare l’attenzione e suscitare emozioni sempre nuove. L’energia del progressive incontra profondità cinematografiche e sfumature teatrali, dando vita a un universo musicale tutto da scoprire.',coming:'IN ARRIVO',discover:'SCOPRI',footerLine:'MUSICA, PASSIONE E DIVERTIMENTO',
   faNavHome:'HOME',faNavFaulks:'FAULKS',faNavStory:'IL RACCONTO',faNavNews:'NOVITÀ',faEyebrow:'Time Haven Club · Nuovo concept album',faSubtitle:'Un nuovo racconto',faHeroBold:'Siamo tornati. E abbiamo qualcosa da raccontarvi.',faHeroCopy:'Dopo una lunga pausa, i Time Haven Club riprendono il proprio percorso con un nuovo album: un viaggio tra tempo, memoria, paure e desiderio di ritrovare se stessi.',faDiscoverConcept:'SCOPRI IL CONCEPT',faStay:'RESTA CON NOI',faArtLabel:'FAULKS · Copertina ufficiale dell’album',faScroll:'Scorri per entrare nel racconto',faWhere:'DOVE ERAVAMO RIMASTI?',faTimeTitle:'Il tempo ha preso una strada diversa.',faPastLead:'Dopo <em>Gathered at Dusk</em>, le recensioni, l’attività live e il ritorno alla scrittura, la nostra strada ha incontrato una pausa inattesa.',faPause:'Nel frattempo avevamo scritto un nuovo album e desideravamo presentarlo dal vivo prima della pubblicazione. Ma ci siamo dovuti fermare. Non per scelta, ma perché la vita ci ha chiesto di farlo.',faReturn:'È stato un periodo di silenzio e attesa, ma anche di riflessione. Oggi siamo qui per riprenderci il tempo.',faConcept:'IL CONCEPT',faConceptTitle:'Una vita da rileggere. Una strada per ritrovarsi.',faConceptBold:'FAULKS è il nostro nuovo concept album.',faConceptP1:'È il racconto di un uomo qualunque che ripercorre la propria vita tra paure, rimpianti e piccole gioie, prima di isolarsi, cercando un modo per ritrovare se stesso.',faConceptP2:'In una quotidianità fatta di corse contro il tempo, gratificazioni materiali e distanza dalla propria essenza, il nostro uomo cerca una via d’uscita. Per lui, isolarsi è la strada per ritrovare quell’equilibrio perduto: lo strumento giusto per accordare il proprio essere a un mondo che non riesce più a riconoscere.',faQuote:'“Un uomo tra la folla, invisibile eppure pieno di storie.”',faNewVoice:'UNA NUOVA VOCE',faItalianSongs:'Per la prima volta, alcune canzoni saranno cantate in italiano.',faItalianText:'Una scelta che avvicina il racconto a chi lo ascolta, senza rinunciare all’identità progressive e internazionale del progetto.',faBigNote:'La stessa identità. Un nuovo modo di raccontarla.',faJourney:'IL VIAGGIO CONTINUA',faOnlyBeginning:'Questo è solo l’inizio.',faUpdatesText:'Condivideremo presto la tracklist, la copertina ufficiale, alcune anteprime di ascolto e le date di pubblicazione. Restate con noi: il nuovo capitolo dei Time Haven Club sta arrivando.',faTracklist:'Tracklist',faCover:'Copertina',faPreviews:'Anteprime di ascolto',faReleaseDate:'Data di pubblicazione',faFooterAlbum:'FAULKS · Nuovo concept album',faBackTop:'Torna all’inizio ↑'
  }
  };
@@ -2504,8 +3049,6 @@
  window.THCSetLanguage=setLanguage;
 })();
 </script>
-
-
 <style id="shared-intro-background">
 /* Sfondo comune: riprende il fondale della schermata iniziale */
 :root { --intro-page-bg: radial-gradient(ellipse at 50% 48%, rgba(76,91,117,.22), transparent 36%), radial-gradient(ellipse at 18% 82%, rgba(72,49,78,.16), transparent 34%), radial-gradient(ellipse at 86% 16%, rgba(42,72,86,.15), transparent 32%), linear-gradient(135deg, #030407 0%, #0b0e15 48%, #050609 100%); }
@@ -2524,7 +3067,6 @@ html, body { min-height: 100%; background: var(--intro-page-bg) !important; back
 #thc-home .home-art-caption{width:min(100%,560px)}
 @media(max-width:760px){#thc-home .home-art-wrap{width:100%;padding:12px 8px 30px}#thc-home .home-art-frame{width:100%;max-width:560px;aspect-ratio:auto}#thc-home .home-art-frame img{width:100%;height:auto;object-fit:contain}}
 </style>
-
 <style id="smooth-glossy-uniform-background">
 /* Sfondo più uniforme e satinato: elimina grana, rumore e trame ripetute */
 :root {
@@ -2546,8 +3088,6 @@ html, body, #thc-intro, #thc-home, #faulks-site {
   background: none !important; opacity: 0 !important;
 }
 </style>
-
-
 <style id="aligned-home-sections">
 /* Griglia comune: tutte le sezioni della homepage condividono la stessa guida sinistra/destra */
 #thc-home { --home-content-max: 1240px; --home-side-gutter: max(28px, calc((100vw - var(--home-content-max)) / 2)); }
@@ -2580,7 +3120,6 @@ html, body, #thc-intro, #thc-home, #faulks-site {
 }
 @media (max-width:390px) { #thc-home { --home-side-gutter:18px; } #thc-home .home-footer { width:calc(100% - 36px) !important; } }
 </style>
-
 <style id="gathered-section-alignment">
 /* Gathered at Dusk: allinea il blocco alla stessa guida sinistra delle altre sezioni */
 #thc-home .gathered-world {
@@ -2607,8 +3146,6 @@ html, body, #thc-intro, #thc-home, #faulks-site {
 @media(max-width:800px){#faulks-site .home-header{height:76px!important;padding:0 20px!important;gap:14px!important}#faulks-site .home-wordmark{gap:14px!important}#faulks-site .home-wordmark img:first-child{width:56px!important;height:52px!important;flex-basis:56px!important}#faulks-site .home-wordmark img.brand-wordmark{width:min(36vw,250px)!important;flex-basis:min(36vw,250px)!important}#faulks-site .home-nav-right{gap:12px!important}#faulks-site .home-nav-right nav{gap:12px!important}}
 @media(max-width:480px){#faulks-site .home-header{padding:0 12px!important}#faulks-site .home-wordmark{gap:9px!important}#faulks-site .home-wordmark img:first-child{width:42px!important;height:40px!important;flex-basis:42px!important}#faulks-site .home-wordmark img.brand-wordmark{width:min(34vw,165px)!important;flex-basis:min(34vw,165px)!important}#faulks-site .home-nav-right{gap:7px!important}#faulks-site .home-nav-right nav{gap:7px!important}}
 </style>
-
-
 <style id="header-menu-after-wordmark">
 /* Menu e selettore lingua subito dopo la scritta TIME HAVEN CLUB */
 #thc-home .home-header, #faulks-site .home-header {
@@ -2639,8 +3176,6 @@ html, body, #thc-intro, #thc-home, #faulks-site {
   }
 }
 </style>
-
-
 <style id="faulks-header-aligns-hero-copy">
 /* Allinea il bordo sinistro del logo in testata con il testo della hero sottostante */
 #faulks-site .home-header {
@@ -2654,8 +3189,6 @@ html, body, #thc-intro, #thc-home, #faulks-site {
   #faulks-site .home-header { padding-left: 15px !important; padding-right: 15px !important; }
 }
 </style>
-
-
 <style id="gdrive-preview-style">
 #gdrive-preview-modal{position:fixed;inset:0;z-index:999999;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;padding:22px;backdrop-filter:blur(8px)}
 #gdrive-preview-modal.is-open{display:flex}
@@ -2672,11 +3205,11 @@ html, body, #thc-intro, #thc-home, #faulks-site {
 #thc-home .home-art-caption{width:min(100%,700px)}
 #thc-home .home-art-frame img{object-fit:cover}
 </style>
-<div id="gdrive-preview-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Riproduzione brano da Google Drive">
-  <div class="gdrive-preview-panel">
-    <div class="gdrive-preview-head"><span id="gdrive-preview-title">Riproduci da Google Drive</span><button class="gdrive-preview-close" type="button" aria-label="Chiudi">×</button></div>
-    <iframe id="gdrive-preview-frame" allow="autoplay" allowfullscreen></iframe>
-  </div>
+<div aria-hidden="true" aria-label="Riproduzione brano da Google Drive" aria-modal="true" id="gdrive-preview-modal" role="dialog">
+<div class="gdrive-preview-panel">
+<div class="gdrive-preview-head"><span id="gdrive-preview-title">Riproduci da Google Drive</span><button aria-label="Chiudi" class="gdrive-preview-close" type="button">×</button></div>
+<iframe allow="autoplay" allowfullscreen="" id="gdrive-preview-frame"></iframe>
+</div>
 </div>
 <script id="gathered-audio-player-script">
 (function(){
@@ -2714,13 +3247,1396 @@ html, body, #thc-intro, #thc-home, #faulks-site {
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('is-open'))close();});
 })();
 </script>
+<script id="faulks-artwork-view-toggle">
+(function(){
+  const artwork=document.querySelector('#faulks-site .artwork-transition');
+  if(!artwork)return;
+  function toggleView(){
+    const showingBack=artwork.dataset.view==='back';
+    if(showingBack){delete artwork.dataset.view;artwork.setAttribute('aria-pressed','false');}
+    else{artwork.dataset.view='back';artwork.setAttribute('aria-pressed','true');}
+  }
+  artwork.addEventListener('click',toggleView);
+  artwork.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();toggleView();}});
+})();
+</script>
+<script id="thc-members-lightbox">
+(function(){
+  const gallery = document.querySelector('#thc-home .thc-members-grid');
+  if (!gallery || document.getElementById('thc-photo-lightbox')) return;
+
+  const overlay = document.createElement('div');
+  overlay.id = 'thc-photo-lightbox';
+  overlay.setAttribute('role','dialog');
+  overlay.setAttribute('aria-modal','true');
+  overlay.setAttribute('aria-label','Foto del musicista ingrandita');
+
+  const close = document.createElement('button');
+  close.className = 'lightbox-close';
+  close.type = 'button';
+  close.setAttribute('aria-label','Chiudi immagine');
+  close.innerHTML = '&times;';
+
+  const enlarged = document.createElement('img');
+  enlarged.alt = '';
+  const caption = document.createElement('div');
+  caption.className = 'lightbox-caption';
+  overlay.appendChild(close);
+  const content = document.createElement('div');
+  content.className = 'lightbox-content';
+  content.appendChild(enlarged);
+  content.appendChild(caption);
+  overlay.appendChild(content);
+  document.body.appendChild(overlay);
+
+  function closeLightbox(){
+    overlay.classList.remove('is-open');
+    enlarged.removeAttribute('src');
+    document.body.style.overflow = '';
+  }
+  function openLightbox(source, alt, name){
+    enlarged.src = source;
+    enlarged.alt = alt || 'Foto del musicista';
+    caption.textContent = name || '';
+    overlay.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  gallery.addEventListener('click', function(event){
+    const photo = event.target.closest('.thc-member-card img');
+    if (!photo) return;
+    const name = photo.closest('.thc-member-card')?.querySelector('.member-name')?.textContent || '';
+    openLightbox(photo.currentSrc || photo.src, photo.alt, name);
+  });
+  gallery.addEventListener('keydown', function(event){
+    if ((event.key === 'Enter' || event.key === ' ') &&
+        event.target.matches('.thc-member-card img')){
+      event.preventDefault();
+      const name = event.target.closest('.thc-member-card')?.querySelector('.member-name')?.textContent || '';
+      openLightbox(event.target.currentSrc || event.target.src, event.target.alt, name);
+    }
+  });
+  gallery.querySelectorAll('.thc-member-card img').forEach(function(photo){
+    photo.tabIndex = 0;
+    photo.setAttribute('role','button');
+    photo.setAttribute('aria-label','Ingrandisci ' + (photo.alt || 'foto del musicista'));
+  });
+
+  close.addEventListener('click', closeLightbox);
+  overlay.addEventListener('click', function(event){
+    if (event.target === overlay) closeLightbox();
+  });
+  enlarged.addEventListener('click', function(event){ event.stopPropagation(); });
+  document.addEventListener('keydown', function(event){
+    if (event.key === 'Escape' && overlay.classList.contains('is-open')) closeLightbox();
+  });
+})();
+</script>
+<style id="faulks-mobile-manual-cover-colors">
+/* Solo smartphone: copertina e retrocopertina ferme sul colore scelto dall'utente. */
+@media screen and (max-width: 650px) {
+  #faulks-site .artwork-transition .artwork-phase,
+  #faulks-site .artwork-transition .faulks-motion-phase,
+  #faulks-site .artwork-transition .backcover-phase,
+  #faulks-site .artwork-transition .faulks-back-motion-phase {
+    animation: none !important;
+    transition: opacity .28s ease !important;
+  }
+  /* Stato iniziale: grigio */
+  #faulks-site .artwork-transition .artwork-grayscale,
+  #faulks-site .artwork-transition .motion-phase-grayscale,
+  #faulks-site .artwork-transition .backcover-grayscale,
+  #faulks-site .artwork-transition .back-motion-grayscale {
+    opacity: 1 !important;
+  }
+  #faulks-site .artwork-transition .artwork-copper,
+  #faulks-site .artwork-transition .artwork-color,
+  #faulks-site .artwork-transition .motion-phase-copper,
+  #faulks-site .artwork-transition .motion-phase-color,
+  #faulks-site .artwork-transition .backcover-copper,
+  #faulks-site .artwork-transition .backcover-color,
+  #faulks-site .artwork-transition .back-motion-copper,
+  #faulks-site .artwork-transition .back-motion-color {
+    opacity: 0 !important;
+  }
+
+  /* Primo tocco: rame */
+  #faulks-site .artwork-transition[data-color-step="1"] .artwork-grayscale,
+  #faulks-site .artwork-transition[data-color-step="1"] .motion-phase-grayscale,
+  #faulks-site .artwork-transition[data-color-step="1"] .backcover-grayscale,
+  #faulks-site .artwork-transition[data-color-step="1"] .back-motion-grayscale { opacity: 0 !important; }
+  #faulks-site .artwork-transition[data-color-step="1"] .artwork-copper,
+  #faulks-site .artwork-transition[data-color-step="1"] .motion-phase-copper,
+  #faulks-site .artwork-transition[data-color-step="1"] .backcover-copper,
+  #faulks-site .artwork-transition[data-color-step="1"] .back-motion-copper { opacity: 1 !important; }
+
+  /* Secondo tocco: colori originali */
+  #faulks-site .artwork-transition[data-color-step="2"] .artwork-grayscale,
+  #faulks-site .artwork-transition[data-color-step="2"] .motion-phase-grayscale,
+  #faulks-site .artwork-transition[data-color-step="2"] .backcover-grayscale,
+  #faulks-site .artwork-transition[data-color-step="2"] .back-motion-grayscale { opacity: 0 !important; }
+  #faulks-site .artwork-transition[data-color-step="2"] .artwork-color,
+  #faulks-site .artwork-transition[data-color-step="2"] .motion-phase-color,
+  #faulks-site .artwork-transition[data-color-step="2"] .backcover-color,
+  #faulks-site .artwork-transition[data-color-step="2"] .back-motion-color { opacity: 1 !important; }
+}
+</style>
+<script id="faulks-mobile-manual-cover-colors-script">
+(function(){
+  const artwork = document.querySelector('#faulks-site .artwork-transition');
+  if (!artwork) return;
+  const mobile = window.matchMedia('(max-width: 650px)');
+  function advanceColor(event){
+    if (!mobile.matches) return;
+    if (event) {
+      event.preventDefault();
+      event.stopImmediatePropagation();
+    }
+    const current = Number(artwork.dataset.colorStep || 0);
+    const next = (current + 1) % 3;
+    artwork.dataset.colorStep = String(next);
+    artwork.setAttribute('aria-label',
+      next === 0 ? 'Copertina in bianco e nero. Tocca per passare alla versione rame.' :
+      next === 1 ? 'Copertina color rame. Tocca per passare alla versione a colori.' :
+      'Copertina a colori. Tocca per tornare alla versione in bianco e nero.');
+  }
+  /* Capture evita che il vecchio comando di cambio fronte/retro scatti al posto del cambio colore. */
+  artwork.addEventListener('click', advanceColor, true);
+  artwork.addEventListener('keydown', function(event){
+    if (mobile.matches && (event.key === 'Enter' || event.key === ' ')) advanceColor(event);
+  }, true);
+  function resetForMobile(){
+    if (mobile.matches) artwork.dataset.colorStep = '0';
+    else delete artwork.dataset.colorStep;
+  }
+  if (mobile.addEventListener) mobile.addEventListener('change', resetForMobile);
+  else mobile.addListener(resetForMobile);
+  resetForMobile();
+})();
+</script>
+<style id="faulks-mobile-copy-contrast-fix">
+/* Solo smartphone: testo FAULKS completamente leggibile; desktop invariato. */
+@media screen and (max-width: 650px) {
+  #faulks-site > main > section.hero,
+  #faulks-site > .hero {
+    position: relative !important;
+    background: #050609 !important;
+    overflow: visible !important;
+  }
+  #faulks-site > .hero .hero-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 26px !important;
+    width: calc(100% - 32px) !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+  }
+  #faulks-site > .hero .hero-grid > div:first-child {
+    position: relative !important;
+    z-index: 5 !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    box-sizing: border-box !important;
+    padding: 18px 14px 20px !important;
+    margin: 0 !important;
+    background: #050609 !important;
+    background-image: none !important;
+    opacity: 1 !important;
+    isolation: isolate !important;
+  }
+  #faulks-site > .hero .eyebrow {
+    color: #b8c0cc !important;
+    font-size: 10px !important;
+    line-height: 1.65 !important;
+    letter-spacing: .16em !important;
+    overflow-wrap: anywhere !important;
+  }
+  #faulks-site > .hero h1 {
+    color: #f0eee9 !important;
+    font-size: clamp(52px, 15vw, 72px) !important;
+    line-height: .98 !important;
+    margin: 20px 0 22px !important;
+  }
+  #faulks-site > .hero h1 span {
+    display: block !important;
+    color: #d6d9df !important;
+    font-size: 10px !important;
+    line-height: 1.7 !important;
+    letter-spacing: .2em !important;
+    margin-top: 20px !important;
+  }
+  #faulks-site > .hero .hero-copy {
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+    margin: 0 !important;
+    color: #d0d2d6 !important;
+    font-size: 16px !important;
+    line-height: 1.85 !important;
+    letter-spacing: 0 !important;
+    white-space: normal !important;
+    overflow-wrap: break-word !important;
+    word-break: normal !important;
+    opacity: 1 !important;
+  }
+  #faulks-site > .hero .hero-copy strong {
+    display: block !important;
+    color: #f0eee9 !important;
+    margin-bottom: 12px !important;
+  }
+  #faulks-site > .hero .actions {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    margin-top: 24px !important;
+    gap: 12px !important;
+  }
+  #faulks-site > .hero .actions .button {
+    width: 100% !important;
+    min-height: 48px !important;
+    box-sizing: border-box !important;
+  }
+  #faulks-site > .hero .artwork-frame {
+    position: relative !important;
+    z-index: 1 !important;
+    width: min(88%, 360px) !important;
+    max-width: 100% !important;
+    margin: 0 auto !important;
+  }
+}
+</style>
+<style id="faulks-mobile-right-artwork-reduced">
+/* Smartphone only: artwork smaller on the right, copy kept clear on the left. */
+@media screen and (max-width: 650px) {
+  #faulks-site > .hero {
+    position: relative !important;
+    min-height: 0 !important;
+    padding: 48px 0 54px !important;
+    overflow: hidden !important;
+    background: #050609 !important;
+  }
+  #faulks-site > .hero .hero-grid {
+    display: block !important;
+    position: relative !important;
+    width: calc(100% - 30px) !important;
+    max-width: none !important;
+    min-height: 640px !important;
+    margin: 0 auto !important;
+    transform: none !important;
+  }
+  #faulks-site > .hero .hero-grid > div:first-child {
+    position: relative !important;
+    z-index: 3 !important;
+    width: 72% !important;
+    max-width: 72% !important;
+    min-width: 0 !important;
+    padding: 12px 10px 18px 0 !important;
+    margin: 0 !important;
+    box-sizing: border-box !important;
+    background: linear-gradient(90deg, #050609 0%, #050609 82%, rgba(5,6,9,.94) 100%) !important;
+    isolation: isolate !important;
+  }
+  #faulks-site > .hero .artwork-frame {
+    position: absolute !important;
+    z-index: 1 !important;
+    top: 72px !important;
+    right: 0 !important;
+    width: 39% !important;
+    max-width: 150px !important;
+    margin: 0 !important;
+    justify-self: auto !important;
+    opacity: .88 !important;
+  }
+  #faulks-site > .hero .artwork {
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+    object-fit: cover !important;
+  }
+  #faulks-site > .hero .eyebrow {
+    font-size: 8px !important;
+    line-height: 1.65 !important;
+    letter-spacing: .13em !important;
+    overflow-wrap: anywhere !important;
+  }
+  #faulks-site > .hero h1 {
+    font-size: clamp(42px, 12vw, 58px) !important;
+    line-height: .98 !important;
+    margin: 18px 0 20px !important;
+    overflow-wrap: anywhere !important;
+  }
+  #faulks-site > .hero h1 span {
+    display: block !important;
+    font-size: 9px !important;
+    line-height: 1.65 !important;
+    letter-spacing: .14em !important;
+    margin-top: 16px !important;
+  }
+  #faulks-site > .hero .hero-copy {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin: 0 !important;
+    font-size: 14px !important;
+    line-height: 1.7 !important;
+    letter-spacing: 0 !important;
+    color: #d0d2d6 !important;
+    overflow-wrap: break-word !important;
+    word-break: normal !important;
+  }
+  #faulks-site > .hero .hero-copy strong {
+    display: block !important;
+    margin-bottom: 10px !important;
+  }
+  #faulks-site > .hero .actions {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    width: 100% !important;
+    gap: 10px !important;
+    margin-top: 22px !important;
+  }
+  #faulks-site > .hero .actions .button {
+    width: 100% !important;
+    min-height: 44px !important;
+    padding: 0 10px !important;
+    box-sizing: border-box !important;
+    font-size: 9px !important;
+  }
+}
+</style>
+<style id="faulks-mobile-hide-right-artwork">
+/* Smartphone only: remove the FAULKS cover artwork; desktop remains unchanged. */
+@media screen and (max-width: 650px) {
+  #faulks-site > .hero .artwork-frame {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+  }
+}
+</style>
+<style id="faulks-mobile-remove-all-hero-artwork">
+/* Smartphone only: remove the FAULKS hero artwork and its animated image layers.
+   Desktop rules are intentionally untouched. */
+@media screen and (max-width: 650px) {
+  #faulks-site > .hero,
+  #faulks-site > .hero::before,
+  #faulks-site > .hero::after {
+    background: #050609 !important;
+    background-image: none !important;
+  }
+  #faulks-site > .hero .hero-grid > .artwork-frame,
+  #faulks-site > .hero .hero-grid > div:nth-child(2),
+  #faulks-site > .hero .artwork-transition,
+  #faulks-site > .hero .artwork-phase,
+  #faulks-site > .hero .faulks-motion-phase,
+  #faulks-site > .hero .faulks-motion-tile,
+  #faulks-site > .hero .faulks-back-motion-tile,
+  #faulks-site > .hero .backcover-transition-layer {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    background: none !important;
+    background-image: none !important;
+    content: none !important;
+  }
+}
+</style>
+<style id="mobile-performance-optimization">
+@media screen and (max-width: 650px) {
+  html { scroll-behavior: auto !important; }
+  #thc-home *, #faulks-site * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  #thc-home section:not(.home-header),
+  #faulks-site main > section:not(.hero),
+  #faulks-site > section:not(.hero) {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 720px;
+  }
+  #thc-home .home-header,
+  #faulks-site .home-header {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+}
+</style>
+
+<style id="faulks-mobile-transparent-artwork">
+/* Solo smartphone: mantiene visibile la griglia FAULKS ma molto trasparente.
+   Nessuna regola desktop viene modificata. */
+@media screen and (max-width: 650px) {
+  #faulks-site .hero .artwork-frame {
+    display: block !important;
+    visibility: visible !important;
+    opacity: .14 !important;
+    pointer-events: none !important;
+    position: absolute !important;
+    z-index: 1 !important;
+    top: 72px !important;
+    right: 0 !important;
+    width: 39% !important;
+    max-width: 150px !important;
+    margin: 0 !important;
+  }
+  #faulks-site .hero .artwork-transition,
+  #faulks-site .hero .artwork-phase,
+  #faulks-site .hero .faulks-motion-phase,
+  #faulks-site .hero .faulks-motion-tile,
+  #faulks-site .hero .faulks-back-motion-tile,
+  #faulks-site .hero .backcover-transition-layer {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    background: transparent !important;
+    background-image: none !important;
+  }
+  #faulks-site .hero .artwork-frame::before {
+    opacity: .35 !important;
+  }
+  #faulks-site .hero .artwork {
+    opacity: 1 !important;
+  }
+  #faulks-site .hero .artwork-frame > * {
+    pointer-events: none !important;
+  }
+}
+</style>
+
+
+
+<style id="home-next-mobile-yellow-only">
+/* Solo smartphone: evidenzia in giallo il titolo di uscita e il testo descrittivo.
+   La versione desktop/PC resta invariata. */
+@media screen and (max-width: 760px) {
+  #thc-home .home-next p,
+  #thc-home .home-next p strong {
+    color: #ffd34e !important;
+  }
+}
+</style>
+
+
+<style id="faulks-mobile-remove-hero-artwork">
+/* Solo smartphone: nella hero FAULKS rimuove completamente la grafica di sfondo
+   e lascia il testo in giallo. La versione PC non viene toccata. */
+@media screen and (max-width: 650px) {
+  #faulks-site > .hero,
+  #faulks-site > .hero::before,
+  #faulks-site > .hero::after,
+  #faulks-site > .hero .hero-grid,
+  #faulks-site > .hero .hero-grid::before,
+  #faulks-site > .hero .hero-grid::after {
+    background: #050609 !important;
+    background-image: none !important;
+  }
+  #faulks-site > .hero .artwork-frame,
+  #faulks-site > .hero .artwork-frame *,
+  #faulks-site > .hero .artwork-transition,
+  #faulks-site > .hero .artwork-phase,
+  #faulks-site > .hero .faulks-motion-phase,
+  #faulks-site > .hero .faulks-motion-tile,
+  #faulks-site > .hero .faulks-back-motion-tile,
+  #faulks-site > .hero .backcover-transition-layer {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    background: none !important;
+    background-image: none !important;
+  }
+  #faulks-site > .hero .eyebrow,
+  #faulks-site > .hero h1,
+  #faulks-site > .hero h1 span,
+  #faulks-site > .hero .hero-copy,
+  #faulks-site > .hero .hero-copy *,
+  #faulks-site > .hero .hero-grid > div:first-child {
+    color: #ffd34e !important;
+  }
+}
+</style>
+
+
+
+<style id="faulks-mobile-cover-visible-final-fix">
+/* FIX DEFINITIVO MOBILE FAULKS:
+   ripristina la copertina sulla destra e consente il tocco per cambiare colore.
+   Le regole valgono solo su smartphone; desktop invariato. */
+@media screen and (max-width: 650px) {
+  #faulks-site > .hero .artwork-frame {
+    display: block !important;
+    visibility: visible !important;
+    position: absolute !important;
+    z-index: 8 !important;
+    top: 72px !important;
+    right: 0 !important;
+    left: auto !important;
+    width: min(40vw, 165px) !important;
+    max-width: 165px !important;
+    height: auto !important;
+    margin: 0 !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    overflow: visible !important;
+  }
+
+  #faulks-site > .hero .artwork-frame *,
+  #faulks-site > .hero .artwork-transition,
+  #faulks-site > .hero .artwork-phase,
+  #faulks-site > .hero .faulks-motion-phase,
+  #faulks-site > .hero .faulks-motion-tile,
+  #faulks-site > .hero .faulks-back-motion-tile,
+  #faulks-site > .hero .backcover-transition-layer {
+    display: block !important;
+    visibility: visible !important;
+  }
+
+  #faulks-site > .hero .artwork-transition {
+    position: relative !important;
+    width: 100% !important;
+    height: auto !important;
+    opacity: 1 !important;
+    pointer-events: auto !important;
+    cursor: pointer !important;
+  }
+
+  #faulks-site > .hero .artwork {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 1 / 1 !important;
+    object-fit: cover !important;
+    opacity: 1 !important;
+  }
+
+  #faulks-site > .hero .artwork-frame > * {
+    pointer-events: auto !important;
+  }
+
+  /* Mantiene ben visibili i tre livelli cromatici gestiti dal tocco. */
+  #faulks-site .artwork-transition .artwork-grayscale,
+  #faulks-site .artwork-transition .motion-phase-grayscale,
+  #faulks-site .artwork-transition .backcover-grayscale,
+  #faulks-site .artwork-transition .back-motion-grayscale {
+    transition: opacity .28s ease !important;
+  }
+}
+</style>
+
+
+<style id="faulks-new-story-artwork-mobile">
+/* Artwork fornita: visibile sotto il titolo FAULKS / A new story su smartphone. */
+.faulks-new-story-artwork-wrap { display: none; }
+@media screen and (max-width: 650px) {
+  #faulks-site > main > .hero .hero-grid > div:first-child .faulks-new-story-artwork-wrap {
+    display: block !important;
+    width: min(100%, 330px) !important;
+    margin: 18px auto 22px !important;
+    position: relative !important;
+    z-index: 9 !important;
+  }
+  #faulks-site .faulks-new-story-artwork {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    aspect-ratio: 695 / 741 !important;
+    object-fit: contain !important;
+    border: 1px solid rgba(205,216,232,.28) !important;
+    box-shadow: 0 18px 48px rgba(0,0,0,.48) !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+}
+</style>
+
+
+<style id="thc-mobile-header-footer-layout-v31">
+/* Solo smartphone: testate e fasce inferiori più ordinate.
+   Nessuna regola viene applicata alla visualizzazione desktop/PC. */
+@media screen and (max-width: 650px) {
+  /* TESTATE: logo sulla prima riga, navigazione e lingua sulla seconda */
+  #thc-home > .home-header,
+  #faulks-site > header.home-header {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 99990 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    flex-wrap: nowrap !important;
+    align-items: stretch !important;
+    justify-content: center !important;
+    width: 100% !important;
+    max-width: none !important;
+    height: auto !important;
+    min-height: 0 !important;
+    gap: 9px !important;
+    padding: 9px 16px 10px !important;
+    margin: 0 !important;
+    overflow: visible !important;
+    background: rgba(5, 7, 11, .97) !important;
+    box-sizing: border-box !important;
+  }
+
+  #thc-home > .home-header > .home-wordmark,
+  #faulks-site > header.home-header > .home-wordmark {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    align-self: flex-start !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    width: auto !important;
+    max-width: 100% !important;
+    height: 39px !important;
+    gap: 9px !important;
+    margin: 0 !important;
+    overflow: visible !important;
+  }
+  #thc-home > .home-header > .home-wordmark img.brand-symbol,
+  #faulks-site > header.home-header > .home-wordmark img.brand-symbol,
+  #thc-home > .home-header > .home-wordmark img:first-child,
+  #faulks-site > header.home-header > .home-wordmark img:first-child {
+    display: block !important;
+    width: 39px !important;
+    height: 37px !important;
+    flex: 0 0 39px !important;
+    object-fit: contain !important;
+  }
+  #thc-home > .home-header > .home-wordmark img.brand-wordmark,
+  #faulks-site > header.home-header > .home-wordmark img.brand-wordmark {
+    display: block !important;
+    width: min(43vw, 178px) !important;
+    max-width: 178px !important;
+    height: auto !important;
+    max-height: 36px !important;
+    flex: 0 1 auto !important;
+    object-fit: contain !important;
+  }
+
+  #thc-home > .home-header > .home-nav-right,
+  #faulks-site > header.home-header > .home-nav-right {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    gap: 8px !important;
+    margin: 0 !important;
+    padding-top: 7px !important;
+    border-top: 1px solid rgba(190,205,225,.13) !important;
+  }
+  #thc-home > .home-header > .home-nav-right nav,
+  #faulks-site > header.home-header > .home-nav-right nav {
+    display: flex !important;
+    flex: 1 1 auto !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    min-width: 0 !important;
+    gap: clamp(13px, 4vw, 23px) !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  #thc-home > .home-header > .home-nav-right nav a,
+  #faulks-site > header.home-header > .home-nav-right nav a {
+    display: inline-flex !important;
+    align-items: center !important;
+    min-height: 28px !important;
+    font-size: 8px !important;
+    line-height: 1.25 !important;
+    letter-spacing: .11em !important;
+    white-space: nowrap !important;
+  }
+  #thc-home > .home-header .language-switch,
+  #faulks-site > header.home-header .language-switch {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 29px !important;
+    height: 29px !important;
+    margin: 0 !important;
+  }
+  #thc-home > .home-header .language-switch button,
+  #faulks-site > header.home-header .language-switch button {
+    min-width: 31px !important;
+    width: 31px !important;
+    height: 27px !important;
+    padding: 0 5px !important;
+    font-size: 8px !important;
+    letter-spacing: .1em !important;
+  }
+
+  /* HOME FOOTER: informazioni ordinate in blocchi, senza righe troppo lunghe */
+  #thc-home > .home-footer {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    align-items: start !important;
+    justify-content: stretch !important;
+    gap: 13px 16px !important;
+    width: calc(100% - 32px) !important;
+    max-width: none !important;
+    margin: 0 auto !important;
+    padding: 23px 0 27px !important;
+    font-size: 8px !important;
+    line-height: 1.7 !important;
+    letter-spacing: .12em !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+  #thc-home > .home-footer > span {
+    display: block !important;
+    min-width: 0 !important;
+    overflow-wrap: anywhere !important;
+  }
+  #thc-home > .home-footer .home-contact-details {
+    grid-column: 1 / -1 !important;
+    padding-top: 10px !important;
+    border-top: 1px solid rgba(190,205,225,.12) !important;
+  }
+  #thc-home > .home-footer .home-contact-details a {
+    display: inline-block !important;
+    overflow-wrap: anywhere !important;
+  }
+
+  /* FAULKS FOOTER: logo, copyright e ritorno in alto su righe distinte */
+  #faulks-site > footer {
+    padding: 22px 0 25px !important;
+  }
+  #faulks-site > footer .footer-row {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 13px !important;
+    width: calc(100% - 32px) !important;
+    margin: 0 auto !important;
+    text-align: center !important;
+  }
+  #faulks-site > footer .footer-logo {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 7px !important;
+    max-width: 100% !important;
+  }
+  #faulks-site > footer .footer-logo img {
+    width: 112px !important;
+    height: 76px !important;
+    object-fit: contain !important;
+  }
+  #faulks-site > footer .footer-logo small,
+  #faulks-site > footer p,
+  #faulks-site > footer .top {
+    display: block !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    font-size: 8px !important;
+    line-height: 1.7 !important;
+    letter-spacing: .13em !important;
+    overflow-wrap: anywhere !important;
+    text-align: center !important;
+  }
+  #faulks-site > footer .top {
+    padding: 9px 15px !important;
+    border: 1px solid rgba(190,205,225,.22) !important;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  #thc-home > .home-header,
+  #faulks-site > header.home-header {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+  #thc-home > .home-header > .home-nav-right nav,
+  #faulks-site > header.home-header > .home-nav-right nav {
+    gap: 10px !important;
+  }
+  #thc-home > .home-header > .home-nav-right nav a,
+  #faulks-site > header.home-header > .home-nav-right nav a {
+    font-size: 7px !important;
+    letter-spacing: .08em !important;
+  }
+  #thc-home > .home-footer {
+    grid-template-columns: 1fr !important;
+    gap: 9px !important;
+  }
+  #thc-home > .home-footer .home-contact-details {
+    grid-column: auto !important;
+  }
+}
+</style>
+
+
+<style id="home-next-chapter-mobile-cleanup-v32">
+/* Solo smartphone: nella sezione THE NEXT CHAPTER rimuove l'immagine laterale
+   e porta tutti i testi a bianco. Desktop/PC resta invariato. */
+@media screen and (max-width: 760px) {
+  #thc-home .home-next .home-next-art,
+  #thc-home .home-next .home-next-overlay {
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    background: none !important;
+    background-image: none !important;
+  }
+
+  #thc-home .home-next {
+    background: #070a0f !important;
+    background-image: none !important;
+  }
+
+  #thc-home .home-next-text,
+  #thc-home .home-next-text .home-section-label,
+  #thc-home .home-next-text h2,
+  #thc-home .home-next-text p,
+  #thc-home .home-next-text p strong,
+  #thc-home .home-next-text .home-coming {
+    color: #ffffff !important;
+  }
+
+  #thc-home .home-next-text {
+    max-width: 100% !important;
+    width: 100% !important;
+  }
+}
+</style>
+
+
+<style id="thc-pc-header-footer-refinement-v33">
+/* Solo desktop/PC: rifinitura menu superiori e footer delle due pagine.
+   Smartphone e tablet fino a 760px restano governati dalle regole precedenti. */
+@media screen and (min-width: 761px) {
+  /* HEADER HOMEPAGE */
+  #thc-home > .home-header {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: clamp(28px, 4vw, 64px) !important;
+    width: 100% !important;
+    max-width: 1440px !important;
+    height: 104px !important;
+    min-height: 104px !important;
+    margin: 0 auto !important;
+    padding: 0 clamp(38px, 6vw, 92px) !important;
+    box-sizing: border-box !important;
+    border-bottom: 1px solid rgba(220,228,240,.13) !important;
+  }
+  #thc-home > .home-header > .home-wordmark {
+    display: inline-flex !important;
+    flex: 0 1 auto !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 20px !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    white-space: nowrap !important;
+  }
+  #thc-home > .home-header > .home-wordmark img.brand-symbol {
+    width: 66px !important;
+    height: 62px !important;
+    flex: 0 0 66px !important;
+    object-fit: contain !important;
+  }
+  #thc-home > .home-header > .home-wordmark img.brand-wordmark {
+    width: clamp(230px, 22vw, 310px) !important;
+    max-width: 310px !important;
+    height: auto !important;
+    max-height: 58px !important;
+    object-fit: contain !important;
+  }
+
+  /* NAV + LINGUA: stessa linea, spaziatura regolare e area cliccabile comoda */
+  #thc-home > .home-header > .home-nav-right,
+  #faulks-site > header.home-header > .home-nav-right {
+    display: flex !important;
+    flex: 0 0 auto !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: clamp(22px, 2.7vw, 42px) !important;
+    min-width: 0 !important;
+    margin: 0 0 0 auto !important;
+  }
+  #thc-home > .home-header > .home-nav-right nav,
+  #faulks-site > header.home-header > .home-nav-right nav {
+    display: flex !important;
+    flex: 0 1 auto !important;
+    flex-direction: row !important;
+    flex-wrap: nowrap !important;
+    align-items: center !important;
+    justify-content: flex-end !important;
+    gap: clamp(20px, 2.5vw, 36px) !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  #thc-home > .home-header > .home-nav-right nav a,
+  #faulks-site > header.home-header > .home-nav-right nav a {
+    display: inline-flex !important;
+    align-items: center !important;
+    min-height: 42px !important;
+    padding: 0 1px !important;
+    font-size: 9px !important;
+    line-height: 1 !important;
+    letter-spacing: .19em !important;
+    white-space: nowrap !important;
+    text-decoration: none !important;
+    transition: color .22s ease, opacity .22s ease !important;
+  }
+  #thc-home > .home-header > .home-nav-right nav a:hover,
+  #faulks-site > header.home-header > .home-nav-right nav a:hover {
+    color: #ffffff !important;
+    opacity: 1 !important;
+  }
+  #thc-home > .home-header .language-switch,
+  #faulks-site > header.home-header .language-switch {
+    display: inline-flex !important;
+    flex: 0 0 auto !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 9px !important;
+    min-height: 36px !important;
+    padding: 4px 11px !important;
+    margin: 0 !important;
+    border: 1px solid rgba(190,205,225,.23) !important;
+    background: rgba(7,11,17,.42) !important;
+    box-sizing: border-box !important;
+  }
+  #thc-home > .home-header .language-switch button,
+  #faulks-site > header.home-header .language-switch button {
+    min-width: 28px !important;
+    height: 26px !important;
+    padding: 0 4px !important;
+    font-size: 9px !important;
+    line-height: 1 !important;
+    letter-spacing: .1em !important;
+    cursor: pointer !important;
+  }
+
+  /* FAULKS HEADER: identica gerarchia e allineamento, con margini coerenti */
+  #faulks-site > header.home-header {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: clamp(28px, 4vw, 64px) !important;
+    width: 100% !important;
+    max-width: 1440px !important;
+    height: 104px !important;
+    min-height: 104px !important;
+    margin: 0 auto !important;
+    padding: 0 clamp(38px, 6vw, 92px) !important;
+    box-sizing: border-box !important;
+    border-bottom: 1px solid rgba(220,228,240,.13) !important;
+  }
+  #faulks-site > header.home-header > .home-wordmark {
+    display: inline-flex !important;
+    flex: 0 1 auto !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 20px !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+  }
+  #faulks-site > header.home-header > .home-wordmark img.brand-symbol {
+    width: 66px !important;
+    height: 62px !important;
+    flex: 0 0 66px !important;
+    object-fit: contain !important;
+  }
+  #faulks-site > header.home-header > .home-wordmark img.brand-wordmark {
+    width: clamp(230px, 22vw, 310px) !important;
+    max-width: 310px !important;
+    height: auto !important;
+    max-height: 58px !important;
+    object-fit: contain !important;
+  }
+
+  /* FOOTER HOMEPAGE: quattro informazioni su una linea ordinata */
+  #thc-home > footer.home-footer {
+    display: grid !important;
+    grid-template-columns: auto minmax(210px, 1fr) auto auto !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    column-gap: clamp(24px, 3vw, 48px) !important;
+    row-gap: 12px !important;
+    width: calc(100% - 2 * clamp(38px, 6vw, 92px)) !important;
+    max-width: 1256px !important;
+    margin: 0 auto !important;
+    padding: 27px 0 30px !important;
+    border-top: 1px solid rgba(220,228,240,.13) !important;
+    color: #8792a1 !important;
+    font-size: 8px !important;
+    line-height: 1.7 !important;
+    letter-spacing: .16em !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+  #thc-home > footer.home-footer > span {
+    display: block !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    overflow-wrap: anywhere !important;
+  }
+  #thc-home > footer.home-footer .home-contact-details {
+    white-space: nowrap !important;
+  }
+  #thc-home > footer.home-footer .home-contact-details a {
+    color: #c1cad6 !important;
+    text-decoration: none !important;
+    transition: color .2s ease !important;
+  }
+  #thc-home > footer.home-footer .home-contact-details a:hover {
+    color: #ffffff !important;
+    text-decoration: underline !important;
+  }
+
+  /* FOOTER FAULKS: logo, copyright e ritorno in alto allineati */
+  #faulks-site > footer {
+    padding: 30px 0 34px !important;
+    border-top: 1px solid rgba(220,228,240,.13) !important;
+  }
+  #faulks-site > footer > .wrap.footer-row {
+    display: grid !important;
+    grid-template-columns: minmax(260px, 1fr) auto minmax(170px, 1fr) !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 32px !important;
+    width: min(100% - 2 * clamp(38px, 6vw, 92px), 1256px) !important;
+    max-width: 1256px !important;
+    margin: 0 auto !important;
+    text-align: left !important;
+    box-sizing: border-box !important;
+  }
+  #faulks-site > footer .footer-logo {
+    display: inline-flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    gap: 18px !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    text-decoration: none !important;
+  }
+  #faulks-site > footer .footer-logo img {
+    display: block !important;
+    width: 116px !important;
+    height: 78px !important;
+    flex: 0 0 116px !important;
+    object-fit: contain !important;
+  }
+  #faulks-site > footer .footer-logo small {
+    display: block !important;
+    max-width: 190px !important;
+    margin: 0 !important;
+    font-size: 9px !important;
+    line-height: 1.7 !important;
+    letter-spacing: .15em !important;
+  }
+  #faulks-site > footer .footer-row > p {
+    justify-self: center !important;
+    margin: 0 !important;
+    font-size: 9px !important;
+    line-height: 1.7 !important;
+    letter-spacing: .15em !important;
+    white-space: nowrap !important;
+  }
+  #faulks-site > footer .footer-row > .top {
+    justify-self: end !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    min-height: 38px !important;
+    padding: 0 17px !important;
+    margin: 0 !important;
+    border: 1px solid rgba(190,205,225,.23) !important;
+    font-size: 9px !important;
+    line-height: 1 !important;
+    letter-spacing: .15em !important;
+    text-decoration: none !important;
+    white-space: nowrap !important;
+    transition: border-color .2s ease, color .2s ease !important;
+  }
+  #faulks-site > footer .footer-row > .top:hover {
+    color: #ffffff !important;
+    border-color: rgba(220,228,240,.55) !important;
+  }
+}
+
+@media screen and (min-width: 761px) and (max-width: 1050px) {
+  #thc-home > .home-header,
+  #faulks-site > header.home-header {
+    padding-left: 30px !important;
+    padding-right: 30px !important;
+    gap: 22px !important;
+  }
+  #thc-home > .home-header > .home-wordmark,
+  #faulks-site > header.home-header > .home-wordmark {
+    gap: 13px !important;
+  }
+  #thc-home > .home-header > .home-wordmark img.brand-symbol,
+  #faulks-site > header.home-header > .home-wordmark img.brand-symbol {
+    width: 54px !important;
+    height: 52px !important;
+    flex-basis: 54px !important;
+  }
+  #thc-home > .home-header > .home-wordmark img.brand-wordmark,
+  #faulks-site > header.home-header > .home-wordmark img.brand-wordmark {
+    width: clamp(180px, 21vw, 230px) !important;
+  }
+  #thc-home > .home-header > .home-nav-right,
+  #faulks-site > header.home-header > .home-nav-right {
+    gap: 17px !important;
+  }
+  #thc-home > .home-header > .home-nav-right nav,
+  #faulks-site > header.home-header > .home-nav-right nav {
+    gap: 15px !important;
+  }
+  #thc-home > .home-header > .home-nav-right nav a,
+  #faulks-site > header.home-header > .home-nav-right nav a {
+    font-size: 8px !important;
+    letter-spacing: .13em !important;
+  }
+  #thc-home > footer.home-footer {
+    grid-template-columns: auto 1fr !important;
+  }
+  #faulks-site > footer > .wrap.footer-row {
+    grid-template-columns: 1fr auto !important;
+  }
+  #faulks-site > footer .footer-row > p {
+    justify-self: start !important;
+  }
+}
+</style>
+
+
+<style id="thc-home-band-photo-hover-zoom-v34">
+/* Solo PC: la foto principale passa a una tonalità calda al passaggio del mouse
+   e si apre ingrandita al clic. Mobile invariato. */
+@media screen and (min-width: 761px) and (hover: hover) and (pointer: fine) {
+  #thc-home .home-art-frame > img {
+    cursor: zoom-in !important;
+    filter: grayscale(1) !important;
+    transition: filter .65s ease, transform .65s ease, box-shadow .65s ease !important;
+    transform-origin: center center;
+  }
+  #thc-home .home-art-frame:hover > img {
+    filter: grayscale(0) sepia(.58) saturate(1.35) hue-rotate(350deg) contrast(1.06) !important;
+    transform: scale(1.012);
+    box-shadow: 0 34px 100px rgba(0,0,0,.62) !important;
+  }
+}
+#thc-home-photo-lightbox-v34 {
+  position: fixed;
+  inset: 0;
+  z-index: 1000001;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 4vh 4vw;
+  background: rgba(0,0,0,.94);
+  backdrop-filter: blur(7px);
+  cursor: zoom-out;
+}
+#thc-home-photo-lightbox-v34.is-open { display: flex; }
+#thc-home-photo-lightbox-v34 img {
+  display: block;
+  max-width: min(94vw, 1500px);
+  max-height: 90vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border: 1px solid rgba(205,170,130,.45);
+  box-shadow: 0 24px 90px rgba(0,0,0,.8);
+  cursor: default;
+}
+#thc-home-photo-lightbox-v34 .close {
+  position: absolute;
+  top: 16px;
+  right: 26px;
+  border: 0;
+  padding: 6px 12px;
+  background: transparent;
+  color: #f0e7dc;
+  font: 300 42px/1 Arial, sans-serif;
+  cursor: pointer;
+}
+@media screen and (max-width: 760px) {
+  #thc-home-photo-lightbox-v34 { display: none !important; }
+}
+</style>
+<script id="thc-home-band-photo-lightbox-v34">
+(function(){
+  const photo = document.querySelector('#thc-home .home-art-frame > img');
+  if (!photo) return;
+
+  const overlay = document.createElement('div');
+  overlay.id = 'thc-home-photo-lightbox-v34';
+  overlay.setAttribute('role','dialog');
+  overlay.setAttribute('aria-modal','true');
+  overlay.setAttribute('aria-label','Foto Time Haven Club ingrandita');
+
+  const close = document.createElement('button');
+  close.className = 'close';
+  close.type = 'button';
+  close.setAttribute('aria-label','Chiudi immagine');
+  close.innerHTML = '&times;';
+
+  const enlarged = document.createElement('img');
+  enlarged.alt = photo.alt || 'Time Haven Club';
+  overlay.appendChild(close);
+  overlay.appendChild(enlarged);
+  document.body.appendChild(overlay);
+
+  function closePhoto(){
+    overlay.classList.remove('is-open');
+    enlarged.removeAttribute('src');
+    document.body.style.overflow = '';
+  }
+  function openPhoto(){
+    if (window.matchMedia('(max-width: 760px)').matches) return;
+    enlarged.src = photo.currentSrc || photo.src;
+    overlay.classList.add('is-open');
+    document.body.style.overflow = 'hidden';
+  }
+
+  photo.addEventListener('click', openPhoto);
+  photo.addEventListener('keydown', function(e){
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      openPhoto();
+    }
+  });
+  photo.setAttribute('tabindex','0');
+  photo.setAttribute('role','button');
+  photo.setAttribute('aria-label','Ingrandisci la foto dei Time Haven Club');
+
+  close.addEventListener('click', function(e){ e.stopPropagation(); closePhoto(); });
+  overlay.addEventListener('click', function(e){ if (e.target === overlay) closePhoto(); });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && overlay.classList.contains('is-open')) closePhoto();
+  });
+})();
+</script>
+
+
+<style id="gathered-at-dusk-cover-pc-hover-color-v35">
+/* Solo PC: copertina Gathered at Dusk in bianco e nero,
+   a colori originali al passaggio del mouse. Mobile invariato. */
+@media screen and (min-width: 1051px) and (hover: hover) and (pointer: fine) {
+  #thc-home .gathered-world > .gathered-cover img {
+    filter: grayscale(1) !important;
+    transition: filter .7s ease, transform .7s ease !important;
+    transform: scale(1);
+    cursor: default;
+  }
+  #thc-home .gathered-world > .gathered-cover:hover img {
+    filter: grayscale(0) !important;
+    transform: scale(1.015);
+  }
+}
+</style>
+
+
+<style id="thc-mobile-wordmark-enlarge-v36">
+/* Solo smartphone: logo e nome più grandi nelle testate di entrambe le pagine. */
+@media screen and (max-width: 650px) {
+  #thc-home > .home-header > .home-wordmark,
+  #faulks-site > header.home-header > .home-wordmark {
+    height: 46px !important;
+    gap: 11px !important;
+  }
+  #thc-home > .home-header > .home-wordmark img.brand-symbol,
+  #faulks-site > header.home-header > .home-wordmark img.brand-symbol,
+  #thc-home > .home-header > .home-wordmark img:first-child,
+  #faulks-site > header.home-header > .home-wordmark img:first-child {
+    width: 46px !important;
+    height: 44px !important;
+    flex-basis: 46px !important;
+  }
+  #thc-home > .home-header > .home-wordmark img.brand-wordmark,
+  #faulks-site > header.home-header > .home-wordmark img.brand-wordmark {
+    width: min(49vw, 205px) !important;
+    max-width: 205px !important;
+    max-height: 43px !important;
+  }
+}
+@media screen and (max-width: 380px) {
+  #thc-home > .home-header > .home-wordmark img.brand-wordmark,
+  #faulks-site > header.home-header > .home-wordmark img.brand-wordmark {
+    width: min(47vw, 178px) !important;
+  }
+}
+</style>
+
+
+<style id="thc-mobile-wordmark-extra-large-v37">
+/* Solo smartphone: ulteriore aumento del simbolo e del nome nella testata. */
+@media screen and (max-width: 650px) {
+  #thc-home > .home-header > .home-wordmark,
+  #faulks-site > header.home-header > .home-wordmark {
+    height: 55px !important;
+    min-height: 55px !important;
+    gap: 12px !important;
+  }
+  #thc-home > .home-header > .home-wordmark img.brand-symbol,
+  #faulks-site > header.home-header > .home-wordmark img.brand-symbol,
+  #thc-home > .home-header > .home-wordmark img:first-child,
+  #faulks-site > header.home-header > .home-wordmark img:first-child {
+    width: 54px !important;
+    height: 52px !important;
+    flex: 0 0 54px !important;
+  }
+  #thc-home > .home-header > .home-wordmark img.brand-wordmark,
+  #faulks-site > header.home-header > .home-wordmark img.brand-wordmark {
+    width: min(56vw, 235px) !important;
+    max-width: 235px !important;
+    max-height: 51px !important;
+  }
+}
+@media screen and (max-width: 380px) {
+  #thc-home > .home-header > .home-wordmark,
+  #faulks-site > header.home-header > .home-wordmark {
+    height: 51px !important;
+    min-height: 51px !important;
+    gap: 9px !important;
+  }
+  #thc-home > .home-header > .home-wordmark img.brand-symbol,
+  #faulks-site > header.home-header > .home-wordmark img.brand-symbol,
+  #thc-home > .home-header > .home-wordmark img:first-child,
+  #faulks-site > header.home-header > .home-wordmark img:first-child {
+    width: 49px !important;
+    height: 48px !important;
+    flex-basis: 49px !important;
+  }
+  #thc-home > .home-header > .home-wordmark img.brand-wordmark,
+  #faulks-site > header.home-header > .home-wordmark img.brand-wordmark {
+    width: min(54vw, 205px) !important;
+    max-height: 47px !important;
+  }
+}
+</style>
 
 <style id="thc-fix-ios-intro">
 /* Correzioni intro su telefoni (aggiunte in pubblicazione):
    - il logo appare solo in dissolvenza, senza blur/drop-shadow animati che su WebKit lo dipingono come un rettangolo bianco;
    - ENTER e crediti arrivano subito dopo il logo (~2 s) invece che dopo ~4,5 s. Su desktop resta tutto com'era. */
 @media (max-width: 900px) and (prefers-reduced-motion: no-preference), (hover: none) and (prefers-reduced-motion: no-preference) {
-  #thc-intro img { filter: none !important; animation: thc-logo-fade 1.2s ease-out .2s forwards !important; }
+  #thc-intro img { filter: none !important; transition: none !important; animation: thc-logo-fade 1.2s ease-out .2s forwards !important; }
   #thc-intro .enter-label { animation-duration: .7s !important; animation-delay: 1.3s !important; }
   #thc-intro .intro-credit { animation-duration: .8s !important; animation-delay: 1.4s !important; }
 }
@@ -2728,34 +4644,6 @@ html, body, #thc-intro, #thc-home, #faulks-site {
   #thc-intro img, #thc-intro a:hover img { filter: none !important; }
 }
 @keyframes thc-logo-fade { from { opacity: 0 } to { opacity: 1 } }
-</style>
-<style id="thc-fix-faulks-header">
-/* Correzione aggiunta in pubblicazione: sotto i 650px la testata di home e pagina FAULKS sta su una sola riga
-   (monogramma, scritta, menu ed EN/IT rimpiccioliti in proporzione alla larghezza dello schermo). */
-@media (max-width: 650px) {
-  #thc-home .home-header, #faulks-site > header.home-header {
-    flex-wrap: nowrap !important; justify-content: space-between !important;
-    height: auto !important; min-height: 0 !important;
-    padding-top: 12px !important; padding-bottom: 12px !important;
-    column-gap: 2vw !important; row-gap: 0 !important;
-  }
-  #thc-home .home-wordmark, #faulks-site .home-wordmark { gap: 1.6vw !important; flex: 0 1 auto !important; min-width: 0 !important; }
-  #thc-home .home-wordmark img.brand-symbol, #faulks-site .home-wordmark img.brand-symbol { width: clamp(24px, 8vw, 44px) !important; height: auto !important; flex: 0 0 auto !important; }
-  #thc-home .home-wordmark img.brand-wordmark, #faulks-site .home-wordmark img.brand-wordmark { flex: 0 1 clamp(70px, 23vw, 150px) !important; width: auto !important; min-width: 0 !important; height: auto !important; object-fit: contain !important; }
-  #thc-home .home-nav-right, #faulks-site .home-nav-right {
-    width: auto !important; flex: 0 0 auto !important; margin: 0 0 0 auto !important;
-    gap: 1.8vw !important; justify-content: flex-end !important;
-  }
-  #thc-home .home-header nav, #faulks-site .home-header nav { gap: 1.8vw !important; }
-  #thc-home .home-header nav a, #faulks-site .home-header nav a { font-size: clamp(5px, 1.55vw, 8px) !important; letter-spacing: .06em !important; }
-  #thc-home .language-switch, #faulks-site .language-switch { min-height: 0 !important; }
-  #thc-home .language-switch button, #faulks-site .language-switch button {
-    min-width: 0 !important; height: clamp(18px, 5.6vw, 30px) !important;
-    padding: 0 clamp(4px, 1.3vw, 8px) !important;
-    font-size: clamp(5px, 1.55vw, 8px) !important; letter-spacing: .08em !important;
-  }
-  #thc-home .language-switch > span, #faulks-site .language-switch > span { height: clamp(8px, 2.6vw, 17px) !important; }
-}
 </style>
 </body>
 </html>
