@@ -2593,23 +2593,18 @@ html { scroll-padding-top: 108px; }
   aspect-ratio:3/4;
   object-fit:cover;
   object-position:50% 50%;
-  border:1px solid rgba(190,205,225,.2);
-  background:#080b11;
-  box-shadow:0 12px 30px rgba(0,0,0,.28);
-  filter:grayscale(1) contrast(1.06);
-  transition:transform .35s ease,filter .35s ease,border-color .35s ease;
+  border:0;
+  outline:0;
+  box-shadow:none;
+  filter:none;
+  transition:none;
 }
 #thc-home .thc-member-card:hover img{
-  transform:translateY(-4px);
-  filter:grayscale(0) sepia(.72) saturate(1.25) hue-rotate(350deg) contrast(1.08);
-  border-color:rgba(205,170,130,.72);
-}
-/* Sui dispositivi con puntatore: il rame compare solo al passaggio del mouse. */
-@media (hover:hover) and (pointer:fine){
-  #thc-home .thc-member-card img{filter:grayscale(1) contrast(1.06);}
-  #thc-home .thc-member-card:hover img{
-    filter:grayscale(0) sepia(.72) saturate(1.25) hue-rotate(350deg) contrast(1.08);
-  }
+  transform:none;
+  filter:none;
+  border:0;
+  outline:0;
+  box-shadow:none;
 }
 
 #thc-home .thc-member-card figcaption .member-name{
@@ -3659,6 +3654,23 @@ html { scroll-padding-top: 108px; }
 /* Mantiene la resa pulita: nessun fondino, nessun cambio di posizione o dimensione. */
 </style>
 
+
+<style id="thc-privacy-policy-modal-v1">
+.thc-privacy-open{appearance:none;border:0;border-left:1px solid rgba(220,228,240,.22);padding:0 0 0 18px;margin:0;background:transparent;color:#aeb8c7;font:inherit;font-size:inherit;letter-spacing:inherit;cursor:pointer;white-space:nowrap;transition:color .2s ease}
+.thc-privacy-open:hover,.thc-privacy-open:focus-visible{color:#fff;text-decoration:underline;outline:none}
+#thc-privacy-modal{position:fixed;inset:0;z-index:100500;display:none;align-items:center;justify-content:center;padding:24px;background:rgba(0,0,0,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
+#thc-privacy-modal.is-open{display:flex}
+#thc-privacy-modal .thc-privacy-panel{position:relative;width:min(900px,100%);max-height:min(86vh,900px);overflow:auto;background:#050505;border:1px solid rgba(220,228,240,.18);box-shadow:0 25px 90px rgba(0,0,0,.7);padding:clamp(25px,5vw,54px);color:#c4cbd4;font:400 13px/1.8 Inter,"Segoe UI",Arial,sans-serif;letter-spacing:.015em}
+#thc-privacy-modal h2{margin:0 44px 10px 0;color:#fff;font-size:clamp(20px,3vw,27px);font-weight:600;letter-spacing:.16em}
+#thc-privacy-modal .thc-privacy-updated{margin:0 0 28px;color:#7f8997;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+#thc-privacy-modal h3{margin:26px 0 7px;color:#eef1f5;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+#thc-privacy-modal p{margin:0 0 10px}
+#thc-privacy-modal a{color:#e2e7ee;text-decoration:underline;text-underline-offset:3px}
+#thc-privacy-modal .thc-privacy-close{position:sticky;float:right;top:0;margin:-8px -8px 0 14px;width:36px;height:36px;border:1px solid rgba(220,228,240,.24);background:#080808;color:#fff;font-size:22px;line-height:1;cursor:pointer}
+#thc-privacy-modal .thc-privacy-language{margin-top:34px;padding-top:26px;border-top:1px solid rgba(220,228,240,.16)}
+@media(max-width:760px){#thc-privacy-modal{padding:10px}#thc-privacy-modal .thc-privacy-panel{max-height:92vh;padding:24px 20px} .thc-privacy-open{padding-left:0;border-left:0;display:block;text-align:left}}
+</style>
+
 <link rel="icon" type="image/jpg" href="/src/assets/images/favicon.jpg">
 </head>
 <body>
@@ -3747,7 +3759,7 @@ html { scroll-padding-top: 108px; }
 <div class="home-manifesto-grid"><div class="manifesto-visual"><h2 data-i18n="manifestoTitle">We create worlds<br/><em>in sound.</em></h2>
 <figure class="manifesto-live-photo"><img alt="Time Haven Club dal vivo al Cinema Plaza, 2021" decoding="async" loading="lazy" src="/images/band-live.webp"/></figure>
 </div><div class="manifesto-copy"><h3 class="manifesto-heading" data-i18n="manifestoHeading">The Band</h3><p data-i18n="manifestoText">Time Haven Club is an independent musical project exploring atmospheres, stories and soundscapes. Progressive rock, experimentation and freedom: every composition is a journey, every album a universe to explore.</p><p class="manifesto-album-intro" data-i18n="manifestoAlbumText">Our first album, <em>Gathered at Dusk</em>, is the place where this vision takes shape: a collection of musical landscapes in which rock opens up to emotion, contrasts and discovery. An invitation to leave the familiar behind and follow the music, wherever it may lead.</p><a class="gathered-discover" href="#gathered-at-dusk"><span data-i18n="gatheredButton">DISCOVER THE WORLD OF GATHERED AT DUSK</span><b aria-hidden="true">↗</b></a></div></div>
-<div id="thc-band-members" aria-label="I musicisti dei Time Haven Club" class="thc-members-grid"><figure class="thc-member-card"><img alt="Time Haven Club - Enzo Somma" decoding="async" loading="lazy" src="/images/member-enzo-somma.webp"/><figcaption><span class="member-name">Enzo Somma</span><span class="member-role" data-i18n="memberRoleEnzo">Chitarre e Voce</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Marco Giugno" decoding="async" loading="lazy" src="/images/member-marco-giugno.webp"/><figcaption><span class="member-name">Marco Giugno</span><span class="member-role" data-i18n="memberRoleMarco">Batteria</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Gino Asero" decoding="async" loading="lazy" src="/images/member-gino-asero.webp"/><figcaption><span class="member-name">Gino Asero</span><span class="member-role" data-i18n="memberRoleGino">Tastiere</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Marcello Romeo" decoding="async" loading="lazy" src="/images/member-marcello-romeo.webp"/><figcaption><span class="member-name">Marcello Romeo</span><span class="member-role" data-i18n="memberRoleMarcello">Basso</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Salvo Savatteri" decoding="async" loading="lazy" src="/images/member-salvo-savatteri.webp"/><figcaption><span class="member-name">Salvo Savatteri</span><span class="member-role" data-i18n="memberRoleSalvo">Chitarre e Chitarra Solista</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Enza Maugeri" decoding="async" loading="lazy" src="/images/member-enza-maugeri.webp"/><figcaption><span class="member-name">Enza Maugeri</span><span class="member-role" data-i18n="memberRoleEnza">Voce</span></figcaption></figure></div>
+<div id="thc-band-members" aria-label="I musicisti dei Time Haven Club" class="thc-members-grid"><figure class="thc-member-card"><img alt="Time Haven Club - Enzo Somma" decoding="async" loading="lazy" src="/images/member-enzo-somma.webp"/><figcaption><span class="member-name">Enzo Somma</span><span class="member-role" data-i18n="memberRoleEnzo">Chitarre e Voce</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Enza Maugeri" decoding="async" loading="lazy" src="/images/member-enza-maugeri.webp"/><figcaption><span class="member-name">Enza Maugeri</span><span class="member-role" data-i18n="memberRoleEnza">Voce</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Gino Asero" decoding="async" loading="lazy" src="/images/member-gino-asero.webp"/><figcaption><span class="member-name">Gino Asero</span><span class="member-role" data-i18n="memberRoleGino">Tastiere</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Marcello Romeo" decoding="async" loading="lazy" src="/images/member-marcello-romeo.webp"/><figcaption><span class="member-name">Marcello Romeo</span><span class="member-role" data-i18n="memberRoleMarcello">Basso</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Marco Giugno" decoding="async" loading="lazy" src="/images/member-marco-giugno.webp"/><figcaption><span class="member-name">Marco Giugno</span><span class="member-role" data-i18n="memberRoleMarco">Batteria</span></figcaption></figure><figure class="thc-member-card"><img alt="Time Haven Club - Salvo Savatteri" decoding="async" loading="lazy" src="/images/member-salvo-savatteri.webp"/><figcaption><span class="member-name">Salvo Savatteri</span><span class="member-role" data-i18n="memberRoleSalvo">Chitarre e Chitarra Solista</span></figcaption></figure></div>
 <div class="home-rule"><span></span><span data-i18n="motto">EST. IN MUSIC · TIME HAS NO END</span><span></span></div>
 <div class="gathered-world" id="gathered-at-dusk"><div class="gathered-world-kicker" data-i18n="gatheredKicker">THE FIRST CHAPTER · GATHERED AT DUSK</div><h3>Gathered <em>at Dusk</em></h3><p data-i18n="gatheredWorldText">A title that evokes the threshold between light and shadow, between what is ending and what is yet to come. <em>Gathered at Dusk</em> represents the first chapter of the Time Haven Club journey: an album to approach without haste, letting its sounds and atmospheres reveal their own path. It is the beginning of a musical identity built on curiosity, expressive freedom and the desire to create worlds that each listener can make their own.</p><figure class="gathered-cover"><img alt="Copertina dell'album Gathered at Dusk dei Time Haven Club" decoding="async" loading="lazy" src="/images/gathered-at-dusk-cover.webp"/><figcaption>TIME HAVEN CLUB · GATHERED AT DUSK</figcaption></figure>
 <div class="gathered-listen" id="gathered-listen">
@@ -3834,7 +3846,7 @@ html { scroll-padding-top: 108px; }
 <div class="home-next-art"><img alt="Copertina FAULKS" decoding="async" loading="lazy" src="/images/faulks-cover.webp"/><div class="home-next-overlay"></div><span>TIME HAVEN CLUB · 2027</span></div>
 </section>
 </main>
-<footer class="home-footer" id="home-contact"><span class="salvo-restart-link" role="button" tabindex="0" aria-label="Torna alla schermata iniziale" onclick="window.thcFooterHomeAction(); return false;" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.thcFooterHomeAction();}">© 2027 TIME HAVEN CLUB</span><span data-i18n="footerLine">MUSICA, PASSIONE E DIVERTIMENTO</span><span class="home-contact-details"><span data-i18n="contactLabel">CONTACT US</span> · <a href="mailto:timehavenclub@gmail.com">timehavenclub@gmail.com</a></span></footer>
+<footer class="home-footer" id="home-contact"><span class="salvo-restart-link" role="button" tabindex="0" aria-label="Torna alla schermata iniziale" onclick="window.thcFooterHomeAction(); return false;" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.thcFooterHomeAction();}">© 2027 TIME HAVEN CLUB</span><span data-i18n="footerLine">MUSICA, PASSIONE E DIVERTIMENTO</span><span class="home-contact-details"><span data-i18n="contactLabel">CONTACT US</span> · <a href="mailto:timehavenclub@gmail.com">timehavenclub@gmail.com</a></span> <button type="button" class="thc-privacy-open" data-open-privacy>PRIVACY POLICY</button></footer>
 </div>
 <div id="faulks-site">
 <div class="grain"></div>
@@ -3917,7 +3929,7 @@ html { scroll-padding-top: 108px; }
 <footer class="home-footer faulks-home-footer" id="faulks-contact">
 <span class="salvo-restart-link" role="button" tabindex="0" aria-label="Torna alla schermata iniziale" onclick="window.thcFooterHomeAction(); return false;" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.thcFooterHomeAction();}">© 2027 TIME HAVEN CLUB</span>
 <span data-i18n="footerLine">MUSICA, PASSIONE E DIVERTIMENTO</span>
-<span class="home-contact-details"><span data-i18n="contactLabel">CONTATTACI</span> · <a href="mailto:timehavenclub@gmail.com">timehavenclub@gmail.com</a></span>
+<span class="home-contact-details"><span data-i18n="contactLabel">CONTATTACI</span> · <a href="mailto:timehavenclub@gmail.com">timehavenclub@gmail.com</a></span> <button type="button" class="thc-privacy-open" data-open-privacy>PRIVACY POLICY</button>
 
 </footer>
 <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
@@ -7979,6 +7991,57 @@ body.thc-photo-lightbox-active > #faulks-contact {
 }
 </style>
 
+
+<div id="thc-privacy-modal" aria-hidden="true">
+ <section class="thc-privacy-panel" role="dialog" aria-modal="true" aria-labelledby="thc-privacy-title">
+  <button class="thc-privacy-close" type="button" aria-label="Close privacy policy" data-close-privacy>×</button>
+  <h2 id="thc-privacy-title">PRIVACY POLICY</h2>
+  <p class="thc-privacy-updated">TIME HAVEN CLUB · LAST UPDATED: 14 DECEMBER 2026</p>
+  <h3>1. Titolari del trattamento e contatti</h3>
+  <p>Per le richieste relative alla privacy e al trattamento dei dati personali è possibile contattare i referenti del sito:</p>
+  <p><strong>Nome / Legal name:</strong> Salvo Savatteri / Enzo Somma<br><strong>Email:</strong> <a href="mailto:timehavenclub@gmail.com">timehavenclub@gmail.com</a></p>
+  <h3>2. Tipologia di sito e dati trattati</h3>
+  <p>Questo sito ha finalità esclusivamente informative e di presentazione del progetto musicale Time Haven Club. Non offre aree di registrazione, moduli di contatto, commenti o funzionalità che consentano ai visitatori di pubblicare o inviare contenuti direttamente attraverso il sito.</p>
+  <p>Durante la normale navigazione, i sistemi tecnici che rendono disponibile il sito possono trattare dati tecnici di connessione, come indirizzo IP, data e ora della richiesta, risorsa consultata e informazioni sul browser e sul dispositivo. Tali dati possono essere registrati nei log tecnici del servizio che ospita il sito.</p>
+  <h3>3. Finalità e base del trattamento</h3>
+  <p>I dati tecnici sono trattati, ove necessario, per consentire il funzionamento e la sicurezza del sito, diagnosticare errori e prevenire utilizzi abusivi. La base giuridica è il legittimo interesse a mantenere disponibile e sicuro il sito e, quando applicabile, l'adempimento di obblighi di legge.</p>
+  <h3>4. Cookie e strumenti di terze parti</h3>
+  <p>Il sito è concepito come vetrina e non include, per quanto dichiarato dai gestori, strumenti propri di registrazione o profilazione. Il browser potrebbe tuttavia interagire con servizi esterni quando il visitatore apre collegamenti o contenuti forniti da terzi. Tali servizi operano secondo le proprie informative e politiche sui cookie. Le effettive tecnologie installate sul sito e dal provider di hosting devono essere verificate nella configurazione tecnica.</p>
+  <h3>5. Collegamenti esterni</h3>
+  <p>Il sito può contenere collegamenti a piattaforme e siti esterni. Quando si segue un collegamento, il trattamento dei dati è disciplinato dall'informativa del rispettivo gestore; Time Haven Club non controlla tali siti o i relativi trattamenti.</p>
+  <h3>6. Conservazione e destinatari</h3>
+  <p>I dati tecnici eventualmente registrati sono conservati per il tempo necessario alle finalità di sicurezza, funzionamento e gestione tecnica, secondo le impostazioni e i termini applicati dal fornitore del servizio di hosting. Possono essere trattati dal fornitore tecnico e da soggetti autorizzati che prestano servizi di manutenzione o sicurezza, nei limiti delle rispettive mansioni.</p>
+  <h3>7. Diritti dell'interessato</h3>
+  <p>Nei casi previsti dal Regolamento (UE) 2016/679 (GDPR), l'interessato può chiedere accesso, rettifica, cancellazione, limitazione del trattamento, opposizione e, quando applicabile, portabilità dei dati. È inoltre possibile proporre reclamo al Garante per la protezione dei dati personali. Per esercitare i propri diritti: <a href="mailto:timehavenclub@gmail.com">timehavenclub@gmail.com</a>.</p>
+  <h3>8. Modifiche</h3>
+  <p>La presente informativa può essere aggiornata in caso di modifiche al sito o ai trattamenti effettuati. La versione pubblicata in questa pagina è quella attualmente disponibile.</p>
+  <div class="thc-privacy-language">
+   <h2>PRIVACY POLICY · ENGLISH</h2>
+   <h3>1. Contacts</h3>
+   <p>For privacy-related requests, you can contact the website representatives:</p>
+   <p><strong>Name / Legal name:</strong> Salvo Savatteri / Enzo Somma<br><strong>Email:</strong> <a href="mailto:timehavenclub@gmail.com">timehavenclub@gmail.com</a></p>
+   <h3>2. Website and personal data</h3>
+   <p>This website is an informational showcase for the Time Haven Club music project. It does not provide visitor registration, contact forms, comments or features for visitors to submit or publish content directly.</p>
+   <p>When the website is accessed, technical systems may process connection data such as IP address, date and time of the request, requested resource, and browser or device information. The website hosting service may record this information in technical logs.</p>
+   <h3>3. Purposes and legal basis</h3>
+   <p>Technical data may be processed where necessary to operate and secure the website, diagnose errors and prevent misuse. The legal basis is the legitimate interest in keeping the website available and secure and, where applicable, compliance with legal obligations.</p>
+   <h3>4. Cookies and third-party services</h3>
+   <p>The website is designed as a showcase and, according to the website managers, does not include its own registration or profiling tools. Your browser may nevertheless interact with external services when you open third-party links or content. Those services are governed by their own privacy and cookie policies. The technologies actually set by the website and its hosting provider must be checked against the technical configuration.</p>
+   <h3>5. External links</h3>
+   <p>The website may contain links to external platforms and websites. Once you follow a link, data processing is governed by the relevant provider's privacy notice. Time Haven Club does not control those websites or their processing activities.</p>
+   <h3>6. Retention and recipients</h3>
+   <p>Any technical data recorded is retained for as long as necessary for security, operation and technical management, in accordance with the settings and retention periods applied by the hosting provider. Data may be processed by the technical provider and authorized service providers for maintenance or security, within the scope of their duties.</p>
+   <h3>7. Your rights</h3>
+   <p>Where provided by the EU General Data Protection Regulation (GDPR), you may request access, rectification, erasure, restriction, object to processing and, where applicable, data portability. You may also lodge a complaint with the competent data protection authority. Contact: <a href="mailto:timehavenclub@gmail.com">timehavenclub@gmail.com</a>.</p>
+   <h3>8. Updates</h3>
+   <p>This notice may be updated if the website or its data processing activities change. The version displayed here is the currently available version.</p>
+  </div>
+ </section>
+</div>
+<script id="thc-privacy-policy-modal-script-v1">
+(function(){const modal=document.getElementById('thc-privacy-modal');if(!modal)return;const close=()=>{modal.classList.remove('is-open');modal.setAttribute('aria-hidden','true');document.body.style.overflow='';};document.querySelectorAll('[data-open-privacy]').forEach(b=>b.addEventListener('click',()=>{modal.classList.add('is-open');modal.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';}));modal.querySelectorAll('[data-close-privacy]').forEach(b=>b.addEventListener('click',close));modal.addEventListener('click',e=>{if(e.target===modal)close();});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&modal.classList.contains('is-open'))close();});})();
+</script>
+
 <style id="thc-fix-ios-intro">
 /* Correzioni intro su telefoni (aggiunte in pubblicazione):
    - il logo appare solo in dissolvenza, senza blur/drop-shadow animati che su WebKit lo dipingono come un rettangolo bianco;
@@ -9019,5 +9082,26 @@ footer *,
 }
 @media (max-width:700px){
   #thc-intro canvas#thc-faulk-song-title{top:13.5%!important;}
+}
+</style>
+
+<style id="thc-mobile-privacy-policy-centered-bottom-v1">
+/* Solo mobile: centra PRIVACY POLICY nell'ultima riga del footer, senza alterare desktop. */
+@media (max-width:760px){
+  #thc-home > footer#home-contact > .thc-privacy-open,
+  #faulks-site > footer#faulks-contact > .thc-privacy-open,
+  body > footer#home-contact > .thc-privacy-open,
+  body > footer#faulks-contact > .thc-privacy-open{
+    grid-column:1 / -1 !important;
+    justify-self:center !important;
+    align-self:center !important;
+    display:block !important;
+    width:max-content !important;
+    margin:8px auto 0 !important;
+    padding:8px 0 0 !important;
+    border:0 !important;
+    text-align:center !important;
+    white-space:nowrap !important;
+  }
 }
 </style>
